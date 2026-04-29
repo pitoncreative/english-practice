@@ -1,0 +1,227 @@
+{
+  "scenarios": [
+    {
+      "id": "elevator-pitch",
+      "title": "Elevator Pitch",
+      "context": "A recruiter or interviewer asks you to introduce yourself professionally. You have about 60 seconds.",
+      "exchanges": [
+        {
+          "question": "Tell me about yourself.",
+          "modelAnswer": "I'm Petr Evlanov, a Demand Planning Analyst with more than a decade of experience in demand forecasting, inventory optimization, and supply chain efficiency. I've driven measurable results in global organizations like British American Tobacco, Coty, and Ericsson — improving forecast accuracy by up to 12% and delivering over $5 million in cost savings through data-driven initiatives. I leverage tools such as Kinaxis, Python, and BI analytics to streamline processes and boost cross-functional collaboration, and I'm excited to bring this results-oriented approach to a company that values strategic impact.",
+          "tips": [
+            "Open with your name and current role: 'I'm Petr Evlanov, a Demand Planning Analyst…'",
+            "State years of experience right away: 'more than a decade'.",
+            "Name 2–3 recognizable companies (BAT, Coty, Ericsson) for credibility.",
+            "Quote concrete numbers: '12% forecast accuracy improvement', '$5M in cost savings'.",
+            "Mention your tool stack: Kinaxis, Python, BI analytics.",
+            "Close with what you bring + why this company: 'results-oriented approach…strategic impact'."
+          ]
+        },
+        {
+          "question": "Is there anything specific you'd like to focus on?",
+          "modelAnswer": "That's a quick overview of my background. I'd love to know if there are particular areas you'd like me to focus on — whether it's specific tools, achievements, or ways I can support the team.",
+          "tips": [
+            "Hand the conversation back to the interviewer with an open question.",
+            "Offer three concrete directions: tools, achievements, ways to support the team.",
+            "This avoids monologuing and turns the pitch into a dialogue."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "adidas-production-transfer",
+      "title": "Adidas Production Transfer Project",
+      "context": "An interviewer asks about the first big project you led after joining Coty in 2018, right after the merger with Procter & Gamble.",
+      "exchanges": [
+        {
+          "question": "Can you walk me through the first major project you led at Coty?",
+          "modelAnswer": "When I joined Coty in 2018, the company had just completed a global merger with Procter & Gamble. My first big challenge was to lead the transfer of Adidas body-care production — about 250 SKUs, including shower gels and aerosols — from global factories to two local factories in Russia. One of them was actually a Procter & Gamble facility. This was new territory for me, quite challenging, but exciting because I had to ensure that all products strictly maintained their global quality standards, including packaging artwork and formulations. I was responsible not just for production planning at these local factories, but also for managing forecasts for the Russian market for the next two years, while coordinating global replenishment of essential fragrance components.",
+          "tips": [
+            "Anchor in time and context: 'When I joined Coty in 2018, after the P&G merger…'",
+            "Quantify the scope: '250 SKUs, including shower gels and aerosols'.",
+            "Specify scope of responsibility: production planning + 2-year forecasts + global components.",
+            "Acknowledge difficulty honestly: 'new territory for me, quite challenging'.",
+            "Mention quality constraints — packaging artwork, formulations — to show you understood the business stakes."
+          ]
+        },
+        {
+          "question": "How did you make sure that worked in practice?",
+          "modelAnswer": "To manage this successfully, I worked closely with global teams and regularly collaborated with Sales, Marketing, and Trade Marketing departments. This helped ensure we accurately captured market demands, especially during aggressive marketing periods like seasonal Christmas campaigns, when demand was very volatile. By carefully balancing inventory and forecast accuracy, we successfully prevented significant overstock or stock-out situations.",
+          "tips": [
+            "Name the cross-functional partners: Sales, Marketing, Trade Marketing.",
+            "Mention the toughest moment: 'aggressive marketing periods like Christmas campaigns'.",
+            "Use the phrase 'volatile demand' to sound technical.",
+            "Close with the concrete avoided risks: 'overstock or stock-out situations'."
+          ]
+        },
+        {
+          "question": "And what was the result?",
+          "modelAnswer": "As a result, we completed the transition smoothly, maintained high customer service levels, and met all global standards for product quality and availability.",
+          "tips": [
+            "Always end the project story with a results sentence.",
+            "Use the phrase 'as a result' as a clear signal.",
+            "Cover three result dimensions: process (smooth transition), customer (service levels), quality (global standards)."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "color-cosmetics",
+      "title": "Managing Color Cosmetics (Complex Category)",
+      "context": "An interviewer asks about your most complex category at Coty after your promotion.",
+      "exchanges": [
+        {
+          "question": "What was the most complex category you managed?",
+          "modelAnswer": "After about one-and-a-half years working on Adidas, I was promoted and took responsibility for the most complex category at Coty — Color Cosmetics. This category was challenging because it involved managing many SKUs that frequently changed due to new launches, seasonal promotions, or marketing-driven restages.",
+          "tips": [
+            "Establish the timeline: 'After about one-and-a-half years…I was promoted'.",
+            "Use the strong qualifier: 'the most complex category'.",
+            "Name three specific drivers of complexity: new launches, seasonal promotions, marketing restages."
+          ]
+        },
+        {
+          "question": "What did your role involve day-to-day?",
+          "modelAnswer": "My role involved managing the entire product lifecycle: launching new products, planning discontinuations, and ensuring smooth transitions of phased-in and phased-out products. Because we sourced these products from three different global warehouses, I had daily coordination calls with our global Distribution Requirements Planning (DRP) teams. I regularly reviewed their replenishment plans, checked product availability, and validated weekly dispatches to our local warehouses.",
+          "tips": [
+            "Use the umbrella phrase 'entire product lifecycle' to frame the scope.",
+            "List in threes: 'launching, discontinuations, phased-in/phased-out transitions'.",
+            "Mention quantifiable scale: 'three different global warehouses'.",
+            "Use precise terminology: DRP (Distribution Requirements Planning)."
+          ]
+        },
+        {
+          "question": "How did you keep forecast accuracy high?",
+          "modelAnswer": "Each week, I updated demand forecasts in our SAP system, carefully monitored forecast accuracy, and performed detailed root-cause analysis — using a structured '5 Whys' approach — for any products going out of stock. I also maintained clear master data, created SAP reports, and closely worked with sales and marketing teams, providing them a prioritized list of crucial SKUs.",
+          "tips": [
+            "Anchor in cadence: 'Each week…'",
+            "Name the system: SAP.",
+            "Show methodology: '5 Whys' root-cause analysis.",
+            "Mention the deliverable to internal partners: 'prioritized list of crucial SKUs'."
+          ]
+        },
+        {
+          "question": "What was the impact?",
+          "modelAnswer": "As a result, I significantly improved forecast accuracy, substantially reduced stock-out situations, and made sure the business could quickly respond to any sudden changes in market demand.",
+          "tips": [
+            "Three-part close: improved accuracy, reduced stock-outs, faster response.",
+            "Use intensifying adverbs: 'significantly', 'substantially'.",
+            "End on agility — 'quickly respond to sudden changes'."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "initiative-tracker",
+      "title": "Initiative Tracker Tool & Python Automation",
+      "context": "An interviewer asks about a time you used automation to solve a real business problem.",
+      "exchanges": [
+        {
+          "question": "Tell me about a time you used Python or automation to solve a business problem.",
+          "modelAnswer": "Coty was investing heavily in product initiatives, running more than 60 of these projects every year. Initially, tracking each initiative separately was complicated, time-consuming, and prone to errors because the data was scattered across various files and formats.",
+          "tips": [
+            "Open with the scale of the problem: 'more than 60 initiatives every year'.",
+            "Describe the pain points concretely: complicated, time-consuming, error-prone.",
+            "Identify the root cause: 'data scattered across files and formats'."
+          ]
+        },
+        {
+          "question": "How did you address it?",
+          "modelAnswer": "Seeing an opportunity, I proactively developed an automated approach. I used Python to standardize and consolidate the data from different sources into one centralized Initiative Tracker Tool. Before this, I had done careful pre-work to adapt all master data into a uniform format that Python could easily process.",
+          "tips": [
+            "Use the word 'proactively' — shows initiative without being asked.",
+            "Name the tech: Python.",
+            "Mention the unsexy but important step: 'pre-work to adapt master data into a uniform format'.",
+            "Give the tool a name: 'Initiative Tracker Tool'."
+          ]
+        },
+        {
+          "question": "What did the tool let you do?",
+          "modelAnswer": "The tool allowed us to easily track every initiative's performance in detail — covering customer-specific orders, available stock, quantities in transit, historical and current performance, and forecasting details. This comprehensive analysis enabled us to balance product pipelines, set customer-specific quotas, and make informed, quick decisions.",
+          "tips": [
+            "List the data dimensions: orders, stock, in-transit, history, forecast.",
+            "Use 'comprehensive' to signal end-to-end visibility.",
+            "Name three actions enabled: balance pipelines, set quotas, make decisions."
+          ]
+        },
+        {
+          "question": "What was the outcome?",
+          "modelAnswer": "Ultimately, this automation significantly increased our analytical capability, improved decision-making efficiency, and provided clear visibility for the entire organization.",
+          "tips": [
+            "Use 'ultimately' as a closing signal word.",
+            "Hit three result dimensions: analytical capability, decision efficiency, organizational visibility.",
+            "Frame the impact at the company level — 'the entire organization'."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "problem-stock",
+      "title": "Problem Stock & Shelf-life Management",
+      "context": "An interviewer asks how you've handled cross-departmental challenges in supply chain.",
+      "exchanges": [
+        {
+          "question": "Tell me about a time you handled a tough cross-departmental challenge.",
+          "modelAnswer": "One particular challenge was managing problematic stock — products with short shelf-life remaining, damaged stock, or products no longer covered by forecast. The Russian market was especially demanding because we had strict contractual agreements on Remaining Shelf Life (RSL) and a very limited scrapping budget.",
+          "tips": [
+            "Define 'problematic stock' upfront in three categories: short RSL, damaged, off-forecast.",
+            "Use the abbreviation 'RSL' (Remaining Shelf Life) — sounds technical.",
+            "Show awareness of constraints: 'strict contractual agreements' and 'limited scrapping budget'."
+          ]
+        },
+        {
+          "question": "What did you do about it?",
+          "modelAnswer": "I noticed we lacked a structured procedure for managing this problematic stock. So, I stepped up as the single point of contact and initiated a clear, cross-departmental procedure involving Sales, Marketing, Trade Marketing, Finance, and Supply Chain. My approach was proactive — we identified at-risk products early, planned joint efforts to either sell or scrap them within our budget constraints, and effectively minimized potential losses.",
+          "tips": [
+            "Show ownership: 'I stepped up as the single point of contact'.",
+            "List all five departments to highlight cross-functional reach.",
+            "Use 'proactive' — interviewers love this word.",
+            "Anchor in the trade-off: 'sell or scrap within budget constraints'."
+          ]
+        },
+        {
+          "question": "What was the result?",
+          "modelAnswer": "The result was very positive: better cross-departmental collaboration, significantly reduced financial losses, and improved management of product lifecycle risks.",
+          "tips": [
+            "Three-part result close: collaboration, losses, lifecycle risk.",
+            "Use 'significantly reduced' for hard numbers without naming a specific figure.",
+            "End with strategic framing: 'product lifecycle risks'."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "co-packing",
+      "title": "Co-packing & Packaging Production",
+      "context": "An interviewer asks whether you have managed promotional or seasonal campaigns end-to-end.",
+      "exchanges": [
+        {
+          "question": "Have you ever managed promotional or seasonal campaigns hands-on?",
+          "modelAnswer": "Another important part of my role was handling local co-packing and packaging operations, especially critical during seasonal promotions. I was responsible for creating detailed Bills of Materials (BOMs), planning packaging production schedules, and closely managing the execution of local co-packing processes.",
+          "tips": [
+            "Use the technical term: BOM (Bill of Materials).",
+            "List three concrete responsibilities: creating BOMs, planning schedules, managing execution.",
+            "Stress timing — 'critical during seasonal promotions' — to signal high stakes."
+          ]
+        },
+        {
+          "question": "How did you coordinate all the moving parts?",
+          "modelAnswer": "To achieve this, I closely coordinated activities between supply chain, production, and marketing teams, ensuring we met tight deadlines and quality standards.",
+          "tips": [
+            "Name the three teams explicitly: supply chain, production, marketing.",
+            "Use the phrase 'tight deadlines' — interviewers expect to hear pressure.",
+            "Pair speed with quality: 'deadlines AND quality standards'."
+          ]
+        },
+        {
+          "question": "And the outcome?",
+          "modelAnswer": "As a result, we successfully managed promotional campaigns, improved operational efficiency, and consistently met customer demands without disruption.",
+          "tips": [
+            "Standard 'as a result' close.",
+            "Three results: managed campaigns, improved efficiency, met demand.",
+            "End on the customer: 'without disruption' is a strong supply-chain phrase."
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1922 @@
+{
+  "topics": [
+    {
+      "id": "lesson-1-articles",
+      "title": "Lesson 1: Articles (a / an / the)",
+      "description": "When to use a, an, the and when to skip the article entirely.",
+      "questions": [
+        {
+          "id": "q1",
+          "question": "Show me ___ dress you bought yesterday.",
+          "options": ["a", "an", "the", "—"],
+          "correct": "C",
+          "explanation": "Use 'the' for things previously mentioned or known to both speakers."
+        },
+        {
+          "id": "q2",
+          "question": "___ moon shines brightly tonight.",
+          "options": ["A", "An", "The", "—"],
+          "correct": "C",
+          "explanation": "Use 'the' for unique things — only one exists (the moon, the sun, the sky)."
+        },
+        {
+          "id": "q3",
+          "question": "He's ___ best dad in the world.",
+          "options": ["a", "an", "the", "—"],
+          "correct": "C",
+          "explanation": "Use 'the' before superlative adjectives."
+        },
+        {
+          "id": "q4",
+          "question": "She lives in ___ Netherlands.",
+          "options": ["a", "an", "the", "—"],
+          "correct": "C",
+          "explanation": "Use 'the' for certain geographical names: the Netherlands, the Philippines, the Black Sea."
+        },
+        {
+          "id": "q5",
+          "question": "___ man walked into the room and sat down.",
+          "options": ["A", "An", "The", "—"],
+          "correct": "A",
+          "explanation": "Use 'a' the first time something is mentioned in a conversation."
+        },
+        {
+          "id": "q6",
+          "question": "She is ___ teacher.",
+          "options": ["a", "an", "the", "—"],
+          "correct": "A",
+          "explanation": "Use 'a / an' with job titles and professions."
+        },
+        {
+          "id": "q7",
+          "question": "What is ___ love? I need ___ inspiration.",
+          "options": ["a / an", "the / the", "— / —", "an / a"],
+          "correct": "C",
+          "explanation": "Abstract uncountable nouns (love, inspiration) take no article."
+        },
+        {
+          "id": "q8",
+          "question": "I have a meeting with ___ Jerry next week.",
+          "options": ["a", "an", "the", "—"],
+          "correct": "D",
+          "explanation": "No article before personal names (Jerry, Dylan, Samantha)."
+        },
+        {
+          "id": "q9",
+          "question": "Can you give me ___ cup?",
+          "options": ["a", "an", "the", "—"],
+          "correct": "A",
+          "explanation": "Use 'a' instead of 'one' when you don't specify which cup."
+        },
+        {
+          "id": "q10",
+          "question": "She is from ___ big city.",
+          "options": ["a", "an", "the", "—"],
+          "correct": "A",
+          "explanation": "Use 'a' when the specific details are not important."
+        }
+      ]
+    },
+    {
+      "id": "lesson-2-question-tags",
+      "title": "Lesson 2: Question Tags",
+      "description": "Confirming statements with positive or negative tags.",
+      "questions": [
+        {
+          "id": "q1",
+          "question": "He threw the ball, ___ ?",
+          "options": ["didn't he", "did he", "doesn't he", "hasn't he"],
+          "correct": "A",
+          "explanation": "Positive statement → negative tag in the same tense."
+        },
+        {
+          "id": "q2",
+          "question": "Phil didn't throw the ball, ___ ?",
+          "options": ["didn't he", "did he", "does he", "hadn't he"],
+          "correct": "B",
+          "explanation": "Negative statement → positive tag."
+        },
+        {
+          "id": "q3",
+          "question": "She's coming to the party, ___ ?",
+          "options": ["isn't she", "is she", "doesn't she", "hasn't she"],
+          "correct": "A",
+          "explanation": "Positive 'be' verb → negative 'be' tag."
+        },
+        {
+          "id": "q4",
+          "question": "They aren't ready yet, ___ ?",
+          "options": ["aren't they", "are they", "do they", "have they"],
+          "correct": "B",
+          "explanation": "Negative statement → positive tag with the same verb."
+        },
+        {
+          "id": "q5",
+          "question": "You can swim, ___ ?",
+          "options": ["don't you", "didn't you", "can't you", "couldn't you"],
+          "correct": "C",
+          "explanation": "Positive modal 'can' → negative 'can't' tag."
+        },
+        {
+          "id": "q6",
+          "question": "He won't be late, ___ ?",
+          "options": ["won't he", "will he", "isn't he", "doesn't he"],
+          "correct": "B",
+          "explanation": "Negative future ('won't') → positive 'will' tag."
+        }
+      ]
+    },
+    {
+      "id": "lesson-3-pronouns",
+      "title": "Lesson 3: Pronouns",
+      "description": "Personal, relative, demonstrative, reflexive and possessive pronouns.",
+      "questions": [
+        {
+          "id": "q1",
+          "question": "___ wrote this letter?",
+          "options": ["Who", "Whom", "Whose", "Which"],
+          "correct": "A",
+          "explanation": "'Who' is the subject of the sentence (it does the action)."
+        },
+        {
+          "id": "q2",
+          "question": "___ is the letter addressed to?",
+          "options": ["Who", "Whom", "Whose", "That"],
+          "correct": "B",
+          "explanation": "'Whom' is the object (the receiver of the action)."
+        },
+        {
+          "id": "q3",
+          "question": "There was a one-year warranty ___ came with the TV.",
+          "options": ["which", "who", "that", "whose"],
+          "correct": "C",
+          "explanation": "'That' introduces a defining clause — essential information."
+        },
+        {
+          "id": "q4",
+          "question": "My house, ___ I built myself, is gorgeous.",
+          "options": ["which", "that", "who", "whom"],
+          "correct": "A",
+          "explanation": "'Which' introduces a non-defining clause — extra information set off by commas."
+        },
+        {
+          "id": "q5",
+          "question": "___ is a great idea! (we're discussing it right now)",
+          "options": ["This", "That", "These", "Those"],
+          "correct": "A",
+          "explanation": "'This' is used for ideas/items happening now or right here."
+        },
+        {
+          "id": "q6",
+          "question": "___ idea was great! (some time has passed since we discussed it)",
+          "options": ["This", "That", "These", "Those"],
+          "correct": "B",
+          "explanation": "'That' refers to something more distant in time or space."
+        },
+        {
+          "id": "q7",
+          "question": "Take care of ___ .",
+          "options": ["yourself", "you", "yours", "your"],
+          "correct": "A",
+          "explanation": "Reflexive pronoun: subject and object are the same person."
+        },
+        {
+          "id": "q8",
+          "question": "We need to claim our prize. The prize is ___ .",
+          "options": ["our", "ours", "us", "we"],
+          "correct": "B",
+          "explanation": "Possessive pronoun 'ours' replaces 'our + noun' at the end of a sentence."
+        }
+      ]
+    },
+    {
+      "id": "lesson-4-present-simple-continuous",
+      "title": "Lesson 4: Present Simple & Present Continuous",
+      "description": "Habits and facts vs. actions in progress and definite plans.",
+      "questions": [
+        {
+          "id": "q1",
+          "question": "We won't leave until you ___ your homework.",
+          "options": ["finish", "will finish", "are finishing", "have finished"],
+          "correct": "A",
+          "explanation": "After 'until' / 'as soon as' / 'when' for the future, use Present Simple."
+        },
+        {
+          "id": "q2",
+          "question": "His little sister ___ stealing her clothes.",
+          "options": ["always", "is always", "always is", "always being"],
+          "correct": "B",
+          "explanation": "Present Continuous + 'always' expresses an annoying repeated habit."
+        },
+        {
+          "id": "q3",
+          "question": "My mom ___ her new boss tomorrow.",
+          "options": ["meets", "is meeting", "will meet", "meeting"],
+          "correct": "B",
+          "explanation": "Present Continuous expresses a definite future plan or arrangement."
+        },
+        {
+          "id": "q4",
+          "question": "She ___ to the gym every Monday.",
+          "options": ["go", "goes", "is going", "going"],
+          "correct": "B",
+          "explanation": "Present Simple is used for habits and routines (signal: 'on Mondays')."
+        },
+        {
+          "id": "q5",
+          "question": "Look! He ___ across the street right now.",
+          "options": ["runs", "is running", "run", "ran"],
+          "correct": "B",
+          "explanation": "Present Continuous: action happening at the moment of speaking."
+        },
+        {
+          "id": "q6",
+          "question": "Water ___ at 100 °C.",
+          "options": ["boils", "is boiling", "boil", "will boil"],
+          "correct": "A",
+          "explanation": "Present Simple is used for facts and general truths."
+        }
+      ]
+    },
+    {
+      "id": "lesson-5-subject-verb",
+      "title": "Lesson 5: Subject + Verb Agreement",
+      "description": "Tricky cases: groups, paired subjects, neither/either.",
+      "questions": [
+        {
+          "id": "q1",
+          "question": "A group of people ___ crossing the street.",
+          "options": ["are", "is", "were", "be"],
+          "correct": "B",
+          "explanation": "Collective noun 'a group' takes a singular verb in standard American English."
+        },
+        {
+          "id": "q2",
+          "question": "Each actor and actress ___ a line in the movie.",
+          "options": ["have", "has", "are having", "having"],
+          "correct": "B",
+          "explanation": "After 'each / every + noun + and + noun' use a singular verb."
+        },
+        {
+          "id": "q3",
+          "question": "Every dog and cat ___ food.",
+          "options": ["likes", "like", "are liking", "liking"],
+          "correct": "A",
+          "explanation": "'Every dog and cat' — singular subject → singular verb."
+        },
+        {
+          "id": "q4",
+          "question": "Neither the students nor the teacher ___ the classroom.",
+          "options": ["like", "likes", "are liking", "liked have"],
+          "correct": "B",
+          "explanation": "With 'neither…nor' the verb agrees with the closer subject — here 'the teacher' (singular)."
+        },
+        {
+          "id": "q5",
+          "question": "Either Emily or her siblings ___ the living room every week.",
+          "options": ["cleans", "clean", "is cleaning", "cleaning"],
+          "correct": "B",
+          "explanation": "With 'either…or' the verb agrees with the closer subject — here 'her siblings' (plural)."
+        }
+      ]
+    },
+    {
+      "id": "lesson-6-countable-uncountable",
+      "title": "Lesson 6: Countable & Uncountable Nouns",
+      "description": "few / a few, little / a little, much / many.",
+      "questions": [
+        {
+          "id": "q1",
+          "question": "He has ___ friends. He might be lonely.",
+          "options": ["a few", "few", "little", "a little"],
+          "correct": "B",
+          "explanation": "'Few' = negative meaning, used with countable nouns (almost no friends)."
+        },
+        {
+          "id": "q2",
+          "question": "He has very ___ time. He can't help you.",
+          "options": ["few", "a few", "little", "a little"],
+          "correct": "C",
+          "explanation": "'Little' = negative meaning, used with uncountable nouns."
+        },
+        {
+          "id": "q3",
+          "question": "He has ___ friends. (positive — enough)",
+          "options": ["a few", "few", "little", "a little"],
+          "correct": "A",
+          "explanation": "'A few' = positive meaning, countable nouns."
+        },
+        {
+          "id": "q4",
+          "question": "He has ___ time. (positive — enough)",
+          "options": ["few", "a few", "little", "a little"],
+          "correct": "D",
+          "explanation": "'A little' = positive meaning, uncountable nouns."
+        },
+        {
+          "id": "q5",
+          "question": "I drank too ___ milk yesterday.",
+          "options": ["many", "much", "few", "little"],
+          "correct": "B",
+          "explanation": "'Much' is used with uncountable nouns (milk)."
+        },
+        {
+          "id": "q6",
+          "question": "There are too ___ people in the room.",
+          "options": ["many", "much", "few", "little"],
+          "correct": "A",
+          "explanation": "'Many' is used with plural countable nouns (people)."
+        },
+        {
+          "id": "q7",
+          "question": "I have ___ money to buy a coffee.",
+          "options": ["a lot of", "many", "few", "much"],
+          "correct": "A",
+          "explanation": "'A lot of' works with both countable and uncountable nouns; 'many' is wrong because money is uncountable."
+        }
+      ]
+    },
+    {
+      "id": "lesson-7-prepositions",
+      "title": "Lesson 7: Prepositions",
+      "description": "Time, place, direction, and adjective + preposition combinations.",
+      "questions": [
+        {
+          "id": "q1",
+          "question": "We meet ___ Monday.",
+          "options": ["at", "in", "on", "by"],
+          "correct": "C",
+          "explanation": "Use 'on' with days of the week and exact dates."
+        },
+        {
+          "id": "q2",
+          "question": "The class starts ___ 9 AM.",
+          "options": ["at", "in", "on", "by"],
+          "correct": "A",
+          "explanation": "Use 'at' with a specific clock time."
+        },
+        {
+          "id": "q3",
+          "question": "I haven't seen him ___ 2020.",
+          "options": ["for", "since", "ago", "from"],
+          "correct": "B",
+          "explanation": "'Since' marks the starting point of a span of time still going."
+        },
+        {
+          "id": "q4",
+          "question": "The report must be on my desk ___ Friday.",
+          "options": ["until", "till", "by", "since"],
+          "correct": "C",
+          "explanation": "'By' = no later than (deadline). 'Until / till' = the action continues up to that point."
+        },
+        {
+          "id": "q5",
+          "question": "She's anxious ___ the interview.",
+          "options": ["of", "for", "about", "on"],
+          "correct": "C",
+          "explanation": "'Anxious about' / 'worried about' / 'concerned about'."
+        },
+        {
+          "id": "q6",
+          "question": "He's married ___ a doctor.",
+          "options": ["with", "to", "by", "for"],
+          "correct": "B",
+          "explanation": "Fixed combination: 'married to'."
+        },
+        {
+          "id": "q7",
+          "question": "My approach is different ___ yours.",
+          "options": ["of", "to", "from", "by"],
+          "correct": "C",
+          "explanation": "Fixed combination: 'different from' (American English)."
+        },
+        {
+          "id": "q8",
+          "question": "He's afraid ___ spiders.",
+          "options": ["of", "from", "about", "for"],
+          "correct": "A",
+          "explanation": "Fixed: afraid of, scared of, tired of, jealous of, guilty of."
+        },
+        {
+          "id": "q9",
+          "question": "The city is famous ___ its food.",
+          "options": ["of", "by", "for", "with"],
+          "correct": "C",
+          "explanation": "Fixed: 'famous for', 'responsible for'."
+        },
+        {
+          "id": "q10",
+          "question": "She is good ___ negotiation.",
+          "options": ["in", "on", "at", "with"],
+          "correct": "C",
+          "explanation": "'Good at' / 'bad at' / 'skilled at' a specific activity."
+        }
+      ]
+    },
+    {
+      "id": "lesson-8-food",
+      "title": "Lesson 8: Food Idioms & Vocabulary",
+      "description": "Cooking verbs, supermarket sections and food-based idioms.",
+      "questions": [
+        {
+          "id": "q1",
+          "question": "He's working two jobs to ___ home the bacon.",
+          "options": ["bring", "carry", "send", "make"],
+          "correct": "A",
+          "explanation": "'Bring home the bacon' = make (good) money."
+        },
+        {
+          "id": "q2",
+          "question": "Despite the chaos, she stayed as cool as ___ .",
+          "options": ["a fish", "a cucumber", "ice", "a stone"],
+          "correct": "B",
+          "explanation": "'As cool as a cucumber' = relaxed, calm."
+        },
+        {
+          "id": "q3",
+          "question": "___, the company is profitable but operations need fixing.",
+          "options": ["In a nutshell", "On a piece", "By a bean", "At a bite"],
+          "correct": "A",
+          "explanation": "'In a nutshell' = simply put, in summary."
+        },
+        {
+          "id": "q4",
+          "question": "Football isn't really my ___ .",
+          "options": ["piece of cake", "cup of tea", "grain of salt", "glass of milk"],
+          "correct": "B",
+          "explanation": "'Not my cup of tea' = something I don't like."
+        },
+        {
+          "id": "q5",
+          "question": "The exam was a ___ .",
+          "options": ["piece of cake", "loaf of bread", "slice of toast", "bowl of soup"],
+          "correct": "A",
+          "explanation": "'Piece of cake' = very easy."
+        },
+        {
+          "id": "q6",
+          "question": "Let's spice things ___ a bit and try a new format.",
+          "options": ["in", "out", "up", "off"],
+          "correct": "C",
+          "explanation": "'Spice things up' = make something more exciting."
+        },
+        {
+          "id": "q7",
+          "question": "He finally spilled the ___ about the layoffs.",
+          "options": ["beans", "tea", "milk", "salt"],
+          "correct": "A",
+          "explanation": "'Spill the beans' = disclose a secret."
+        },
+        {
+          "id": "q8",
+          "question": "She loves to spill the ___ about office gossip.",
+          "options": ["beans", "tea", "milk", "salt"],
+          "correct": "B",
+          "explanation": "'Spill the tea' = share gossip."
+        },
+        {
+          "id": "q9",
+          "question": "Don't cry over ___ milk.",
+          "options": ["bad", "spoiled", "spilled", "warm"],
+          "correct": "C",
+          "explanation": "'Don't cry over spilled milk' = what's done is done."
+        },
+        {
+          "id": "q10",
+          "question": "Take everything she says with a grain of ___ .",
+          "options": ["pepper", "salt", "sugar", "rice"],
+          "correct": "B",
+          "explanation": "'Take with a grain of salt' = don't believe something 100%."
+        }
+      ]
+    },
+    {
+      "id": "lesson-9-past-simple-continuous",
+      "title": "Lesson 9: Past Simple & Past Continuous",
+      "description": "Finished actions vs. actions in progress in the past.",
+      "questions": [
+        {
+          "id": "q1",
+          "question": "While I ___ dinner, the phone rang.",
+          "options": ["cooked", "was cooking", "cook", "have cooked"],
+          "correct": "B",
+          "explanation": "Past Continuous sets the scene; Past Simple ('rang') is the interruption."
+        },
+        {
+          "id": "q2",
+          "question": "I ___ home when it started to rain.",
+          "options": ["walked", "was walking", "walk", "have walked"],
+          "correct": "B",
+          "explanation": "Action in progress ('was walking') interrupted by another past action."
+        },
+        {
+          "id": "q3",
+          "question": "They ___ a movie last night.",
+          "options": ["watched", "were watching", "watch", "have watched"],
+          "correct": "A",
+          "explanation": "Finished action with a clear past time marker — Past Simple."
+        },
+        {
+          "id": "q4",
+          "question": "She ___ her hair when I called.",
+          "options": ["brushed", "brushing", "was brushing", "had brushed"],
+          "correct": "C",
+          "explanation": "Past Continuous shows the activity in progress at that moment."
+        },
+        {
+          "id": "q5",
+          "question": "He ___ the report and ___ home.",
+          "options": ["finished / went", "was finishing / went", "finished / was going", "had finished / had gone"],
+          "correct": "A",
+          "explanation": "Two consecutive finished actions — both Past Simple."
+        },
+        {
+          "id": "q6",
+          "question": "What ___ you ___ at 8 PM last night?",
+          "options": ["did / do", "were / doing", "had / done", "are / doing"],
+          "correct": "B",
+          "explanation": "Past Continuous asks about an activity in progress at a specific past time."
+        }
+      ]
+    },
+    {
+      "id": "lesson-10-modal-verbs",
+      "title": "Lesson 10: Modal Verbs",
+      "description": "Can, could, may, might, must, have to, should, ought to.",
+      "questions": [
+        {
+          "id": "q1",
+          "question": "He ___ swim very well — he's been training for years.",
+          "options": ["can", "must", "should", "have to"],
+          "correct": "A",
+          "explanation": "'Can' expresses ability."
+        },
+        {
+          "id": "q2",
+          "question": "He spent all night working. He ___ be tired.",
+          "options": ["can", "must", "should", "may not"],
+          "correct": "B",
+          "explanation": "'Must' expresses a logical assumption / strong deduction."
+        },
+        {
+          "id": "q3",
+          "question": "You ___ smoke in the classroom.",
+          "options": ["mustn't", "don't have to", "shouldn't", "couldn't"],
+          "correct": "A",
+          "explanation": "'Must not' = prohibition; 'don't have to' = no obligation but allowed."
+        },
+        {
+          "id": "q4",
+          "question": "It ___ rain tomorrow.",
+          "options": ["must", "may", "should have", "had to"],
+          "correct": "B",
+          "explanation": "'May / might' expresses possibility about the future."
+        },
+        {
+          "id": "q5",
+          "question": "I ___ called you as soon as I got home.",
+          "options": ["should", "should have", "must have", "could"],
+          "correct": "B",
+          "explanation": "'Should have + V3' expresses regret about something you didn't do."
+        },
+        {
+          "id": "q6",
+          "question": "With more effort, we ___ won the match.",
+          "options": ["might", "might have", "must", "should"],
+          "correct": "B",
+          "explanation": "'Might have + V3' = something was possible in the past but didn't happen."
+        },
+        {
+          "id": "q7",
+          "question": "Mike ___ get the last tickets to the show.",
+          "options": ["could", "was able to", "must", "should have"],
+          "correct": "B",
+          "explanation": "Use 'was/were able to' (not 'could') for a specific successful action in the past."
+        },
+        {
+          "id": "q8",
+          "question": "They left two hours ago. They ___ be here by now.",
+          "options": ["may", "should", "must not", "couldn't"],
+          "correct": "B",
+          "explanation": "'Should / ought to' express what we expect to happen."
+        },
+        {
+          "id": "q9",
+          "question": "Students ___ bring a packed lunch (school written rule).",
+          "options": ["must", "have to", "should", "could"],
+          "correct": "A",
+          "explanation": "Use 'must' for formal written rules."
+        }
+      ]
+    },
+    {
+      "id": "lesson-11-lifestyle",
+      "title": "Lesson 11: Lifestyle & Sports",
+      "description": "Health vocabulary and sports-based work idioms.",
+      "questions": [
+        {
+          "id": "q1",
+          "question": "A ___ lifestyle involves sitting most of the day.",
+          "options": ["sedentary", "ripped", "fatigued", "longevity"],
+          "correct": "A",
+          "explanation": "'Sedentary' = inactive, sitting most of the time."
+        },
+        {
+          "id": "q2",
+          "question": "We need to ___ on sugar to lose weight.",
+          "options": ["cut down", "warm up", "drop", "cut over"],
+          "correct": "A",
+          "explanation": "'Cut down on something' = reduce the amount."
+        },
+        {
+          "id": "q3",
+          "question": "He's been ___ from too much overtime lately.",
+          "options": ["fatigued", "ripped", "longevity", "obesity"],
+          "correct": "A",
+          "explanation": "'Fatigued' = very tired, exhausted."
+        },
+        {
+          "id": "q4",
+          "question": "It's a ___, not a sprint.",
+          "options": ["touchdown", "marathon", "fumble", "home run"],
+          "correct": "B",
+          "explanation": "'It's a marathon, not a sprint' = it requires sustained effort over time."
+        },
+        {
+          "id": "q5",
+          "question": "The ball is in your ___ .",
+          "options": ["court", "hand", "side", "field"],
+          "correct": "A",
+          "explanation": "'The ball is in your court' = it's your turn to act."
+        },
+        {
+          "id": "q6",
+          "question": "He really ___ the ball on that report.",
+          "options": ["fumbled", "warmed", "took", "dropped"],
+          "correct": "D",
+          "explanation": "'To drop the ball' = to fail at a responsibility."
+        },
+        {
+          "id": "q7",
+          "question": "Let's take a ___ before continuing.",
+          "options": ["timeout", "fumble", "touchdown", "warm-up"],
+          "correct": "A",
+          "explanation": "'Take a timeout' = take a short break."
+        }
+      ]
+    },
+    {
+      "id": "lesson-12-adverbs-intensifiers",
+      "title": "Lesson 12: Adverbs, Adjectives & Intensifiers",
+      "description": "So / such, too / too much / too many, enough.",
+      "questions": [
+        {
+          "id": "q1",
+          "question": "She is a ___ leader.",
+          "options": ["fierce", "fiercely", "fierceness", "fiercer"],
+          "correct": "A",
+          "explanation": "Adjectives modify nouns ('a fierce leader')."
+        },
+        {
+          "id": "q2",
+          "question": "She leads ___ .",
+          "options": ["fierce", "fiercely", "fierceness", "fierces"],
+          "correct": "B",
+          "explanation": "Adverbs modify verbs ('leads fiercely')."
+        },
+        {
+          "id": "q3",
+          "question": "Your daughter is ___ beautiful!",
+          "options": ["so", "such", "too", "very much"],
+          "correct": "A",
+          "explanation": "'So' comes before an adjective or adverb."
+        },
+        {
+          "id": "q4",
+          "question": "There is ___ chaos in that country.",
+          "options": ["so", "such", "too much", "very"],
+          "correct": "B",
+          "explanation": "'Such' comes before a noun (or adjective + noun)."
+        },
+        {
+          "id": "q5",
+          "question": "There is ___ noise in the city.",
+          "options": ["too many", "too much", "too", "enough"],
+          "correct": "B",
+          "explanation": "'Too much' goes before an uncountable noun."
+        },
+        {
+          "id": "q6",
+          "question": "Lately I have ___ problems.",
+          "options": ["too many", "too much", "too", "enough of"],
+          "correct": "A",
+          "explanation": "'Too many' goes before plural countable nouns."
+        },
+        {
+          "id": "q7",
+          "question": "We don't have ___ time for this.",
+          "options": ["enough", "much enough", "too", "such"],
+          "correct": "A",
+          "explanation": "'Enough' comes before a noun in a negative sentence — there is not what's needed."
+        },
+        {
+          "id": "q8",
+          "question": "He's old ___ to vote.",
+          "options": ["enough", "too", "so", "very"],
+          "correct": "A",
+          "explanation": "'Enough' comes after an adjective (old enough)."
+        },
+        {
+          "id": "q9",
+          "question": "His boss is ___ strict.",
+          "options": ["so", "such", "too", "enough"],
+          "correct": "C",
+          "explanation": "'Too' = a lot but in a bad way; before an adjective."
+        },
+        {
+          "id": "q10",
+          "question": "You are ___ a jerk!",
+          "options": ["so", "such", "too", "very"],
+          "correct": "B",
+          "explanation": "'Such' is used before a noun (a jerk) or 'such + a + adjective + noun'."
+        }
+      ]
+    },
+    {
+      "id": "lesson-13-comparatives-superlatives",
+      "title": "Lesson 13: Comparatives & Superlatives",
+      "description": "Comparing one thing to another, intensifiers and mitigators.",
+      "questions": [
+        {
+          "id": "q1",
+          "question": "He seems ___ this year than last.",
+          "options": ["happy", "happier", "more happy", "happiest"],
+          "correct": "B",
+          "explanation": "Two-syllable adjective ending in -y → drop -y, add -ier."
+        },
+        {
+          "id": "q2",
+          "question": "His watch is ___ than my car.",
+          "options": ["expensiver", "more expensive", "expensive", "most expensive"],
+          "correct": "B",
+          "explanation": "Long adjectives form the comparative with 'more'."
+        },
+        {
+          "id": "q3",
+          "question": "The harder you study, ___ you will do on the exam.",
+          "options": ["the better", "better", "the best", "better than"],
+          "correct": "A",
+          "explanation": "'The + comparative … the + comparative' shows that one thing depends on the other."
+        },
+        {
+          "id": "q4",
+          "question": "He is ___ in the class.",
+          "options": ["the best", "better", "more good", "the better"],
+          "correct": "A",
+          "explanation": "Superlative of 'good' is 'the best'."
+        },
+        {
+          "id": "q5",
+          "question": "My sister is ___ tall ___ my mom.",
+          "options": ["so / as", "as / as", "as / than", "more / than"],
+          "correct": "B",
+          "explanation": "'As + adjective + as' compares equals."
+        },
+        {
+          "id": "q6",
+          "question": "He speaks ___ loudly ___ I do.",
+          "options": ["as / as", "more / than", "so / as", "as / than"],
+          "correct": "A",
+          "explanation": "'As + adverb + as' compares equals."
+        },
+        {
+          "id": "q7",
+          "question": "She has ___ money ___ a king does.",
+          "options": ["as much / as", "as many / as", "more / than", "as much / than"],
+          "correct": "A",
+          "explanation": "'As much + uncountable noun + as' for quantities."
+        },
+        {
+          "id": "q8",
+          "question": "Mike is ___ calmer now.",
+          "options": ["a lot", "slightly", "much", "far"],
+          "correct": "B",
+          "explanation": "'Slightly' is a mitigator — makes the comparative weaker."
+        },
+        {
+          "id": "q9",
+          "question": "Jane writes ___ more slowly than her classmates.",
+          "options": ["a bit", "much", "far", "a great deal"],
+          "correct": "A",
+          "explanation": "'A bit' is a mitigator — slightly slower."
+        },
+        {
+          "id": "q10",
+          "question": "My results are ___ than yours.",
+          "options": ["gooder", "more good", "better", "best"],
+          "correct": "C",
+          "explanation": "'Good' is irregular: good → better → best."
+        }
+      ]
+    },
+    {
+      "id": "lesson-14-very-synonyms",
+      "title": "Lesson 14: Synonyms for VERY",
+      "description": "Replace 'very + adjective' with a single stronger word.",
+      "questions": [
+        {
+          "id": "q1",
+          "question": "He was ___ when he realized he had won.",
+          "options": ["sad", "ecstatic", "irate", "baffled"],
+          "correct": "B",
+          "explanation": "'Ecstatic' = very happy."
+        },
+        {
+          "id": "q2",
+          "question": "The model is ___ .",
+          "options": ["hideous", "miniscule", "gorgeous", "appalling"],
+          "correct": "C",
+          "explanation": "'Gorgeous' = very beautiful (also 'stunning')."
+        },
+        {
+          "id": "q3",
+          "question": "I think this couch is ___ .",
+          "options": ["hideous", "elated", "perplexed", "gigantic"],
+          "correct": "A",
+          "explanation": "'Hideous' = very ugly."
+        },
+        {
+          "id": "q4",
+          "question": "His sister made his parents ___ proud.",
+          "options": ["awfully", "immensely", "vastly", "exceedingly"],
+          "correct": "B",
+          "explanation": "'Immensely proud' = very proud."
+        },
+        {
+          "id": "q5",
+          "question": "We live ___ different lives.",
+          "options": ["highly", "tremendously", "vastly", "exceedingly"],
+          "correct": "C",
+          "explanation": "'Vastly different' = very different."
+        },
+        {
+          "id": "q6",
+          "question": "The detective was becoming ___ suspicious of the man.",
+          "options": ["awfully", "exceedingly", "immensely", "vastly"],
+          "correct": "B",
+          "explanation": "'Exceedingly suspicious' = very suspicious."
+        },
+        {
+          "id": "q7",
+          "question": "He was ___ by the question.",
+          "options": ["furious", "baffled", "elated", "hideous"],
+          "correct": "B",
+          "explanation": "'Baffled / perplexed' = very confused."
+        },
+        {
+          "id": "q8",
+          "question": "If I get caught sneaking out, my dad will be ___ .",
+          "options": ["furious", "depressed", "ecstatic", "gigantic"],
+          "correct": "A",
+          "explanation": "'Furious / irate' = very angry."
+        },
+        {
+          "id": "q9",
+          "question": "My problems seem ___ compared to his.",
+          "options": ["massive", "miniscule", "atrocious", "gigantic"],
+          "correct": "B",
+          "explanation": "'Miniscule / tiny' = very small."
+        },
+        {
+          "id": "q10",
+          "question": "That's ___ kind of you!",
+          "options": ["awfully", "tremendously", "vastly", "exceedingly"],
+          "correct": "A",
+          "explanation": "'Awfully kind' = very kind (idiomatic positive use of 'awfully')."
+        }
+      ]
+    },
+    {
+      "id": "lesson-15-perfect-tenses",
+      "title": "Lesson 15: Past Simple, Present Perfect, Past Perfect",
+      "description": "Connecting past actions to the present and ordering past events.",
+      "questions": [
+        {
+          "id": "q1",
+          "question": "I ___ here for ten years now.",
+          "options": ["live", "lived", "have lived", "had lived"],
+          "correct": "C",
+          "explanation": "Present Perfect for an action that started in the past and continues now."
+        },
+        {
+          "id": "q2",
+          "question": "They ___ already ___ the movie when we arrived.",
+          "options": ["have / seen", "had / seen", "did / see", "were / seeing"],
+          "correct": "B",
+          "explanation": "Past Perfect for an event that happened before another past event."
+        },
+        {
+          "id": "q3",
+          "question": "Mike ___ to Europe many times.",
+          "options": ["has been", "had been", "went", "is being"],
+          "correct": "A",
+          "explanation": "Present Perfect for life experience without a specific time."
+        },
+        {
+          "id": "q4",
+          "question": "It still ___ been done.",
+          "options": ["isn't", "hasn't", "didn't", "wasn't"],
+          "correct": "B",
+          "explanation": "Present Perfect (passive) — the action is unfinished as of now."
+        },
+        {
+          "id": "q5",
+          "question": "I ___ you before I came over.",
+          "options": ["had tried calling", "have tried calling", "tried calling", "was calling"],
+          "correct": "A",
+          "explanation": "Past Perfect for an event that happened before another past event ('came over')."
+        },
+        {
+          "id": "q6",
+          "question": "They ___ about kids before they got married.",
+          "options": ["didn't talk", "haven't talked", "hadn't talked", "wouldn't talk"],
+          "correct": "C",
+          "explanation": "Past Perfect for an action completed before another past action."
+        },
+        {
+          "id": "q7",
+          "question": "___ you ever ___ Moscow before your trip in 2019?",
+          "options": ["Have / visited", "Did / visit", "Had / visited", "Were / visiting"],
+          "correct": "C",
+          "explanation": "Past Perfect for experience up to a specific past point."
+        }
+      ]
+    },
+    {
+      "id": "lesson-16-conjunctions",
+      "title": "Lesson 16: Conjunctions & Linking Phrases",
+      "description": "Coordinating, subordinating and paired conjunctions.",
+      "questions": [
+        {
+          "id": "q1",
+          "question": "We helped her move, ___ she's a good friend.",
+          "options": ["for", "but", "or", "yet"],
+          "correct": "A",
+          "explanation": "'For' introduces a reason (formal — close to 'because')."
+        },
+        {
+          "id": "q2",
+          "question": "She has two dogs, ___ she doesn't have any cats.",
+          "options": ["so", "but", "or", "for"],
+          "correct": "B",
+          "explanation": "'But' shows contrast / something different from before."
+        },
+        {
+          "id": "q3",
+          "question": "My mom was sick, ___ she called off work.",
+          "options": ["but", "for", "so", "yet"],
+          "correct": "C",
+          "explanation": "'So' introduces a result."
+        },
+        {
+          "id": "q4",
+          "question": "___ he didn't deserve it, he got the promotion.",
+          "options": ["Although", "Because", "Unless", "Whether"],
+          "correct": "A",
+          "explanation": "'Although / though' introduces a contrast clause."
+        },
+        {
+          "id": "q5",
+          "question": "We aren't going ___ my meeting is cancelled.",
+          "options": ["since", "if", "unless", "whether"],
+          "correct": "C",
+          "explanation": "'Unless' = if not."
+        },
+        {
+          "id": "q6",
+          "question": "___ the CEO ___ the COO wanted to hire her.",
+          "options": ["Either / or", "Neither / nor", "Both / and", "Whether / or"],
+          "correct": "C",
+          "explanation": "'Both…and' joins two affirmative items."
+        },
+        {
+          "id": "q7",
+          "question": "___ am I angry, ___ I'm disappointed.",
+          "options": ["Both / and", "Either / or", "Not only / but also", "Neither / nor"],
+          "correct": "C",
+          "explanation": "'Not only…but (also)' adds emphasis. Note the inversion: 'Not only am I…'"
+        },
+        {
+          "id": "q8",
+          "question": "Take an umbrella ___ it rains.",
+          "options": ["if", "unless", "in case", "even if"],
+          "correct": "C",
+          "explanation": "'In case' = as a precaution against the possibility of."
+        },
+        {
+          "id": "q9",
+          "question": "___ the weather, we went to the park.",
+          "options": ["Because of", "Despite", "Although", "Even if"],
+          "correct": "B",
+          "explanation": "'Despite / in spite of' is followed by a noun phrase, not a clause."
+        }
+      ]
+    },
+    {
+      "id": "lesson-17-work-and-job",
+      "title": "Lesson 17: Work and Job",
+      "description": "Job-search verbs and work-related idioms.",
+      "questions": [
+        {
+          "id": "q1",
+          "question": "Sophie is ___ a job.",
+          "options": ["looking after", "looking for", "looking up", "looking forward to"],
+          "correct": "B",
+          "explanation": "'To look for a job' = to search for employment."
+        },
+        {
+          "id": "q2",
+          "question": "I ___ for a job at the factory.",
+          "options": ["asked", "applied", "interviewed", "offered"],
+          "correct": "B",
+          "explanation": "'To apply for a job' = to submit a formal application."
+        },
+        {
+          "id": "q3",
+          "question": "She ___ for the manager position.",
+          "options": ["applied", "interviewed", "offered", "quit"],
+          "correct": "B",
+          "explanation": "'To interview for a job' = to meet and talk about a possible position."
+        },
+        {
+          "id": "q4",
+          "question": "They ___ me the job with a starting salary of 60k.",
+          "options": ["fired", "offered", "applied", "interviewed"],
+          "correct": "B",
+          "explanation": "'To offer someone a job' = to present a job to them."
+        },
+        {
+          "id": "q5",
+          "question": "I'll give my two ___ tomorrow.",
+          "options": ["weeks' notice", "week notice", "weeks notices", "week's notices"],
+          "correct": "A",
+          "explanation": "'Two weeks' notice' (apostrophe after 'weeks') = letting your employer know two weeks before leaving."
+        },
+        {
+          "id": "q6",
+          "question": "Sean was ___ because he kept showing up late.",
+          "options": ["laid off", "fired", "quit", "offered"],
+          "correct": "B",
+          "explanation": "'Fired' = terminated because of something the employee did wrong."
+        },
+        {
+          "id": "q7",
+          "question": "The company ___ 100 employees to save money.",
+          "options": ["fired", "laid off", "quit", "offered"],
+          "correct": "B",
+          "explanation": "'Laid off' = terminated because of the company's situation, not the employee's fault."
+        },
+        {
+          "id": "q8",
+          "question": "___, John! We love what you've done so far.",
+          "options": ["Keep up the good work", "Keep your work up", "Carry on the work", "Get up the good"],
+          "correct": "A",
+          "explanation": "Idiom: 'Keep up the good work' = continue doing well."
+        },
+        {
+          "id": "q9",
+          "question": "He made me do all the ___ work, but he took the credit.",
+          "options": ["clean", "dirty", "rough", "tough"],
+          "correct": "B",
+          "explanation": "'Dirty work' = unpleasant or difficult tasks done for someone else."
+        },
+        {
+          "id": "q10",
+          "question": "You can't keep working for ___ . Find a better job!",
+          "options": ["coins", "peanuts", "crumbs", "pennies"],
+          "correct": "B",
+          "explanation": "'To work for peanuts' = to work for very little money."
+        }
+      ]
+    },
+    {
+      "id": "lesson-18-used-to",
+      "title": "Lesson 18: Used to / Be used to / Get used to",
+      "description": "Past habits, present state, and the process of adaptation.",
+      "questions": [
+        {
+          "id": "q1",
+          "question": "I ___ go to the beach every summer when I was young.",
+          "options": ["use to", "used to", "am used to", "got used to"],
+          "correct": "B",
+          "explanation": "'Used to + infinitive' describes a past habit no longer true."
+        },
+        {
+          "id": "q2",
+          "question": "The school ___ have a pool.",
+          "options": ["didn't use to", "didn't used to", "wasn't used to", "isn't used to"],
+          "correct": "A",
+          "explanation": "Negative of 'used to' is 'didn't use to' (no -d after did)."
+        },
+        {
+          "id": "q3",
+          "question": "Katie ___ taking the subway to work.",
+          "options": ["used to", "is used to", "is getting used to", "use to"],
+          "correct": "B",
+          "explanation": "'Be used to + -ing' = a present state of being accustomed."
+        },
+        {
+          "id": "q4",
+          "question": "Katie still ___ to the traffic.",
+          "options": ["doesn't used", "isn't used", "didn't use", "isn't getting"],
+          "correct": "B",
+          "explanation": "Negative form: 'isn't used to' = isn't yet accustomed."
+        },
+        {
+          "id": "q5",
+          "question": "Slowly she's ___ used to it.",
+          "options": ["been", "getting", "having", "going"],
+          "correct": "B",
+          "explanation": "'Getting used to' = process of becoming accustomed."
+        },
+        {
+          "id": "q6",
+          "question": "___ you ___ to have a dog?",
+          "options": ["Did / use", "Did / used", "Were / used", "Are / used"],
+          "correct": "A",
+          "explanation": "Question form: 'Did + subject + use to + verb'."
+        },
+        {
+          "id": "q7",
+          "question": "She hasn't ___ used to not having that many friends.",
+          "options": ["got", "gotten", "get", "getting"],
+          "correct": "B",
+          "explanation": "Present Perfect: 'has/hasn't gotten used to'."
+        }
+      ]
+    },
+    {
+      "id": "lesson-19-future",
+      "title": "Lesson 19: Future Forms",
+      "description": "Will, going to, present continuous and present simple for the future.",
+      "questions": [
+        {
+          "id": "q1",
+          "question": "I think she ___ pass the exam.",
+          "options": ["passes", "will", "is going to", "is"],
+          "correct": "B",
+          "explanation": "'Will' for predictions based on opinion ('I think…')."
+        },
+        {
+          "id": "q2",
+          "question": "___ you help me move next week?",
+          "options": ["Are / going to", "Will", "Do", "Have"],
+          "correct": "B",
+          "explanation": "'Will' for invitations and requests."
+        },
+        {
+          "id": "q3",
+          "question": "I'm ___ attend her graduation next weekend.",
+          "options": ["will", "going to", "going for", "do"],
+          "correct": "B",
+          "explanation": "'Going to' for intentions and plans already decided."
+        },
+        {
+          "id": "q4",
+          "question": "He ___ the first round at 9 AM tomorrow.",
+          "options": ["plays", "will play", "is playing", "is going to play"],
+          "correct": "C",
+          "explanation": "Present Continuous for fixed future arrangements."
+        },
+        {
+          "id": "q5",
+          "question": "My meeting ___ at 7:30 tomorrow morning.",
+          "options": ["is", "will be", "is going to be", "be"],
+          "correct": "A",
+          "explanation": "Present Simple for schedules and timetables."
+        },
+        {
+          "id": "q6",
+          "question": "She ___ the bus home at 9.",
+          "options": ["catches", "is catching", "will catch", "going to catch"],
+          "correct": "A",
+          "explanation": "Present Simple for fixed schedules."
+        },
+        {
+          "id": "q7",
+          "question": "Look at those clouds! It ___ rain.",
+          "options": ["will", "is going to", "is", "rains"],
+          "correct": "B",
+          "explanation": "'Going to' for predictions based on present evidence."
+        }
+      ]
+    },
+    {
+      "id": "lesson-20-future-perfect",
+      "title": "Lesson 20: Future Continuous & Future Perfect",
+      "description": "Ongoing future actions and actions completed before a future point.",
+      "questions": [
+        {
+          "id": "q1",
+          "question": "I ___ studying all night long.",
+          "options": ["will study", "will be studying", "will have studied", "study"],
+          "correct": "B",
+          "explanation": "Future Continuous = an ongoing action at a future moment."
+        },
+        {
+          "id": "q2",
+          "question": "By noon I ___ the report.",
+          "options": ["will finish", "will be finishing", "will have finished", "finish"],
+          "correct": "C",
+          "explanation": "Future Perfect = action completed before a specific future time."
+        },
+        {
+          "id": "q3",
+          "question": "The class ___ by May.",
+          "options": ["will graduate", "will be graduating", "will have graduated", "graduates"],
+          "correct": "C",
+          "explanation": "Future Perfect — completed before May."
+        },
+        {
+          "id": "q4",
+          "question": "Next year she ___ here for 10 years.",
+          "options": ["will live", "will be living", "will have been living", "lives"],
+          "correct": "C",
+          "explanation": "Future Perfect Continuous = duration of an action up to a future point."
+        },
+        {
+          "id": "q5",
+          "question": "Next week they ___ for three years.",
+          "options": ["will date", "will have been dating", "will be dating", "have dated"],
+          "correct": "B",
+          "explanation": "Future Perfect Continuous emphasises duration leading up to a future moment."
+        },
+        {
+          "id": "q6",
+          "question": "At 9 PM tonight I ___ at my desk.",
+          "options": ["will work", "will have worked", "will be working", "work"],
+          "correct": "C",
+          "explanation": "Future Continuous — action in progress at a specific future time."
+        }
+      ]
+    },
+    {
+      "id": "lesson-21-passive-voice",
+      "title": "Lesson 21: Passive Voice",
+      "description": "Across all tenses, with by / with, and modal passives.",
+      "questions": [
+        {
+          "id": "q1",
+          "question": "All the blog posts ___ by our team.",
+          "options": ["are written", "is written", "writes", "have written"],
+          "correct": "A",
+          "explanation": "Present Simple Passive: 'are/is + V3'."
+        },
+        {
+          "id": "q2",
+          "question": "The sink ___ as we speak.",
+          "options": ["is fixed", "is being fixed", "has fixed", "fixes"],
+          "correct": "B",
+          "explanation": "Present Continuous Passive: 'is/are being + V3'."
+        },
+        {
+          "id": "q3",
+          "question": "The issue ___ already ___ discussed.",
+          "options": ["has / been", "have / been", "had / been", "is / been"],
+          "correct": "A",
+          "explanation": "Present Perfect Passive: 'has/have been + V3'."
+        },
+        {
+          "id": "q4",
+          "question": "We ___ to do this job.",
+          "options": ["hired", "were hired", "have hired", "are hiring"],
+          "correct": "B",
+          "explanation": "Past Simple Passive: 'were/was + V3'."
+        },
+        {
+          "id": "q5",
+          "question": "The packages ___ delivered before we arrived.",
+          "options": ["had been", "have been", "were", "are"],
+          "correct": "A",
+          "explanation": "Past Perfect Passive: 'had been + V3'."
+        },
+        {
+          "id": "q6",
+          "question": "New restrictions were introduced ___ the government.",
+          "options": ["with", "of", "by", "from"],
+          "correct": "C",
+          "explanation": "Use 'by' to say who or what performs the action."
+        },
+        {
+          "id": "q7",
+          "question": "This cake was made ___ wholesome flour.",
+          "options": ["by", "with", "of", "from"],
+          "correct": "B",
+          "explanation": "Use 'with' to say what materials were used."
+        },
+        {
+          "id": "q8",
+          "question": "These issues ___ ___ discussed ASAP.",
+          "options": ["should / be", "should / been", "must / have", "have / be"],
+          "correct": "A",
+          "explanation": "Modal passive: 'modal + be + V3'."
+        },
+        {
+          "id": "q9",
+          "question": "The funds ___ on time.",
+          "options": ["won't release", "won't be released", "aren't releasing", "haven't released"],
+          "correct": "B",
+          "explanation": "Future Simple Passive: 'will be + V3' (negative: won't be released)."
+        }
+      ]
+    },
+    {
+      "id": "lesson-22-causatives",
+      "title": "Lesson 22: Causatives",
+      "description": "Have / get something done; let, allow, make, force, require.",
+      "questions": [
+        {
+          "id": "q1",
+          "question": "John ___ the house painted (someone else painted it).",
+          "options": ["painted", "had", "did", "made"],
+          "correct": "B",
+          "explanation": "'Have something done' = pay/ask someone else to do it."
+        },
+        {
+          "id": "q2",
+          "question": "I got my hair ___ .",
+          "options": ["do", "doing", "done", "did"],
+          "correct": "C",
+          "explanation": "'Get + object + V3' (past participle) — causative structure."
+        },
+        {
+          "id": "q3",
+          "question": "We'll ___ the car ___ by vacation.",
+          "options": ["have / fix", "have / fixed", "do / fix", "make / fixing"],
+          "correct": "B",
+          "explanation": "'Have + object + V3' — same causative pattern in the future."
+        },
+        {
+          "id": "q4",
+          "question": "My mom ___ me go to my friend's house.",
+          "options": ["let", "allowed", "made", "forced"],
+          "correct": "A",
+          "explanation": "'Let + object + bare infinitive (no 'to')'."
+        },
+        {
+          "id": "q5",
+          "question": "My mom ___ me to go to my friend's house.",
+          "options": ["let", "allowed", "made", "permitted"],
+          "correct": "B",
+          "explanation": "'Allow / permit + object + to + verb' (with 'to')."
+        },
+        {
+          "id": "q6",
+          "question": "Children ___ to swim in the pool.",
+          "options": ["are letting", "are permitted", "let", "permit"],
+          "correct": "B",
+          "explanation": "Passive: 'are permitted to + verb'."
+        },
+        {
+          "id": "q7",
+          "question": "Our teacher ___ us stay after class.",
+          "options": ["forced", "made", "required", "allowed"],
+          "correct": "B",
+          "explanation": "'Make + object + bare infinitive' (no 'to')."
+        },
+        {
+          "id": "q8",
+          "question": "My school ___ us ___ wear a uniform.",
+          "options": ["makes / to", "requires / to", "lets / to", "permits / —"],
+          "correct": "B",
+          "explanation": "'Require + object + to + verb' (with 'to')."
+        }
+      ]
+    },
+    {
+      "id": "lesson-23-infinitive-gerund",
+      "title": "Lesson 23: Infinitive & Gerund",
+      "description": "When to use to + verb vs. -ing form after verbs and prepositions.",
+      "questions": [
+        {
+          "id": "q1",
+          "question": "I agreed ___ to the movies with him.",
+          "options": ["go", "going", "to go", "to going"],
+          "correct": "C",
+          "explanation": "After 'agree' use the infinitive."
+        },
+        {
+          "id": "q2",
+          "question": "We decided ___ to have kids.",
+          "options": ["wait", "waiting", "to wait", "waited"],
+          "correct": "C",
+          "explanation": "After 'decide' use the infinitive."
+        },
+        {
+          "id": "q3",
+          "question": "I went to the grocery store ___ some milk.",
+          "options": ["pick up", "picking up", "to pick up", "for pick up"],
+          "correct": "C",
+          "explanation": "Infinitive of purpose answers 'why?'."
+        },
+        {
+          "id": "q4",
+          "question": "Nick is too busy ___ us.",
+          "options": ["help", "helping", "to help", "for help"],
+          "correct": "C",
+          "explanation": "After 'too / enough' use an infinitive."
+        },
+        {
+          "id": "q5",
+          "question": "Mike is old enough ___ home alone.",
+          "options": ["stay", "staying", "to stay", "for stay"],
+          "correct": "C",
+          "explanation": "'Adjective + enough + to + verb'."
+        },
+        {
+          "id": "q6",
+          "question": "___ is good for your health.",
+          "options": ["Walk", "To walk", "Walking", "Walked"],
+          "correct": "C",
+          "explanation": "Use a gerund as the subject of a sentence — sounds more natural."
+        },
+        {
+          "id": "q7",
+          "question": "You will feel better after ___ a relaxing bath.",
+          "options": ["take", "taking", "to take", "took"],
+          "correct": "B",
+          "explanation": "After a preposition ('after') use a gerund."
+        },
+        {
+          "id": "q8",
+          "question": "I enjoy ___ in my free time.",
+          "options": ["paint", "painting", "to paint", "painted"],
+          "correct": "B",
+          "explanation": "After 'enjoy' use a gerund."
+        },
+        {
+          "id": "q9",
+          "question": "Josh hates ___ alone.",
+          "options": ["be", "to being", "being", "been"],
+          "correct": "C",
+          "explanation": "After 'hate' a gerund is most common (infinitive also possible)."
+        },
+        {
+          "id": "q10",
+          "question": "There's no use ___ . She won't answer.",
+          "options": ["try", "to try", "trying", "tried"],
+          "correct": "C",
+          "explanation": "Fixed expression: 'there's no use + -ing' / 'there's no point in + -ing'."
+        },
+        {
+          "id": "q11",
+          "question": "She is interested ___ us.",
+          "options": ["in helping", "to help", "help", "for help"],
+          "correct": "A",
+          "explanation": "'Interested in + -ing' (preposition + gerund)."
+        },
+        {
+          "id": "q12",
+          "question": "She saved money ___ all summer.",
+          "options": ["work", "to work", "by working", "by work"],
+          "correct": "C",
+          "explanation": "After 'by' use a gerund (-ing)."
+        },
+        {
+          "id": "q13",
+          "question": "I would like ___ in this apartment.",
+          "options": ["stay", "staying", "to stay", "to staying"],
+          "correct": "C",
+          "explanation": "After 'would like / love / prefer' use the infinitive for a specific preference."
+        }
+      ]
+    },
+    {
+      "id": "lesson-24-zero-first-conditional",
+      "title": "Lesson 24: Zero & First Conditional",
+      "description": "Facts and real future possibilities.",
+      "questions": [
+        {
+          "id": "q1",
+          "question": "If water ___ 0°C, it freezes.",
+          "options": ["reach", "reaches", "will reach", "would reach"],
+          "correct": "B",
+          "explanation": "Zero conditional for facts: 'If + present simple, present simple'."
+        },
+        {
+          "id": "q2",
+          "question": "If babies ___ eat, they cry.",
+          "options": ["don't", "won't", "wouldn't", "didn't"],
+          "correct": "A",
+          "explanation": "Zero conditional uses present simple in both clauses."
+        },
+        {
+          "id": "q3",
+          "question": "If you don't call her, she ___ really upset.",
+          "options": ["is", "was", "will be", "would be"],
+          "correct": "C",
+          "explanation": "First conditional: 'If + present simple, will + infinitive'."
+        },
+        {
+          "id": "q4",
+          "question": "___ she calls tomorrow, they may not give her a refund.",
+          "options": ["If", "Unless", "Even if", "Whether"],
+          "correct": "B",
+          "explanation": "'Unless' = if not — same meaning as 'if she doesn't call'."
+        },
+        {
+          "id": "q5",
+          "question": "If it ___ tomorrow, will you go to the museum?",
+          "options": ["rain", "rains", "will rain", "rained"],
+          "correct": "B",
+          "explanation": "First conditional uses present simple in the if-clause."
+        },
+        {
+          "id": "q6",
+          "question": "If more people donate, we ___ able to find a cure.",
+          "options": ["are", "might be", "would be", "had been"],
+          "correct": "B",
+          "explanation": "'May / might + verb' is also possible in the main clause of the first conditional."
+        }
+      ]
+    },
+    {
+      "id": "lesson-25-second-third-conditional",
+      "title": "Lesson 25: Second & Third Conditional",
+      "description": "Imaginary present/future and impossible past situations.",
+      "questions": [
+        {
+          "id": "q1",
+          "question": "My friends ___ help me if I ___ them to.",
+          "options": ["will / ask", "would / asked", "would / would ask", "had / asked"],
+          "correct": "B",
+          "explanation": "Second conditional: 'If + past simple, would + infinitive'."
+        },
+        {
+          "id": "q2",
+          "question": "I would achieve so much more if I ___ more organized.",
+          "options": ["am", "was/were", "had been", "would be"],
+          "correct": "B",
+          "explanation": "Second conditional uses past simple in the if-clause; 'were' is preferred in formal English."
+        },
+        {
+          "id": "q3",
+          "question": "If everyone had voted, we ___ this problem.",
+          "options": ["wouldn't have had", "wouldn't have", "didn't have", "hadn't had"],
+          "correct": "A",
+          "explanation": "Third conditional: 'If + past perfect, would have + V3'."
+        },
+        {
+          "id": "q4",
+          "question": "___ she ___ 'yes' if you ___ her?",
+          "options": ["Did / say / asked", "Would / have said / had asked", "Will / say / ask", "Had / said / had asked"],
+          "correct": "B",
+          "explanation": "Third conditional question form."
+        },
+        {
+          "id": "q5",
+          "question": "If flights ___ cheaper, they could've gone to Rome.",
+          "options": ["were", "had been", "would have been", "are"],
+          "correct": "B",
+          "explanation": "Third conditional — past perfect in the if-clause."
+        },
+        {
+          "id": "q6",
+          "question": "If I ___ more money when I was young, I would've traveled more.",
+          "options": ["have had", "had", "had had", "would had"],
+          "correct": "C",
+          "explanation": "Past perfect of 'have' = 'had had' (yes, double 'had')."
+        },
+        {
+          "id": "q7",
+          "question": "If she didn't complain so much, more people ___ her.",
+          "options": ["liked", "would like", "had liked", "will like"],
+          "correct": "B",
+          "explanation": "Second conditional: imaginary present situation."
+        }
+      ]
+    },
+    {
+      "id": "lesson-26-mixed-conditional",
+      "title": "Lesson 26: Mixed Conditional",
+      "description": "When the if-clause and main clause refer to different times.",
+      "questions": [
+        {
+          "id": "q1",
+          "question": "If I ___ late, I would be at work already.",
+          "options": ["didn't wake up", "hadn't woken up", "wouldn't wake up", "wasn't waking up"],
+          "correct": "B",
+          "explanation": "Past condition (past perfect) → present result (would + infinitive)."
+        },
+        {
+          "id": "q2",
+          "question": "If I were you, I ___ for that job.",
+          "options": ["would apply", "would have applied", "had applied", "applied"],
+          "correct": "B",
+          "explanation": "Present condition ('were you') → past result ('would have applied')."
+        },
+        {
+          "id": "q3",
+          "question": "We ___ moving in together tomorrow if he ___ .",
+          "options": ["would be / hadn't cheated", "would have been / didn't cheat", "are / hasn't cheated", "had been / wouldn't cheat"],
+          "correct": "A",
+          "explanation": "Past condition (past perfect) → future/present result ('would be moving')."
+        },
+        {
+          "id": "q4",
+          "question": "If we ___ paying attention, he ___ less angry.",
+          "options": ["had been / might be", "were / would have been", "are / will be", "would have / had been"],
+          "correct": "A",
+          "explanation": "Past condition → present result."
+        },
+        {
+          "id": "q5",
+          "question": "I ___ for coffee if my sister wasn't coming Friday.",
+          "options": ["would meet", "would have met", "had met", "will meet"],
+          "correct": "B",
+          "explanation": "Present condition ('wasn't coming') → past result ('would have met')."
+        }
+      ]
+    },
+    {
+      "id": "lesson-27-wish-rather",
+      "title": "Lesson 27: I wish / I'd rather",
+      "description": "Expressing regrets, annoyance, and preferences.",
+      "questions": [
+        {
+          "id": "q1",
+          "question": "I wish I ___ taller.",
+          "options": ["am", "was/were", "had been", "will be"],
+          "correct": "B",
+          "explanation": "'Wish + past simple' = unreal desire about the present."
+        },
+        {
+          "id": "q2",
+          "question": "I wish he ___ me.",
+          "options": ["didn't tell", "hadn't told", "wouldn't tell", "doesn't tell"],
+          "correct": "B",
+          "explanation": "'Wish + past perfect' = regret about the past."
+        },
+        {
+          "id": "q3",
+          "question": "I wish you ___ whistling. I'm trying to study!",
+          "options": ["stop", "stopped", "would stop", "had stopped"],
+          "correct": "C",
+          "explanation": "'Wish + would' expresses annoyance with another person's behavior."
+        },
+        {
+          "id": "q4",
+          "question": "My dad ___ go to the museum instead of the movies.",
+          "options": ["would rather", "had rather", "rather", "is rather"],
+          "correct": "A",
+          "explanation": "'Would rather + bare infinitive' for present preferences."
+        },
+        {
+          "id": "q5",
+          "question": "I would rather not ___ to that party last night.",
+          "options": ["go", "went", "have gone", "going"],
+          "correct": "C",
+          "explanation": "'Would rather (not) + have + V3' for preferences about the past."
+        },
+        {
+          "id": "q6",
+          "question": "John would rather I ___ him up.",
+          "options": ["pick", "picked", "had picked", "would pick"],
+          "correct": "B",
+          "explanation": "'Would rather + subject + past simple' to refer to present/future."
+        },
+        {
+          "id": "q7",
+          "question": "I'd rather you ___ her my secret.",
+          "options": ["didn't tell", "hadn't told", "don't tell", "wouldn't tell"],
+          "correct": "B",
+          "explanation": "'Would rather + subject + past perfect' refers to the past."
+        },
+        {
+          "id": "q8",
+          "question": "He would ___ rather see a movie than go to the gym.",
+          "options": ["very", "much", "so", "too"],
+          "correct": "B",
+          "explanation": "'Much rather' is an intensifier — 'a lot more' would prefer."
+        }
+      ]
+    },
+    {
+      "id": "lesson-28-travel",
+      "title": "Lesson 28: Travel Idioms",
+      "description": "Idiomatic expressions used when talking about travel and journeys.",
+      "questions": [
+        {
+          "id": "q1",
+          "question": "It's getting late. We've gotta ___ the road.",
+          "options": ["walk", "hit", "take", "make"],
+          "correct": "B",
+          "explanation": "'Hit the road' = leave, get going."
+        },
+        {
+          "id": "q2",
+          "question": "We're only away for the weekend, so let's pack ___ .",
+          "options": ["light", "lite", "small", "low"],
+          "correct": "A",
+          "explanation": "'To pack light' = bring only what is needed."
+        },
+        {
+          "id": "q3",
+          "question": "He travels constantly — he basically ___ out of a suitcase.",
+          "options": ["lives", "stays", "works", "sleeps"],
+          "correct": "A",
+          "explanation": "'To live out of a suitcase' = to travel a lot."
+        },
+        {
+          "id": "q4",
+          "question": "I like to go off the ___ track when I travel.",
+          "options": ["beat", "beating", "beaten", "well-trod"],
+          "correct": "C",
+          "explanation": "'Off the beaten track' = to less common, less touristy places."
+        },
+        {
+          "id": "q5",
+          "question": "Whatever ___ your boat!",
+          "options": ["floats", "rocks", "moves", "rows"],
+          "correct": "A",
+          "explanation": "'Whatever floats your boat' = whatever you like / makes you happy."
+        },
+        {
+          "id": "q6",
+          "question": "I'm in the ___ boat as you. I don't feel challenged.",
+          "options": ["same", "exact", "similar", "very"],
+          "correct": "A",
+          "explanation": "'In the same boat' = in the same situation."
+        },
+        {
+          "id": "q7",
+          "question": "Sometimes you have to take the road ___ traveled.",
+          "options": ["less", "more", "least", "lesser"],
+          "correct": "A",
+          "explanation": "'The road less traveled' = a unique, non-typical path in life."
+        }
+      ]
+    },
+    {
+      "id": "lesson-29-phrasal-verbs",
+      "title": "Lesson 29: Phrasal Verbs",
+      "description": "Common multi-part verbs in everyday and business English.",
+      "questions": [
+        {
+          "id": "q1",
+          "question": "Can you turn the radio ___ ? I love this song.",
+          "options": ["up", "down", "off", "on"],
+          "correct": "A",
+          "explanation": "'Turn up' = increase volume or strength."
+        },
+        {
+          "id": "q2",
+          "question": "They ___ the game due to weather.",
+          "options": ["called on", "called off", "called up", "called for"],
+          "correct": "B",
+          "explanation": "'Call off' = cancel."
+        },
+        {
+          "id": "q3",
+          "question": "He ___ across some old photos while cleaning.",
+          "options": ["came", "took", "got", "ran"],
+          "correct": "A",
+          "explanation": "'Come across something' = find unexpectedly."
+        },
+        {
+          "id": "q4",
+          "question": "Mary and Steve ___ up with a great idea.",
+          "options": ["came", "made", "got", "ended"],
+          "correct": "A",
+          "explanation": "'Come up with' = think of, invent, devise."
+        },
+        {
+          "id": "q5",
+          "question": "I'm ___ on you to help me move.",
+          "options": ["putting", "counting", "looking", "calling"],
+          "correct": "B",
+          "explanation": "'Count on someone' = rely on / depend on someone."
+        },
+        {
+          "id": "q6",
+          "question": "He ___ after his grandfather — same eyes, same temper.",
+          "options": ["takes", "looks", "comes", "puts"],
+          "correct": "A",
+          "explanation": "'Take after someone' = resemble in appearance or character."
+        },
+        {
+          "id": "q7",
+          "question": "The army ___ over the city in just a few hours.",
+          "options": ["took", "got", "gave", "put"],
+          "correct": "A",
+          "explanation": "'Take over' = gain control."
+        },
+        {
+          "id": "q8",
+          "question": "We're ___ forward to your wedding.",
+          "options": ["taking", "looking", "putting", "moving"],
+          "correct": "B",
+          "explanation": "'Look forward to + -ing' = anticipate eagerly."
+        },
+        {
+          "id": "q9",
+          "question": "She always ___ up our names.",
+          "options": ["mixes", "calls", "puts", "takes"],
+          "correct": "A",
+          "explanation": "'Mix up' = confuse / get things confused."
+        },
+        {
+          "id": "q10",
+          "question": "Let's ___ it off until Monday.",
+          "options": ["call", "put", "get", "look"],
+          "correct": "B",
+          "explanation": "'Put off' = postpone."
+        }
+      ]
+    },
+    {
+      "id": "extra-needn-have",
+      "title": "Extra: Needn't have / Didn't have to / Shouldn't have",
+      "description": "Three subtle past forms about (un)necessary actions.",
+      "questions": [
+        {
+          "id": "q1",
+          "question": "Russians ___ get a visa for that country — they're visa-free.",
+          "options": ["needn't have", "didn't have to", "shouldn't have", "mustn't have"],
+          "correct": "B",
+          "explanation": "'Didn't have to' = it wasn't necessary AND probably you didn't do it."
+        },
+        {
+          "id": "q2",
+          "question": "I ___ bought a suit. The dress code turned out to be casual.",
+          "options": ["needn't have", "didn't have to", "shouldn't", "wouldn't"],
+          "correct": "A",
+          "explanation": "'Needn't have done' = you did it but it wasn't necessary."
+        },
+        {
+          "id": "q3",
+          "question": "I ___ bought that suit — I can't afford it.",
+          "options": ["needn't have", "didn't have to", "shouldn't have", "couldn't have"],
+          "correct": "C",
+          "explanation": "'Shouldn't have done' = regret + it was a mistake to do it."
+        },
+        {
+          "id": "q4",
+          "question": "He ___ to train for the marathon — he was already fit enough.",
+          "options": ["needn't", "didn't have", "shouldn't", "mustn't"],
+          "correct": "B",
+          "explanation": "'Didn't have to + verb' = no obligation; the action wasn't necessary."
+        },
+        {
+          "id": "q5",
+          "question": "We ___ have brought our laptops; the meeting was cancelled.",
+          "options": ["needn't", "didn't have", "shouldn't", "mustn't"],
+          "correct": "A",
+          "explanation": "We brought them, but it turned out to be unnecessary — 'needn't have'."
+        }
+      ]
+    },
+    {
+      "id": "extra-few-little",
+      "title": "Extra: few / a few / little / a little",
+      "description": "Quick drill on the four classic quantifiers.",
+      "questions": [
+        {
+          "id": "q1",
+          "question": "We need to hurry — there's ___ time left.",
+          "options": ["few", "a few", "little", "a little"],
+          "correct": "C",
+          "explanation": "'Little' (no 'a') with uncountable noun = almost no time."
+        },
+        {
+          "id": "q2",
+          "question": "Don't worry, we still have ___ time.",
+          "options": ["few", "a few", "little", "a little"],
+          "correct": "D",
+          "explanation": "'A little' = some / enough (positive) with uncountable nouns."
+        },
+        {
+          "id": "q3",
+          "question": "He has ___ friends — he sometimes feels lonely.",
+          "options": ["few", "a few", "little", "a little"],
+          "correct": "A",
+          "explanation": "'Few' (no 'a') = almost none, with countable nouns."
+        },
+        {
+          "id": "q4",
+          "question": "Let me invite ___ friends over for dinner.",
+          "options": ["few", "a few", "little", "a little"],
+          "correct": "B",
+          "explanation": "'A few' = some / a small but positive number, with countable nouns."
+        },
+        {
+          "id": "q5",
+          "question": "Very ___ people understand this topic well.",
+          "options": ["few", "a few", "little", "a little"],
+          "correct": "A",
+          "explanation": "'Very few' (countable, negative) = almost no people."
+        }
+      ]
+    }
+  ]
+}

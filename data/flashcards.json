@@ -1,0 +1,2903 @@
+{
+  "decks": [
+    {
+      "id": "business-idioms",
+      "title": "Business Idioms",
+      "description": "Common idioms for work conversations and meetings.",
+      "cards": [
+        {
+          "id": "c1",
+          "front": "Hands are tied",
+          "back": "Unable to act or make decisions because of rules or constraints.",
+          "example": "I'd love to approve your request, but my hands are tied by company policy."
+        },
+        {
+          "id": "c2",
+          "front": "To get the ball rolling",
+          "back": "To start a project or activity.",
+          "example": "We need to get the ball rolling on this project before the deadline approaches."
+        },
+        {
+          "id": "c3",
+          "front": "The bottom line",
+          "back": "The most important point; what really matters.",
+          "example": "The bottom line is that we need to finish the project on time, no matter what."
+        },
+        {
+          "id": "c4",
+          "front": "To cut corners",
+          "back": "To sacrifice quality or skip steps to save time or money.",
+          "example": "If we cut corners on safety, it could lead to serious consequences."
+        },
+        {
+          "id": "c5",
+          "front": "Up in the air",
+          "back": "Undecided, uncertain, not yet finalized.",
+          "example": "The launch date of the new product is still up in the air."
+        },
+        {
+          "id": "c6",
+          "front": "Back to square one",
+          "back": "To restart from the beginning after a setback.",
+          "example": "We lost all the project data due to a system crash, so now we are back to square one."
+        },
+        {
+          "id": "c7",
+          "front": "To learn the ropes",
+          "back": "To start understanding how things work in a new role or environment.",
+          "example": "It took me a few weeks to learn the ropes at my new job, but now I feel confident."
+        },
+        {
+          "id": "c8",
+          "front": "Between a rock and a hard place",
+          "back": "In a difficult situation with no good option.",
+          "example": "I'm between a rock and a hard place — if I accept the promotion, I'll have more stress; if I refuse, I might not get another chance."
+        },
+        {
+          "id": "c9",
+          "front": "From the ground up",
+          "back": "From the very beginning, with nothing existing before.",
+          "example": "The start-up was built from the ground up, with no external funding."
+        },
+        {
+          "id": "c10",
+          "front": "To get down to business",
+          "back": "To start working seriously and focus on the main task.",
+          "example": "We don't have much time, so let's get down to business immediately."
+        },
+        {
+          "id": "c11",
+          "front": "To get someone up to speed",
+          "back": "To provide the latest information so they can catch up.",
+          "example": "Since you just joined the project, let me get you up to speed on our current progress."
+        },
+        {
+          "id": "c12",
+          "front": "To touch base",
+          "back": "To briefly connect with someone to discuss updates or check progress.",
+          "example": "Let's touch base on Friday to align on next week's priorities."
+        },
+        {
+          "id": "c13",
+          "front": "To bring to the table",
+          "back": "To offer skills, ideas or experience that are useful in a discussion.",
+          "example": "We need a partner who can bring fresh ideas and innovative strategies to the table."
+        },
+        {
+          "id": "c14",
+          "front": "To rock the boat",
+          "back": "To cause trouble or disrupt a stable situation.",
+          "example": "He knew the decision was unfair, but he didn't want to rock the boat."
+        },
+        {
+          "id": "c15",
+          "front": "On the ball",
+          "back": "Alert, quick-thinking, capable of handling tasks efficiently.",
+          "example": "We need someone who is really on the ball to manage this project."
+        },
+        {
+          "id": "c16",
+          "front": "To hit the nail on the head",
+          "back": "To be exactly right; to identify the core issue precisely.",
+          "example": "John hit the nail on the head — we need better client support."
+        },
+        {
+          "id": "c17",
+          "front": "To raise the bar",
+          "back": "To set higher standards.",
+          "example": "We need to raise the bar on customer service to stay competitive."
+        },
+        {
+          "id": "c18",
+          "front": "To give the green light",
+          "back": "To approve or allow someone to start a project.",
+          "example": "The manager gave us the green light to launch the new marketing campaign."
+        },
+        {
+          "id": "c19",
+          "front": "To put all your eggs in one basket",
+          "back": "To risk everything on a single plan or option.",
+          "example": "Investing all our budget in one marketing channel is risky — we shouldn't put all our eggs in one basket."
+        },
+        {
+          "id": "c20",
+          "front": "To cut one's losses",
+          "back": "To stop investing time or money in something that is failing.",
+          "example": "The project has already gone over budget with no results — it's time to cut our losses and move on."
+        },
+        {
+          "id": "c21",
+          "front": "To work against the clock",
+          "back": "To have very little time to complete something.",
+          "example": "We're working against the clock to finalize the presentation before the client meeting."
+        },
+        {
+          "id": "c22",
+          "front": "To go the extra mile",
+          "back": "To put in extra effort beyond what is required or expected.",
+          "example": "Our customer service team always goes the extra mile to ensure client satisfaction."
+        },
+        {
+          "id": "c23",
+          "front": "To pull the plug",
+          "back": "To stop a project or activity, especially one that is failing.",
+          "example": "The company decided to pull the plug on the failing product line due to low sales."
+        },
+        {
+          "id": "c24",
+          "front": "The ball is in your court",
+          "back": "It is now someone else's turn to take action or make a decision.",
+          "example": "We've sent the revised contract to the client — now the ball is in their court to approve or request changes."
+        },
+        {
+          "id": "c25",
+          "front": "To get your foot in the door",
+          "back": "To take a first step toward a bigger opportunity.",
+          "example": "This project is our chance to get our foot in the door with a major investor."
+        },
+        {
+          "id": "c26",
+          "front": "In the loop / out of the loop",
+          "back": "To be informed (or uninformed) about important updates.",
+          "example": "Please keep me in the loop about any updates on the project."
+        },
+        {
+          "id": "c27",
+          "front": "Back to the drawing board",
+          "back": "To start planning again from scratch after a failed attempt.",
+          "example": "The client rejected our proposal, so we have to go back to the drawing board and revise our strategy."
+        },
+        {
+          "id": "c28",
+          "front": "To corner the market",
+          "back": "To dominate a particular market segment.",
+          "example": "The company cornered the market in organic foods."
+        },
+        {
+          "id": "c29",
+          "front": "A long shot",
+          "back": "Something that is unlikely to happen or succeed.",
+          "example": "Trying to win these contracts might be a long shot, but it's worth the effort."
+        },
+        {
+          "id": "c30",
+          "front": "To twist someone's arm",
+          "back": "To persuade someone (often reluctantly) to do something.",
+          "example": "I had to twist my manager's arm to approve the budget increase, but he finally agreed."
+        }
+      ]
+    },
+    {
+      "id": "vocabulary-verbs",
+      "title": "Vocabulary — Verbs",
+      "description": "High-value verbs for business and analytical writing.",
+      "cards": [
+        {
+          "id": "c1",
+          "front": "To convey",
+          "back": "To communicate something clearly.",
+          "example": "In my previous job it was important for me to convey my insights and point of view clearly to my colleagues."
+        },
+        {
+          "id": "c2",
+          "front": "To compile",
+          "back": "To collect information or data from various sources.",
+          "example": "I compiled data to get a proper view of the situation and organized it in one tool."
+        },
+        {
+          "id": "c3",
+          "front": "To deploy",
+          "back": "To put something into use or action.",
+          "example": "The company will deploy the new product into the market next quarter."
+        },
+        {
+          "id": "c4",
+          "front": "To thrive",
+          "back": "To develop or succeed very well.",
+          "example": "The company continues to thrive despite the crisis."
+        },
+        {
+          "id": "c5",
+          "front": "To undermine",
+          "back": "To weaken someone or something gradually or secretly.",
+          "example": "Leaking confidential information undermines the company's reputation."
+        },
+        {
+          "id": "c6",
+          "front": "To capitalize on",
+          "back": "To use a situation or opportunity to gain benefit.",
+          "example": "We should capitalize on the growing demand for eco-friendly products."
+        },
+        {
+          "id": "c7",
+          "front": "To accelerate",
+          "back": "To increase the pace; to make something faster.",
+          "example": "The company is trying to accelerate the development process."
+        },
+        {
+          "id": "c8",
+          "front": "To illuminate",
+          "back": "To clarify, explain, or bring attention to something.",
+          "example": "Let me illuminate this issue so everyone understands the risks."
+        },
+        {
+          "id": "c9",
+          "front": "To determine",
+          "back": "To establish or decide something firmly.",
+          "example": "We need to determine the root cause before proposing a solution."
+        },
+        {
+          "id": "c10",
+          "front": "To persuade",
+          "back": "To convince someone to do or believe something.",
+          "example": "He persuaded me to apply for the job."
+        },
+        {
+          "id": "c11",
+          "front": "To maintain",
+          "back": "To keep something in a particular state or condition.",
+          "example": "It's important to maintain a healthy lifestyle."
+        },
+        {
+          "id": "c12",
+          "front": "To define",
+          "back": "To explain or describe the meaning or scope of something.",
+          "example": "We need to define the project's goals before starting."
+        },
+        {
+          "id": "c13",
+          "front": "To admire",
+          "back": "To respect and appreciate someone or something.",
+          "example": "I really admire her leadership skills."
+        },
+        {
+          "id": "c14",
+          "front": "To attend",
+          "back": "To participate in or be present at an event.",
+          "example": "I will attend the conference next week."
+        },
+        {
+          "id": "c15",
+          "front": "To refine",
+          "back": "To improve something by making small changes.",
+          "example": "We need to refine our strategy before launching the product."
+        },
+        {
+          "id": "c16",
+          "front": "To emphasize",
+          "back": "To give special importance or attention to something.",
+          "example": "During the presentation, he emphasized the importance of customer satisfaction."
+        },
+        {
+          "id": "c17",
+          "front": "To perceive",
+          "back": "To understand or interpret something in a particular way.",
+          "example": "Customers perceive our brand as high quality and reliable."
+        },
+        {
+          "id": "c18",
+          "front": "To stumble",
+          "back": "To softly acknowledge a mistake or difficulty without blaming.",
+          "example": "We stumbled a bit in aligning the forecast with the sales targets, but we have already adjusted our approach."
+        },
+        {
+          "id": "c19",
+          "front": "To get rid of",
+          "back": "To remove or dispose of something unwanted.",
+          "example": "We should get rid of unnecessary expenses to save money."
+        },
+        {
+          "id": "c20",
+          "front": "To occur",
+          "back": "To happen or take place.",
+          "example": "Changes in the market occur all the time."
+        },
+        {
+          "id": "c21",
+          "front": "To imply",
+          "back": "To suggest something indirectly without saying it directly.",
+          "example": "Sorry, what are you implying?"
+        },
+        {
+          "id": "c22",
+          "front": "To hint at",
+          "back": "To indicate something subtly or indirectly.",
+          "example": "He hinted at a possible bonus next quarter."
+        },
+        {
+          "id": "c23",
+          "front": "To recap",
+          "back": "To summarize briefly the main points of a discussion.",
+          "example": "Let me quickly recap what we discussed in the meeting."
+        },
+        {
+          "id": "c24",
+          "front": "To utilize",
+          "back": "To make practical and effective use of something.",
+          "example": "We need to better utilize the data we already collect."
+        },
+        {
+          "id": "c25",
+          "front": "To approach",
+          "back": "To deal with a problem or task; or to come close to.",
+          "example": "Let's approach this problem from a different angle."
+        },
+        {
+          "id": "c26",
+          "front": "To acknowledge",
+          "back": "To accept or admit something; to recognize someone's effort.",
+          "example": "I'd like to acknowledge the team's hard work on this project."
+        },
+        {
+          "id": "c27",
+          "front": "To overcome",
+          "back": "To successfully deal with a difficulty or obstacle.",
+          "example": "She overcame many obstacles to reach this position."
+        },
+        {
+          "id": "c28",
+          "front": "To fathom",
+          "back": "To understand something fully (often used in negatives).",
+          "example": "I can't fathom why he made that choice."
+        },
+        {
+          "id": "c29",
+          "front": "To abolish",
+          "back": "To officially end or eliminate something (a law, system, practice).",
+          "example": "The new regulation abolishes several outdated procedures."
+        },
+        {
+          "id": "c30",
+          "front": "To establish",
+          "back": "To set up something firmly; to create on a long-term basis.",
+          "example": "The company decided to establish a new product line in the digital domain."
+        }
+      ]
+    },
+    {
+      "id": "vocabulary-adjectives",
+      "title": "Vocabulary — Adjectives",
+      "description": "Adjectives for describing things, projects and ideas at work.",
+      "cards": [
+        {
+          "id": "c1",
+          "front": "Reliable",
+          "back": "Proven and stable; can be trusted.",
+          "example": "We need a reliable source of information for the report."
+        },
+        {
+          "id": "c2",
+          "front": "Sketchy",
+          "back": "Unclear, suspicious, lacking detail.",
+          "example": "The contract terms seemed sketchy, so we decided not to sign it."
+        },
+        {
+          "id": "c3",
+          "front": "Suspicious",
+          "back": "Causing mistrust or doubt.",
+          "example": "The sudden change in the report figures seemed suspicious to the auditors."
+        },
+        {
+          "id": "c4",
+          "front": "Imposing",
+          "back": "Large and impressive in appearance or presence.",
+          "example": "He has an imposing presence that makes everyone listen when he speaks."
+        },
+        {
+          "id": "c5",
+          "front": "Decent",
+          "back": "Good enough; acceptable but not outstanding.",
+          "example": "The hotel was decent, but nothing special."
+        },
+        {
+          "id": "c6",
+          "front": "Fascinating",
+          "back": "Extremely interesting or exciting.",
+          "example": "He told a fascinating story about his travels."
+        },
+        {
+          "id": "c7",
+          "front": "Anxious",
+          "back": "Worried or nervous about something.",
+          "example": "I am anxious about my job interview tomorrow."
+        },
+        {
+          "id": "c8",
+          "front": "Essential",
+          "back": "Crucial, vital — absolutely necessary.",
+          "example": "Good communication is essential for team work."
+        },
+        {
+          "id": "c9",
+          "front": "Consistent",
+          "back": "Stable and predictable; always behaving the same way.",
+          "example": "She is a consistent performer at work."
+        },
+        {
+          "id": "c10",
+          "front": "Confident",
+          "back": "The opposite of insecure; sure of yourself.",
+          "example": "She is confident when speaking in public."
+        },
+        {
+          "id": "c11",
+          "front": "Assertive",
+          "back": "Clear and confident, without being rude.",
+          "example": "He is very assertive in meetings — he shares his opinions clearly and respectfully."
+        },
+        {
+          "id": "c12",
+          "front": "Overwhelmed",
+          "back": "Overloaded; feeling stressed by too much.",
+          "example": "I am overwhelmed with work right now."
+        },
+        {
+          "id": "c13",
+          "front": "Encouraging",
+          "back": "Inspiring hope or confidence.",
+          "example": "The team's recent performance is encouraging for the upcoming season."
+        },
+        {
+          "id": "c14",
+          "front": "Sufficient",
+          "back": "There is enough of something to meet a need or purpose.",
+          "example": "We don't have sufficient data to make a final decision."
+        },
+        {
+          "id": "c15",
+          "front": "Pricey",
+          "back": "Expensive; costing more than expected.",
+          "example": "The new software is a bit pricey, but it offers great features."
+        },
+        {
+          "id": "c16",
+          "front": "Outrageous",
+          "back": "Shocking; unacceptable; very offensive.",
+          "example": "The customers were outraged by the poor service and hidden fees."
+        },
+        {
+          "id": "c17",
+          "front": "Contagious",
+          "back": "Spreading easily from one person to another.",
+          "example": "His enthusiasm for the project was contagious and the whole team got excited."
+        },
+        {
+          "id": "c18",
+          "front": "Genuine",
+          "back": "Real, authentic, sincere.",
+          "example": "She showed genuine interest in our proposal."
+        },
+        {
+          "id": "c19",
+          "front": "Vague",
+          "back": "Not clear or precise.",
+          "example": "His instructions were too vague to follow."
+        },
+        {
+          "id": "c20",
+          "front": "Crucial",
+          "back": "Extremely important; decisive.",
+          "example": "Accurate forecasting is crucial for inventory planning."
+        },
+        {
+          "id": "c21",
+          "front": "Lousy",
+          "back": "Of poor quality; very bad.",
+          "example": "The food is lousy at that restaurant."
+        },
+        {
+          "id": "c22",
+          "front": "Severe",
+          "back": "Very serious or strict; intense in degree.",
+          "example": "The penalties for non-compliance are severe."
+        },
+        {
+          "id": "c23",
+          "front": "Accomplished",
+          "back": "Highly skilled and successful in a field.",
+          "example": "She is an accomplished pianist and economist."
+        },
+        {
+          "id": "c24",
+          "front": "Miserable",
+          "back": "Very unhappy or uncomfortable.",
+          "example": "Everyone was miserable after the long delay at the airport."
+        },
+        {
+          "id": "c25",
+          "front": "Sophisticated",
+          "back": "Refined, complex, advanced (about people, methods or systems).",
+          "example": "We need a more sophisticated forecasting model."
+        },
+        {
+          "id": "c26",
+          "front": "Substantial",
+          "back": "Large in amount, importance or value.",
+          "example": "We expect substantial savings from this initiative."
+        },
+        {
+          "id": "c27",
+          "front": "Relevant",
+          "back": "Closely connected or appropriate to the topic.",
+          "example": "Make sure all the slides are relevant to the audience."
+        },
+        {
+          "id": "c28",
+          "front": "Solid",
+          "back": "Firm, strong, dependable; well-grounded (about evidence, performance).",
+          "example": "He has a solid track record in supply-chain management."
+        },
+        {
+          "id": "c29",
+          "front": "Lucrative",
+          "back": "Producing a lot of money; profitable.",
+          "example": "Consulting can be a very lucrative career."
+        },
+        {
+          "id": "c30",
+          "front": "Worthwhile",
+          "back": "Worth the time, money or effort spent.",
+          "example": "The training was definitely worthwhile."
+        },
+        {
+          "id": "c31",
+          "front": "Groundbreaking",
+          "back": "Innovative; introducing new ideas or methods.",
+          "example": "Their research on demand forecasting was truly groundbreaking."
+        },
+        {
+          "id": "c32",
+          "front": "Comprehensible",
+          "back": "Easy to understand; clear.",
+          "example": "He tried to make the report more comprehensible for the team."
+        },
+        {
+          "id": "c33",
+          "front": "Picturesque",
+          "back": "Visually attractive, especially of a charming or old-fashioned scene.",
+          "example": "The village is picturesque, especially in autumn."
+        },
+        {
+          "id": "c34",
+          "front": "Fragile",
+          "back": "Easily broken or damaged; delicate.",
+          "example": "Handle the equipment carefully — it's fragile."
+        },
+        {
+          "id": "c35",
+          "front": "Vast",
+          "back": "Very large in size, amount or extent.",
+          "example": "The company has vast experience in emerging markets."
+        },
+        {
+          "id": "c36",
+          "front": "Intense",
+          "back": "Extreme in strength or feeling.",
+          "example": "The negotiation got pretty intense in the second hour."
+        },
+        {
+          "id": "c37",
+          "front": "Serene",
+          "back": "Calm, peaceful and untroubled.",
+          "example": "The lake was serene at sunrise."
+        },
+        {
+          "id": "c38",
+          "front": "Atrocious",
+          "back": "Extremely bad or unpleasant.",
+          "example": "The conditions of the neighborhood were atrocious."
+        }
+      ]
+    },
+    {
+      "id": "finance-vocab",
+      "title": "Finance Vocabulary",
+      "description": "Core terms for financial and investment conversations.",
+      "cards": [
+        {
+          "id": "c1",
+          "front": "Equity",
+          "back": "Ownership or stake in a company; stakeholder value.",
+          "example": "He owns 30 percent equity in the company."
+        },
+        {
+          "id": "c2",
+          "front": "Dividend",
+          "back": "Profit shared with shareholders.",
+          "example": "The company announced a 5% increase in its dividend."
+        },
+        {
+          "id": "c3",
+          "front": "ROI",
+          "back": "Return on investment — how much profit an investment generates relative to its cost.",
+          "example": "We need to estimate the ROI before approving the campaign."
+        },
+        {
+          "id": "c4",
+          "front": "Collateral",
+          "back": "Asset pledged as a guarantee for a loan.",
+          "example": "The bank requires collateral for the loan."
+        },
+        {
+          "id": "c5",
+          "front": "Revenue",
+          "back": "Total money a company earns from sales before expenses are deducted.",
+          "example": "Our revenue grew by 20 percent year over year."
+        },
+        {
+          "id": "c6",
+          "front": "Profit",
+          "back": "Financial gain — the difference between revenue and expenses.",
+          "example": "High revenue doesn't mean success — our profit margin actually declined."
+        },
+        {
+          "id": "c7",
+          "front": "Asset",
+          "back": "Advantage, benefit, or resource that has value.",
+          "example": "His communication skills are a great asset to the team."
+        },
+        {
+          "id": "c8",
+          "front": "Liability",
+          "back": "Debt or financial obligation owed by a company.",
+          "example": "The company has liabilities of one million dollars."
+        },
+        {
+          "id": "c9",
+          "front": "Balance sheet",
+          "back": "A statement of financial position showing assets, liabilities and equity.",
+          "example": "Investors analyze the balance sheet before making decisions."
+        },
+        {
+          "id": "c10",
+          "front": "Debt",
+          "back": "Loan or financial obligation.",
+          "example": "The company is struggling to repay its debts."
+        },
+        {
+          "id": "c11",
+          "front": "Cash outflow",
+          "back": "Money leaving the business; expenses.",
+          "example": "The company's cash outflow increased due to high operational costs."
+        },
+        {
+          "id": "c12",
+          "front": "Deduction",
+          "back": "A reduction in costs or taxable income.",
+          "example": "The company applied a tax deduction for research and development expenses."
+        },
+        {
+          "id": "c13",
+          "front": "Stocks",
+          "back": "Securities representing ownership in one or more companies.",
+          "example": "He invests most of his savings in stocks."
+        },
+        {
+          "id": "c14",
+          "front": "Shares",
+          "back": "A unit of ownership in a single company.",
+          "example": "She bought 100 shares of the new tech company."
+        },
+        {
+          "id": "c15",
+          "front": "Bond",
+          "back": "A fixed-income investment that pays regular interest.",
+          "example": "Government bonds are considered safer than stocks."
+        },
+        {
+          "id": "c16",
+          "front": "IPO",
+          "back": "Initial Public Offering — when a private company first sells shares to the public.",
+          "example": "After its IPO, the company's stock price surged by 30% on the first day of trading."
+        },
+        {
+          "id": "c17",
+          "front": "Credit score",
+          "back": "A number showing your creditworthiness as a borrower.",
+          "example": "A high credit score helps you get a loan with low interest."
+        },
+        {
+          "id": "c18",
+          "front": "Interest rate",
+          "back": "The percentage charged on a loan or paid on savings.",
+          "example": "The central bank is likely to adjust the interest rate to control inflation."
+        },
+        {
+          "id": "c19",
+          "front": "Brand awareness",
+          "back": "How well consumers recognize and remember a brand, its name, logo and products.",
+          "example": "The company's social media strategy helped increase brand awareness among younger audiences."
+        },
+        {
+          "id": "c20",
+          "front": "Market dominance",
+          "back": "Strong control or leadership of a particular market.",
+          "example": "Amazon's market dominance in e-commerce makes it difficult for smaller retailers to compete."
+        },
+        {
+          "id": "c21",
+          "front": "SWOT analysis",
+          "back": "Strengths, Weaknesses, Opportunities, Threats — a strategic planning framework.",
+          "example": "A SWOT analysis helps businesses understand their competitive position."
+        },
+        {
+          "id": "c22",
+          "front": "Campaign",
+          "back": "A planned marketing or business effort with specific goals.",
+          "example": "The company invested five million in a digital marketing campaign to increase sales."
+        }
+      ]
+    },
+    {
+      "id": "phrasal-verbs",
+      "title": "Phrasal Verbs",
+      "description": "Multi-word verbs used in everyday and business conversations.",
+      "cards": [
+        {
+          "id": "c1",
+          "front": "To figure out",
+          "back": "To understand or solve something.",
+          "example": "I can't figure out how this machine works."
+        },
+        {
+          "id": "c2",
+          "front": "To follow up with someone",
+          "back": "To contact someone after an earlier conversation, usually to ask for updates.",
+          "example": "I emailed the supplier last week, but they didn't reply — I'll follow up with them today."
+        },
+        {
+          "id": "c3",
+          "front": "To wipe (data)",
+          "back": "To delete or erase information completely.",
+          "example": "Before selling the phone, make sure to wipe all data."
+        },
+        {
+          "id": "c4",
+          "front": "To tuck (something) in",
+          "back": "To put something away neatly or out of sight.",
+          "example": "Tuck your phone in — we are about to enter the meeting."
+        },
+        {
+          "id": "c5",
+          "front": "To bring up",
+          "back": "To raise a topic in conversation; also to raise a child.",
+          "example": "Michael's grandparents brought him up."
+        },
+        {
+          "id": "c6",
+          "front": "To call off",
+          "back": "To cancel an event or arrangement.",
+          "example": "They called off the game due to weather."
+        },
+        {
+          "id": "c7",
+          "front": "To come across",
+          "back": "To find or meet by chance.",
+          "example": "He came across some old photos while cleaning."
+        },
+        {
+          "id": "c8",
+          "front": "To come up with",
+          "back": "To think of or invent (an idea, plan).",
+          "example": "Mary and Steve came up with a great idea."
+        },
+        {
+          "id": "c9",
+          "front": "To count on",
+          "back": "To rely on or depend on someone.",
+          "example": "I'm counting on you to help me move."
+        },
+        {
+          "id": "c10",
+          "front": "To get along (with)",
+          "back": "To have a friendly relationship with someone.",
+          "example": "Frank and Angela get along well."
+        },
+        {
+          "id": "c11",
+          "front": "To look after",
+          "back": "To take care of someone or something.",
+          "example": "My mom looks after my kids once a week."
+        },
+        {
+          "id": "c12",
+          "front": "To look forward to",
+          "back": "To anticipate something with pleasure (followed by -ing).",
+          "example": "We're looking forward to your wedding."
+        },
+        {
+          "id": "c13",
+          "front": "To put off",
+          "back": "To postpone or delay.",
+          "example": "Let's put it off until Monday."
+        },
+        {
+          "id": "c14",
+          "front": "To pull over",
+          "back": "To stop a vehicle by the side of the road.",
+          "example": "The cop pulled me over for speeding."
+        },
+        {
+          "id": "c15",
+          "front": "To take after",
+          "back": "To resemble a parent or relative in appearance or character.",
+          "example": "He takes after his grandfather."
+        },
+        {
+          "id": "c16",
+          "front": "To take over",
+          "back": "To gain control of something.",
+          "example": "The army took over the city in just a few hours."
+        },
+        {
+          "id": "c17",
+          "front": "To take up",
+          "back": "To start a new hobby or activity.",
+          "example": "Paul is taking up tennis in order to get more exercise."
+        },
+        {
+          "id": "c18",
+          "front": "To turn down",
+          "back": "To refuse an offer; or to decrease the volume.",
+          "example": "He wants to ask me out but I think I'm going to turn him down."
+        },
+        {
+          "id": "c19",
+          "front": "To turn up",
+          "back": "To appear suddenly; or to increase the volume.",
+          "example": "After an hour, the dog finally turned up at the house."
+        },
+        {
+          "id": "c20",
+          "front": "To mix up",
+          "back": "To confuse or get things confused.",
+          "example": "She always mixes up our names."
+        },
+        {
+          "id": "c21",
+          "front": "To dress up",
+          "back": "To wear formal or special clothes.",
+          "example": "People like to dress up for special occasions."
+        },
+        {
+          "id": "c22",
+          "front": "To watch out",
+          "back": "To be careful or alert for danger.",
+          "example": "Watch out for that car!"
+        },
+        {
+          "id": "c23",
+          "front": "To reach out",
+          "back": "To contact someone, often to offer or ask for help.",
+          "example": "I'll reach out to the supplier today."
+        },
+        {
+          "id": "c24",
+          "front": "To tell (someone) off",
+          "back": "To scold someone angrily.",
+          "example": "The manager told him off for missing the deadline."
+        },
+        {
+          "id": "c25",
+          "front": "To stop over",
+          "back": "To stay briefly at a place during a longer journey.",
+          "example": "We'll stop over in Dubai for two days on the way to Singapore."
+        },
+        {
+          "id": "c26",
+          "front": "To hang out",
+          "back": "To spend time relaxing somewhere, usually with friends.",
+          "example": "Let's hang out after work on Friday."
+        },
+        {
+          "id": "c27",
+          "front": "To venture out",
+          "back": "To go out, especially when conditions make it difficult or risky.",
+          "example": "Few people ventured out during the storm."
+        },
+        {
+          "id": "c28",
+          "front": "To fly off the handle",
+          "back": "To suddenly become very angry.",
+          "example": "Don't fly off the handle — let's discuss this calmly."
+        },
+        {
+          "id": "c29",
+          "front": "To tear up",
+          "back": "To start to cry; or to rip something into pieces.",
+          "example": "She teared up while reading the farewell letter."
+        },
+        {
+          "id": "c30",
+          "front": "To shut down",
+          "back": "To close, stop operating, or completely refuse.",
+          "example": "The factory will shut down for maintenance next week."
+        },
+        {
+          "id": "c31",
+          "front": "To perk up",
+          "back": "To become more cheerful, lively or alert.",
+          "example": "He perked up when he heard the good news."
+        },
+        {
+          "id": "c32",
+          "front": "To brighten up",
+          "back": "To make something or someone happier or more lively.",
+          "example": "Her smile brightened up the whole room."
+        },
+        {
+          "id": "c33",
+          "front": "To take care of",
+          "back": "To handle, deal with, or look after something or someone.",
+          "example": "I'll take care of the logistics — you focus on the slides."
+        },
+        {
+          "id": "c34",
+          "front": "To blurt (something) out",
+          "back": "To say something suddenly without thinking.",
+          "example": "He blurted out the surprise plan in front of everyone."
+        },
+        {
+          "id": "c35",
+          "front": "To hush up",
+          "back": "To prevent something from becoming public; to silence.",
+          "example": "The company tried to hush up the data leak."
+        }
+      ]
+    },
+    {
+      "id": "food-idioms",
+      "title": "Food Idioms",
+      "description": "Idiomatic expressions built around food and cooking.",
+      "cards": [
+        {
+          "id": "c1",
+          "front": "To bring home the bacon",
+          "back": "To make (good) money; to support a family financially.",
+          "example": "John is really bringing home the bacon at his new job."
+        },
+        {
+          "id": "c2",
+          "front": "As cool as a cucumber",
+          "back": "Relaxed and calm, especially under pressure.",
+          "example": "I thought he was an anxious person, but it turns out he is as cool as a cucumber."
+        },
+        {
+          "id": "c3",
+          "front": "In a nutshell",
+          "back": "In summary; simply put.",
+          "example": "In a nutshell, the company is profitable, but operations need improvement."
+        },
+        {
+          "id": "c4",
+          "front": "Not my cup of tea",
+          "back": "Something that someone doesn't enjoy or prefer.",
+          "example": "Football isn't really my cup of tea, so I'll meet you after the game."
+        },
+        {
+          "id": "c5",
+          "front": "Piece of cake",
+          "back": "Very easy.",
+          "example": "He told me that the test was a piece of cake, so I am not nervous."
+        },
+        {
+          "id": "c6",
+          "front": "To spice things up",
+          "back": "To make something more exciting or interesting.",
+          "example": "Let's spice things up a bit and go out for once."
+        },
+        {
+          "id": "c7",
+          "front": "To take with a grain of salt",
+          "back": "To not believe something completely; to be skeptical.",
+          "example": "She tends to exaggerate — take everything she says with a grain of salt."
+        },
+        {
+          "id": "c8",
+          "front": "Too many cooks in the kitchen",
+          "back": "Too many people involved in something — slowing it down or complicating it.",
+          "example": "Let's put Mike and Jenny on a different project — there are too many cooks in the kitchen."
+        },
+        {
+          "id": "c9",
+          "front": "To spill the beans",
+          "back": "To reveal a secret, often unintentionally.",
+          "example": "He finally spilled the beans about the upcoming layoffs."
+        },
+        {
+          "id": "c10",
+          "front": "To spill the tea",
+          "back": "To share gossip (informal).",
+          "example": "She loves to spill the tea about office gossip."
+        },
+        {
+          "id": "c11",
+          "front": "Don't cry over spilled milk",
+          "back": "Don't get upset over things that can't be undone.",
+          "example": "Yes, we missed the deadline — but don't cry over spilled milk; let's plan the next one."
+        },
+        {
+          "id": "c12",
+          "front": "Food for thought",
+          "back": "Something interesting to think about.",
+          "example": "Her presentation gave us a lot of food for thought."
+        }
+      ]
+    },
+    {
+      "id": "sports-body-idioms",
+      "title": "Sports & Body Idioms",
+      "description": "Idioms borrowed from sports and body parts — common at work.",
+      "cards": [
+        {
+          "id": "c1",
+          "front": "On the ball",
+          "back": "Alert, capable and quick to handle tasks.",
+          "example": "We need someone who is really on the ball to manage this project."
+        },
+        {
+          "id": "c2",
+          "front": "To drop the ball",
+          "back": "To make a mistake or fail at a responsibility.",
+          "example": "He really dropped the ball on that report."
+        },
+        {
+          "id": "c3",
+          "front": "The ball is in your court",
+          "back": "It's now your turn to take action.",
+          "example": "We've sent the offer — now the ball is in their court."
+        },
+        {
+          "id": "c4",
+          "front": "It's a marathon, not a sprint",
+          "back": "Success requires sustained effort over time, not a quick burst.",
+          "example": "Building a brand takes years — it's a marathon, not a sprint."
+        },
+        {
+          "id": "c5",
+          "front": "To take a timeout",
+          "back": "To pause briefly to regroup before continuing.",
+          "example": "Let's take a timeout before continuing — we need fresh eyes."
+        },
+        {
+          "id": "c6",
+          "front": "To warm up",
+          "back": "To prepare gradually before the main activity.",
+          "example": "Let's warm up the conversation with quick intros before the deep dive."
+        },
+        {
+          "id": "c7",
+          "front": "To hit the nail on the head",
+          "back": "To be exactly right; identify the core issue.",
+          "example": "John hit the nail on the head — we need better client support."
+        },
+        {
+          "id": "c8",
+          "front": "To get a foot in the door",
+          "back": "To take a small first step toward a bigger opportunity.",
+          "example": "This project is our chance to get our foot in the door with a major investor."
+        },
+        {
+          "id": "c9",
+          "front": "To start on the right foot",
+          "back": "To begin a relationship or project with a positive impression.",
+          "example": "I want to start on the right foot with my new manager by being proactive."
+        },
+        {
+          "id": "c10",
+          "front": "To raise the bar",
+          "back": "To set higher standards.",
+          "example": "We need to raise the bar on customer service to stay competitive."
+        },
+        {
+          "id": "c11",
+          "front": "To give the thumbs up",
+          "back": "To approve or signal agreement.",
+          "example": "The manager gave the thumbs up to the new marketing strategy."
+        },
+        {
+          "id": "c12",
+          "front": "To knuckle down",
+          "back": "To start working hard and seriously.",
+          "example": "We need to knuckle down if we want to hit this deadline."
+        },
+        {
+          "id": "c13",
+          "front": "To break a leg",
+          "back": "Good luck (used in performance contexts).",
+          "example": "Break a leg in your interview tomorrow!"
+        }
+      ]
+    },
+    {
+      "id": "casual-expressions",
+      "title": "Casual Expressions",
+      "description": "Friendly, everyday phrases for informal conversation.",
+      "cards": [
+        {
+          "id": "c1",
+          "front": "I'm running late",
+          "back": "I will arrive later than planned.",
+          "example": "Sorry, I'm running late — start without me."
+        },
+        {
+          "id": "c2",
+          "front": "I'm beat",
+          "back": "I'm exhausted, very tired.",
+          "example": "I'm beat after that workout — I need a nap."
+        },
+        {
+          "id": "c3",
+          "front": "All set",
+          "back": "Ready; everything is prepared or done.",
+          "example": "Are you all set for tomorrow's meeting? — Yes, all set."
+        },
+        {
+          "id": "c4",
+          "front": "Catch you later",
+          "back": "See you later (informal goodbye).",
+          "example": "Gotta run, catch you later!"
+        },
+        {
+          "id": "c5",
+          "front": "Let's grab a bite",
+          "back": "Let's get something quick to eat.",
+          "example": "I'm hungry — let's grab a bite before the call."
+        },
+        {
+          "id": "c6",
+          "front": "I'll keep you posted",
+          "back": "I will keep you informed of updates.",
+          "example": "Once I hear back from finance, I'll keep you posted."
+        },
+        {
+          "id": "c7",
+          "front": "Don't mention it",
+          "back": "A polite reply to 'thank you' — it was no trouble.",
+          "example": "Thanks for helping! — Don't mention it."
+        },
+        {
+          "id": "c8",
+          "front": "I couldn't agree more",
+          "back": "I completely agree.",
+          "example": "Your point about customer service is spot on — I couldn't agree more."
+        },
+        {
+          "id": "c9",
+          "front": "Let's call it a day",
+          "back": "Let's stop working for today.",
+          "example": "It's almost 7 PM — let's call it a day and pick this up tomorrow."
+        },
+        {
+          "id": "c10",
+          "front": "I'm all ears",
+          "back": "I'm fully ready to listen.",
+          "example": "Tell me about your idea — I'm all ears."
+        },
+        {
+          "id": "c11",
+          "front": "What's the catch?",
+          "back": "What is the hidden problem or downside?",
+          "example": "Free shipping for the first month? What's the catch?"
+        },
+        {
+          "id": "c12",
+          "front": "It's been so long",
+          "back": "We haven't seen each other in a long time.",
+          "example": "Hey! It's been so long — how have you been?"
+        },
+        {
+          "id": "c13",
+          "front": "That's so gross",
+          "back": "That is really unpleasant or disgusting.",
+          "example": "Did you see what's in the fridge? That's so gross!"
+        },
+        {
+          "id": "c14",
+          "front": "I'll take my chances",
+          "back": "I'll accept the risk.",
+          "example": "The job offer isn't perfect, but I'll take my chances."
+        },
+        {
+          "id": "c15",
+          "front": "You nailed it",
+          "back": "You did it perfectly / you got it exactly right.",
+          "example": "Great presentation — you absolutely nailed it."
+        },
+        {
+          "id": "c16",
+          "front": "It looked like a scene from a movie",
+          "back": "Used to describe something so striking or perfect it feels cinematic.",
+          "example": "The sunset was perfect — it looked like a scene from a movie."
+        },
+        {
+          "id": "c17",
+          "front": "The sh*t hit the fan",
+          "back": "Said when something went seriously wrong (rude but very common).",
+          "example": "We were having a great day at the beach, but then the car wouldn't start and the sh*t hit the fan."
+        },
+        {
+          "id": "c18",
+          "front": "I'm not normally a complainer, but…",
+          "back": "Diplomatic opening before raising a complaint without sounding negative.",
+          "example": "I'm not normally a complainer, but I noticed the report was delayed again this week."
+        },
+        {
+          "id": "c19",
+          "front": "Stuck in my head",
+          "back": "Unable to stop thinking about something (often a song or idea).",
+          "example": "I can't focus — that idea is stuck in my head."
+        },
+        {
+          "id": "c20",
+          "front": "Over the moon",
+          "back": "Extremely happy about something.",
+          "example": "If I were you, I'd be over the moon if I got this job."
+        },
+        {
+          "id": "c21",
+          "front": "Don't leave me hanging",
+          "back": "Finish what you started saying — I'm waiting for the conclusion.",
+          "example": "So what did the CEO say next? Don't leave me hanging!"
+        }
+      ]
+    },
+    {
+      "id": "character-description",
+      "title": "Character & Appearance",
+      "description": "Words to describe people's character and looks.",
+      "cards": [
+        {
+          "id": "c1",
+          "front": "Humble",
+          "back": "Very modest; not arrogant or boastful.",
+          "example": "Despite having millions of dollars, Sam is very humble."
+        },
+        {
+          "id": "c2",
+          "front": "Down to earth",
+          "back": "Practical, not arrogant or pretentious.",
+          "example": "When I met my favorite celebrities, I was surprised by how down to earth they were."
+        },
+        {
+          "id": "c3",
+          "front": "Conceited",
+          "back": "Having an exaggerated sense of self-importance.",
+          "example": "Britney is so conceited — it makes it very hard to talk about my achievements."
+        },
+        {
+          "id": "c4",
+          "front": "Bossy",
+          "back": "Likes to order other people around without being asked.",
+          "example": "Tim's wife is so bossy, and he does everything she tells him to."
+        },
+        {
+          "id": "c5",
+          "front": "Blunt",
+          "back": "Brutally honest; says what they think without softening it.",
+          "example": "He is not mean — he is just blunt."
+        },
+        {
+          "id": "c6",
+          "front": "Hard-headed",
+          "back": "Stubborn; unwilling to change one's mind.",
+          "example": "John is a very hard-headed person."
+        },
+        {
+          "id": "c7",
+          "front": "Gullible",
+          "back": "Naive; believes almost anything they're told.",
+          "example": "Nick is a grown man, but he is so gullible."
+        },
+        {
+          "id": "c8",
+          "front": "Thoughtful",
+          "back": "Caring and considerate of other people's feelings.",
+          "example": "Journey is so thoughtful — she always asks how my day is going."
+        },
+        {
+          "id": "c9",
+          "front": "Dependable",
+          "back": "A person, company or system you can trust.",
+          "example": "We need a dependable team member who can handle critical tasks independently."
+        },
+        {
+          "id": "c10",
+          "front": "Seasoned",
+          "back": "Has a lot of experience in something, usually after many years.",
+          "example": "He is a very seasoned performer."
+        },
+        {
+          "id": "c11",
+          "front": "Youthful",
+          "back": "Looks or acts younger than their actual age.",
+          "example": "He is very youthful for his age."
+        },
+        {
+          "id": "c12",
+          "front": "To be the spitting image of someone",
+          "back": "To look very similar to someone else.",
+          "example": "The father and son are the spitting image of each other."
+        },
+        {
+          "id": "c13",
+          "front": "Not look a day over (age)",
+          "back": "Look very young for one's age.",
+          "example": "She doesn't look a day over 30."
+        },
+        {
+          "id": "c14",
+          "front": "To be pushing (age)",
+          "back": "Almost that age.",
+          "example": "He looks like a teenager, but he is pushing 30."
+        },
+        {
+          "id": "c15",
+          "front": "Drop-dead gorgeous",
+          "back": "Extremely attractive.",
+          "example": "She walked into the room — drop-dead gorgeous as always."
+        },
+        {
+          "id": "c16",
+          "front": "Easy on the eye",
+          "back": "Pleasant or attractive to look at.",
+          "example": "The new office design is really easy on the eye."
+        },
+        {
+          "id": "c17",
+          "front": "Not much to look at",
+          "back": "Not very attractive in appearance.",
+          "example": "This statue is not much to look at, but I respect the work put into it."
+        }
+      ]
+    },
+    {
+      "id": "time-manner-expressions",
+      "title": "Time & Manner Expressions",
+      "description": "Connectors and expressions to organize speech and writing.",
+      "cards": [
+        {
+          "id": "c1",
+          "front": "Out of the blue",
+          "back": "Unexpectedly, suddenly.",
+          "example": "She showed up at my house out of the blue."
+        },
+        {
+          "id": "c2",
+          "front": "Eventually",
+          "back": "After a period of time, often after delays or difficulties.",
+          "example": "The project faced many delays, but we eventually launched it successfully."
+        },
+        {
+          "id": "c3",
+          "front": "Apparently",
+          "back": "Based on what is heard or seen — it seems to be true.",
+          "example": "Apparently, the client has changed their mind about the proposal."
+        },
+        {
+          "id": "c4",
+          "front": "On the spur of the moment",
+          "back": "Spontaneously; without prior planning.",
+          "example": "When I started working at Coty, it was in start-up mode and most decisions were made on the spur of the moment."
+        },
+        {
+          "id": "c5",
+          "front": "Within (a period)",
+          "back": "Inside a particular time limit; no later than.",
+          "example": "The report must be completed within two days."
+        },
+        {
+          "id": "c6",
+          "front": "In charge of",
+          "back": "Having responsibility for someone or something.",
+          "example": "She is in charge of the marketing team."
+        },
+        {
+          "id": "c7",
+          "front": "Even though",
+          "back": "Despite the fact that — used to introduce a contrast.",
+          "example": "Even though sales dropped, our profits increased."
+        },
+        {
+          "id": "c8",
+          "front": "Moreover",
+          "back": "In addition; besides — adds further information.",
+          "example": "She is qualified for the job. Moreover, she has years of experience."
+        },
+        {
+          "id": "c9",
+          "front": "Apart from that",
+          "back": "Except for that.",
+          "example": "Apart from that mistake, the report is perfect."
+        },
+        {
+          "id": "c10",
+          "front": "In this regard",
+          "back": "About this specific topic or situation.",
+          "example": "We are working to improve customer satisfaction. In this regard, we have updated our support system."
+        },
+        {
+          "id": "c11",
+          "front": "Over the weekend",
+          "back": "During the weekend.",
+          "example": "We went out of the city over the weekend."
+        },
+        {
+          "id": "c12",
+          "front": "As long as",
+          "back": "For the duration of; on the condition that.",
+          "example": "You can drive this car as long as you feel energetic."
+        },
+        {
+          "id": "c13",
+          "front": "Throughout",
+          "back": "All the way through; in every part of.",
+          "example": "Demand was strong throughout the year."
+        },
+        {
+          "id": "c14",
+          "front": "For instance",
+          "back": "For example.",
+          "example": "Many SKUs are launched seasonally — for instance, our Christmas gift sets."
+        },
+        {
+          "id": "c15",
+          "front": "Despite / In spite of",
+          "back": "Even though something else is true (followed by a noun or -ing).",
+          "example": "Despite the weather, we went to the park."
+        }
+      ]
+    },
+    {
+      "id": "news-current-affairs",
+      "title": "News & Current Affairs",
+      "description": "Vocabulary from articles on EVs, energy, nuclear power, politics and finance news.",
+      "cards": [
+        {
+          "id": "c1",
+          "front": "Gene",
+          "back": "A unit of heredity that controls a particular trait.",
+          "example": "Scientists identified the gene linked to a rare disease."
+        },
+        {
+          "id": "c2",
+          "front": "EVs (electric vehicles)",
+          "back": "Cars or other vehicles powered by electric batteries instead of combustion engines.",
+          "example": "Sales of EVs surged after the government introduced new tax incentives."
+        },
+        {
+          "id": "c3",
+          "front": "The Strait of Hormuz",
+          "back": "A narrow waterway in the Middle East through which a large share of the world's oil is shipped.",
+          "example": "Tensions in the Strait of Hormuz can push global oil prices higher overnight."
+        },
+        {
+          "id": "c4",
+          "front": "Tankers",
+          "back": "Large ships designed to transport liquid cargo such as oil or gas.",
+          "example": "Several tankers were rerouted to avoid the conflict zone."
+        },
+        {
+          "id": "c5",
+          "front": "To sky-rocket",
+          "back": "To rise extremely quickly and steeply.",
+          "example": "Energy prices sky-rocketed after the supply disruption."
+        },
+        {
+          "id": "c6",
+          "front": "Troubled EV giants",
+          "back": "Large electric-vehicle companies that are struggling financially or operationally.",
+          "example": "Several troubled EV giants are cutting jobs to stay afloat."
+        },
+        {
+          "id": "c7",
+          "front": "Crude oil",
+          "back": "Unrefined petroleum extracted from the ground, before processing into fuels.",
+          "example": "Crude oil prices fluctuated all week on geopolitical news."
+        },
+        {
+          "id": "c8",
+          "front": "To shoot up to",
+          "back": "To rise sharply and reach a particular level.",
+          "example": "Demand shot up to record levels during the holiday season."
+        },
+        {
+          "id": "c9",
+          "front": "Fierce competition",
+          "back": "Very strong, aggressive competition between companies or people.",
+          "example": "There is fierce competition in the EV market right now."
+        },
+        {
+          "id": "c10",
+          "front": "Growth prospects",
+          "back": "The expected potential for future expansion or success.",
+          "example": "Investors are excited about the company's long-term growth prospects."
+        },
+        {
+          "id": "c11",
+          "front": "Opportune time",
+          "back": "A particularly good or convenient moment for an action.",
+          "example": "This is an opportune time to enter the Asian market."
+        },
+        {
+          "id": "c12",
+          "front": "Inundated",
+          "back": "Overwhelmed by a large amount of something (often requests or work).",
+          "example": "The support team was inundated with calls after the launch."
+        },
+        {
+          "id": "c13",
+          "front": "Combustion",
+          "back": "The process of burning fuel to produce energy.",
+          "example": "Internal combustion engines are gradually being replaced by electric motors."
+        },
+        {
+          "id": "c14",
+          "front": "Vehicle",
+          "back": "A machine used to transport people or goods (car, truck, etc.).",
+          "example": "The new fleet includes 200 electric vehicles."
+        },
+        {
+          "id": "c15",
+          "front": "To dispose of",
+          "back": "To get rid of something safely or properly.",
+          "example": "The factory must dispose of hazardous waste according to regulations."
+        },
+        {
+          "id": "c16",
+          "front": "To bear the brunt of",
+          "back": "To suffer the worst part or main impact of something.",
+          "example": "Small retailers bore the brunt of the price increase."
+        },
+        {
+          "id": "c17",
+          "front": "In demand",
+          "back": "Wanted by many people or buyers; popular.",
+          "example": "Data analysts are in high demand right now."
+        },
+        {
+          "id": "c18",
+          "front": "Disruption",
+          "back": "A serious interruption to a process, supply or business.",
+          "example": "The strike caused a major disruption to deliveries."
+        },
+        {
+          "id": "c19",
+          "front": "Cheap to run",
+          "back": "Inexpensive to operate over time, even if costly to buy.",
+          "example": "EVs are usually cheap to run compared to combustion cars."
+        },
+        {
+          "id": "c20",
+          "front": "Queue",
+          "back": "A line of people or items waiting for service.",
+          "example": "There was a long queue of orders waiting in the system."
+        },
+        {
+          "id": "c21",
+          "front": "To jump the queue",
+          "back": "To get ahead of others unfairly instead of waiting your turn.",
+          "example": "He jumped the queue and his order was processed first."
+        },
+        {
+          "id": "c22",
+          "front": "To turn to",
+          "back": "To go to someone or something for help, advice or as an alternative.",
+          "example": "When local options ran out, customers turned to imports."
+        },
+        {
+          "id": "c23",
+          "front": "Steep",
+          "back": "Very high or sharply increasing (about prices, rises, slopes).",
+          "example": "There has been a steep rise in raw-material costs this year."
+        },
+        {
+          "id": "c24",
+          "front": "Desperate",
+          "back": "Feeling extreme need or hopelessness; willing to take any action.",
+          "example": "We are not desperate to close the deal — we are looking for the right time."
+        },
+        {
+          "id": "c25",
+          "front": "Uranium",
+          "back": "A radioactive metal used as fuel in nuclear power plants.",
+          "example": "The country imports most of its uranium for nuclear reactors."
+        },
+        {
+          "id": "c26",
+          "front": "Abundance of",
+          "back": "A very large quantity of something.",
+          "example": "The region has an abundance of natural resources."
+        },
+        {
+          "id": "c27",
+          "front": "Missing link",
+          "back": "A piece of information or a step that is needed to complete a chain or argument.",
+          "example": "Better data infrastructure is the missing link in our forecasting process."
+        },
+        {
+          "id": "c28",
+          "front": "Conspiracy theory",
+          "back": "An explanation suggesting events are caused by a secret, often illegal plot.",
+          "example": "He dismissed the explanation as a conspiracy theory."
+        },
+        {
+          "id": "c29",
+          "front": "Magic wand",
+          "back": "An imaginary tool that solves problems instantly — used to say something has no easy fix.",
+          "example": "There's no magic wand for fixing supply-chain issues — it takes time."
+        },
+        {
+          "id": "c30",
+          "front": "Hurdle",
+          "back": "An obstacle or difficulty to overcome.",
+          "example": "Regulatory approval is the next big hurdle for the project."
+        },
+        {
+          "id": "c31",
+          "front": "To break ground",
+          "back": "To start construction; or to do something innovative for the first time.",
+          "example": "The company will break ground on a new factory next month."
+        },
+        {
+          "id": "c32",
+          "front": "Economies of scale",
+          "back": "Cost advantages that come from producing in larger quantities.",
+          "example": "By consolidating production, we achieve significant economies of scale."
+        },
+        {
+          "id": "c33",
+          "front": "Fossil fuels",
+          "back": "Coal, oil and natural gas — non-renewable energy sources from ancient organic matter.",
+          "example": "Many countries are reducing their reliance on fossil fuels."
+        },
+        {
+          "id": "c34",
+          "front": "Inherent safety features",
+          "back": "Safety properties built into a system's design from the start, not added afterward.",
+          "example": "Newer reactor designs include inherent safety features that prevent meltdowns."
+        },
+        {
+          "id": "c35",
+          "front": "To contaminate",
+          "back": "To make something impure, polluted or unsafe.",
+          "example": "The leak contaminated the local water supply."
+        },
+        {
+          "id": "c36",
+          "front": "Meltdown",
+          "back": "A serious accident in a nuclear reactor; figuratively, a complete failure or breakdown.",
+          "example": "After the failed launch, there was a meltdown in the marketing department."
+        },
+        {
+          "id": "c37",
+          "front": "Track record",
+          "back": "The history of someone's past achievements or failures.",
+          "example": "She has a strong track record of delivering complex projects on time."
+        },
+        {
+          "id": "c38",
+          "front": "To write off",
+          "back": "To accept that a debt or asset is a loss and remove it from accounts.",
+          "example": "The company had to write off $2 million in obsolete inventory."
+        },
+        {
+          "id": "c39",
+          "front": "To succeed overall",
+          "back": "To be successful when looking at the full picture, despite some setbacks.",
+          "example": "The campaign had a few weak weeks, but it succeeded overall."
+        },
+        {
+          "id": "c40",
+          "front": "To bring costs down",
+          "back": "To reduce expenses.",
+          "example": "Automation helped us bring costs down by 15%."
+        },
+        {
+          "id": "c41",
+          "front": "To meet aggressive cost targets",
+          "back": "To achieve very ambitious goals for reducing expenses.",
+          "example": "The team had to meet aggressive cost targets without hurting quality."
+        },
+        {
+          "id": "c42",
+          "front": "To do the right thing",
+          "back": "To act ethically, even when it's not the easiest option.",
+          "example": "Recalling the faulty units cost us money, but it was the right thing to do."
+        },
+        {
+          "id": "c43",
+          "front": "Human error",
+          "back": "A mistake caused by a person rather than a system or machine.",
+          "example": "The data loss was caused by human error, not a software bug."
+        },
+        {
+          "id": "c44",
+          "front": "Health costs",
+          "back": "Money spent on medical care or the negative health impact of something.",
+          "example": "Pollution drives up long-term health costs for the country."
+        },
+        {
+          "id": "c45",
+          "front": "To reduce carbon footprint",
+          "back": "To lower the amount of CO₂ emissions caused by a person or company.",
+          "example": "We're switching to electric trucks to reduce our carbon footprint."
+        },
+        {
+          "id": "c46",
+          "front": "Impact",
+          "back": "A noticeable effect or influence (positive or negative).",
+          "example": "The new policy had a big impact on customer behavior."
+        },
+        {
+          "id": "c47",
+          "front": "To release",
+          "back": "To make something available — a product, information, a person.",
+          "example": "The company will release its annual report on Friday."
+        },
+        {
+          "id": "c48",
+          "front": "Classified information",
+          "back": "Data that is officially secret, usually for security reasons.",
+          "example": "He was charged with leaking classified information."
+        },
+        {
+          "id": "c49",
+          "front": "Pandora's box",
+          "back": "A source of many unforeseen problems once it is opened.",
+          "example": "Reopening the contract terms could be a Pandora's box."
+        },
+        {
+          "id": "c50",
+          "front": "Allegedly",
+          "back": "According to what is claimed but not yet proven.",
+          "example": "He allegedly received insider information before the trade."
+        },
+        {
+          "id": "c51",
+          "front": "Wager",
+          "back": "A bet; an amount of money risked on an uncertain outcome.",
+          "example": "The investor placed a large wager on the start-up's success."
+        },
+        {
+          "id": "c52",
+          "front": "To place bets on outcomes",
+          "back": "To gamble money on the result of an event.",
+          "example": "Some platforms now let users place bets on election outcomes."
+        },
+        {
+          "id": "c53",
+          "front": "Insider trading",
+          "back": "The illegal practice of trading stocks based on confidential company information.",
+          "example": "He was investigated for insider trading after the unusual stock activity."
+        },
+        {
+          "id": "c54",
+          "front": "Inside info",
+          "back": "Confidential information available only to people within an organization.",
+          "example": "Trading on inside info is illegal in most markets."
+        },
+        {
+          "id": "c55",
+          "front": "Polls",
+          "back": "Surveys of public opinion, often before an election.",
+          "example": "Polls suggest the new policy has broad public support."
+        },
+        {
+          "id": "c56",
+          "front": "Metrics",
+          "back": "Measurable values used to evaluate performance.",
+          "example": "We track several metrics to measure customer satisfaction."
+        },
+        {
+          "id": "c57",
+          "front": "Blasé",
+          "back": "Indifferent or unimpressed because something has become too familiar.",
+          "example": "After years of crises, the team became blasé about deadlines."
+        },
+        {
+          "id": "c58",
+          "front": "Ingrained",
+          "back": "Deeply established and difficult to change (habits, beliefs).",
+          "example": "Short-term thinking is ingrained in the culture."
+        },
+        {
+          "id": "c59",
+          "front": "To take steps",
+          "back": "To start taking concrete actions to address a problem.",
+          "example": "We're taking steps to improve information security."
+        },
+        {
+          "id": "c60",
+          "front": "To get on these things",
+          "back": "To take action on a list of pending issues.",
+          "example": "We need to get on these things before they become real problems."
+        },
+        {
+          "id": "c61",
+          "front": "Addicted",
+          "back": "Unable to stop doing or using something.",
+          "example": "Many users are addicted to checking their phones every few minutes."
+        },
+        {
+          "id": "c62",
+          "front": "To cash in (on)",
+          "back": "To take advantage of a situation to make money.",
+          "example": "Several brands cashed in on the viral trend."
+        },
+        {
+          "id": "c63",
+          "front": "Implications",
+          "back": "Possible consequences or effects of an action or decision.",
+          "example": "We need to consider the legal implications of this clause."
+        },
+        {
+          "id": "c64",
+          "front": "Warning sign",
+          "back": "An early indicator that something bad may happen.",
+          "example": "Slowing sales were a warning sign we ignored."
+        },
+        {
+          "id": "c65",
+          "front": "To pardon",
+          "back": "To officially forgive someone for an offense and remove the punishment.",
+          "example": "The president decided to pardon the convicted executive."
+        },
+        {
+          "id": "c66",
+          "front": "To put lives in danger",
+          "back": "To create a serious risk to people's safety.",
+          "example": "Cutting safety inspections puts lives in danger."
+        },
+        {
+          "id": "c67",
+          "front": "To sympathize with",
+          "back": "To understand and share someone's feelings, especially in difficulty.",
+          "example": "I sympathize with your team — that deadline is brutal."
+        },
+        {
+          "id": "c68",
+          "front": "Law firm",
+          "back": "A business where lawyers practice and provide legal services.",
+          "example": "The case was handled by a top international law firm."
+        },
+        {
+          "id": "c69",
+          "front": "National security",
+          "back": "Protection of a country's people, territory and interests from threats.",
+          "example": "The leak was treated as a national security issue."
+        },
+        {
+          "id": "c70",
+          "front": "To be judged / tried",
+          "back": "To be evaluated in court for an alleged crime.",
+          "example": "He will be tried for insider trading next month."
+        },
+        {
+          "id": "c71",
+          "front": "Well-timed",
+          "back": "Happening at exactly the right moment.",
+          "example": "Her well-timed intervention saved the negotiation."
+        },
+        {
+          "id": "c72",
+          "front": "Trivial",
+          "back": "Of little importance; not significant.",
+          "example": "Don't waste time on trivial issues — focus on the big risks."
+        },
+        {
+          "id": "c73",
+          "front": "Bard",
+          "back": "A poet, especially one writing for a noble court; 'the Bard' = Shakespeare.",
+          "example": "Shakespeare is often referred to simply as the Bard."
+        },
+        {
+          "id": "c74",
+          "front": "To accuse (someone) of",
+          "back": "To say someone has done something wrong.",
+          "example": "She was accused of leaking confidential data."
+        },
+        {
+          "id": "c75",
+          "front": "To blame (someone) for",
+          "back": "To say someone is responsible for something bad.",
+          "example": "Don't blame the team for the poor results — the targets were unrealistic."
+        },
+        {
+          "id": "c76",
+          "front": "To be charged with",
+          "back": "To be officially accused by police or prosecutors of a crime.",
+          "example": "He was charged with insider trading and faces up to ten years."
+        }
+      ]
+    },
+    {
+      "id": "proverbs-wisdom",
+      "title": "Proverbs & Wisdom",
+      "description": "Classic English proverbs plus thoughtful idioms for reflection and planning.",
+      "cards": [
+        {
+          "id": "c1",
+          "front": "A rolling stone gathers no moss",
+          "back": "People who keep moving and changing don't get attached or settled — can be positive or negative.",
+          "example": "He's lived in five countries in five years — a rolling stone gathers no moss."
+        },
+        {
+          "id": "c2",
+          "front": "As you sow, so you shall reap",
+          "back": "Your actions and choices will eventually return to you in the same form.",
+          "example": "He cut every corner on quality, and now no one trusts him — as you sow, so you shall reap."
+        },
+        {
+          "id": "c3",
+          "front": "A thing begun is half done",
+          "back": "Starting a task is the hardest part — once you begin, you've already made big progress.",
+          "example": "Stop overthinking the proposal and just open the doc — a thing begun is half done."
+        },
+        {
+          "id": "c4",
+          "front": "Beauty is in the eye of the beholder",
+          "back": "What seems beautiful varies from person to person — there's no single objective standard.",
+          "example": "I don't love the new logo, but beauty is in the eye of the beholder."
+        },
+        {
+          "id": "c5",
+          "front": "If it ain't broke, don't fix it",
+          "back": "Don't try to improve something that already works well — you might make it worse.",
+          "example": "The current process delivers great results — if it ain't broke, don't fix it."
+        },
+        {
+          "id": "c6",
+          "front": "Can't see the forest for the trees",
+          "back": "To be so focused on small details that you miss the bigger picture.",
+          "example": "Step back from the spreadsheet — you can't see the forest for the trees."
+        },
+        {
+          "id": "c7",
+          "front": "To mull (something) over",
+          "back": "To think about something carefully over time before deciding.",
+          "example": "Let me mull it over and get back to you tomorrow."
+        },
+        {
+          "id": "c8",
+          "front": "To map (something) out",
+          "back": "To plan something in detail step by step.",
+          "example": "Before the launch, we mapped out every milestone for the next six months."
+        },
+        {
+          "id": "c9",
+          "front": "To piece (something) together",
+          "back": "To gradually figure out a full picture from small pieces of information.",
+          "example": "From the scattered emails, we pieced together what really went wrong."
+        },
+        {
+          "id": "c10",
+          "front": "To read up on",
+          "back": "To research a topic in advance by reading about it.",
+          "example": "I read up on the company before the interview."
+        },
+        {
+          "id": "c11",
+          "front": "To catch (someone's) drift",
+          "back": "To understand the general meaning of what someone is saying.",
+          "example": "I won't spell it out, but I think you catch my drift."
+        }
+      ]
+    },
+    {
+      "id": "everyday-travel-vocab",
+      "title": "Everyday & Travel Vocabulary",
+      "description": "Daily-life and travel words that don't fit a single business theme.",
+      "cards": [
+        {
+          "id": "c1",
+          "front": "Thermometer",
+          "back": "An instrument for measuring temperature.",
+          "example": "The thermometer showed 38 °C — definitely a fever."
+        },
+        {
+          "id": "c2",
+          "front": "Hair dryer",
+          "back": "An electric device for drying hair with warm air.",
+          "example": "The hotel room had no hair dryer, so I asked at reception."
+        },
+        {
+          "id": "c3",
+          "front": "To integrate",
+          "back": "To combine separate things into one whole; to bring into a group.",
+          "example": "We integrated the new acquisition into our IT systems within three months."
+        },
+        {
+          "id": "c4",
+          "front": "Swing",
+          "back": "A seat hung from above for swinging; or a sudden change.",
+          "example": "There was a swing of public opinion after the scandal."
+        },
+        {
+          "id": "c5",
+          "front": "Fence",
+          "back": "A barrier made of wood, metal or wire, marking a boundary.",
+          "example": "There's a tall fence around the warehouse for security."
+        },
+        {
+          "id": "c6",
+          "front": "Barbed wire",
+          "back": "Wire with sharp points, used as a barrier to prevent crossing.",
+          "example": "The border was lined with barbed wire."
+        },
+        {
+          "id": "c7",
+          "front": "Layover",
+          "back": "A short stop between flights when traveling.",
+          "example": "I had a four-hour layover in Istanbul on the way to Tokyo."
+        },
+        {
+          "id": "c8",
+          "front": "Connection (flight)",
+          "back": "The next flight you change to during a journey.",
+          "example": "If the first flight is late, I'll miss my connection in Amsterdam."
+        },
+        {
+          "id": "c9",
+          "front": "Sidewalk / Pavement",
+          "back": "The paved path next to a road for pedestrians ('sidewalk' US, 'pavement' UK).",
+          "example": "We walked along the sidewalk to the café."
+        },
+        {
+          "id": "c10",
+          "front": "Southernmost",
+          "back": "Farthest to the south.",
+          "example": "Sochi is one of the southernmost cities in Russia."
+        },
+        {
+          "id": "c11",
+          "front": "Fluid",
+          "back": "A liquid; or describing something smooth and changeable.",
+          "example": "The situation is still fluid — we'll know more by Friday."
+        },
+        {
+          "id": "c12",
+          "front": "A bunch",
+          "back": "A group or collection (often informal).",
+          "example": "We have a bunch of new ideas for the project."
+        },
+        {
+          "id": "c13",
+          "front": "Valuables",
+          "back": "Personal items that are worth a lot of money.",
+          "example": "Don't leave your valuables in the hotel room — use the safe."
+        },
+        {
+          "id": "c14",
+          "front": "Twice",
+          "back": "Two times.",
+          "example": "I checked the figures twice before sending the report."
+        },
+        {
+          "id": "c15",
+          "front": "On foot",
+          "back": "Walking, not by vehicle.",
+          "example": "The office is fifteen minutes away on foot."
+        },
+        {
+          "id": "c16",
+          "front": "To pick up where we left off",
+          "back": "To continue something from the point where it stopped before.",
+          "example": "Let's pick up where we left off in last week's meeting."
+        },
+        {
+          "id": "c17",
+          "front": "Bite-sized",
+          "back": "Small enough to be easy to handle, eat or understand.",
+          "example": "We split the training into bite-sized lessons."
+        },
+        {
+          "id": "c18",
+          "front": "The coast",
+          "back": "The land next to the sea.",
+          "example": "We spent the weekend on the coast."
+        },
+        {
+          "id": "c19",
+          "front": "Skyscraper",
+          "back": "A very tall building, usually in a city centre.",
+          "example": "The skyline is full of new skyscrapers."
+        },
+        {
+          "id": "c20",
+          "front": "To go pee",
+          "back": "Informal phrase for going to the toilet to urinate.",
+          "example": "Hold on — I need to go pee real quick."
+        },
+        {
+          "id": "c21",
+          "front": "Might have changed",
+          "back": "Modal expressing past possibility — something possibly changed but you're not sure.",
+          "example": "Their address might have changed — let me double-check."
+        },
+        {
+          "id": "c22",
+          "front": "Very few",
+          "back": "Almost none (countable). Stronger negative than 'few'.",
+          "example": "Very few people understand this topic well."
+        },
+        {
+          "id": "c23",
+          "front": "To go back to the basics",
+          "back": "To return to fundamentals when complex approaches aren't working.",
+          "example": "When the strategy stalled, the team went back to the basics."
+        }
+      ]
+    },
+    {
+      "id": "character-feelings-extended",
+      "title": "Character & Feelings (Extended)",
+      "description": "Less-common words for describing people, emotions and tricky situations.",
+      "cards": [
+        {
+          "id": "c1",
+          "front": "To yearn",
+          "back": "To deeply long for or want something.",
+          "example": "She yearned for a chance to lead a global project."
+        },
+        {
+          "id": "c2",
+          "front": "Esteem",
+          "back": "Respect and admiration for someone or something.",
+          "example": "Her work is held in high esteem at the company."
+        },
+        {
+          "id": "c3",
+          "front": "Environs",
+          "back": "The surrounding area of a place.",
+          "example": "The hotel's environs include several great restaurants."
+        },
+        {
+          "id": "c4",
+          "front": "Prick",
+          "back": "A small sharp pain caused by something pointed; or a tiny puncture.",
+          "example": "I felt a quick prick when the nurse gave me the injection."
+        },
+        {
+          "id": "c5",
+          "front": "Prominent",
+          "back": "Important, well-known, or easily noticed.",
+          "example": "She is a prominent figure in the supply-chain industry."
+        },
+        {
+          "id": "c6",
+          "front": "Traitor",
+          "back": "Someone who betrays a person, group or country.",
+          "example": "He was branded a traitor for sharing trade secrets with a competitor."
+        },
+        {
+          "id": "c7",
+          "front": "Vexed",
+          "back": "Annoyed or frustrated; or (about an issue) controversial and difficult.",
+          "example": "She was vexed by the constant interruptions."
+        },
+        {
+          "id": "c8",
+          "front": "Mockery",
+          "back": "Ridicule; making fun of someone or something.",
+          "example": "He treated the proposal with open mockery."
+        },
+        {
+          "id": "c9",
+          "front": "Snog",
+          "back": "British informal: to kiss someone passionately.",
+          "example": "They had a quick snog before he left for the airport."
+        },
+        {
+          "id": "c10",
+          "front": "Void",
+          "back": "Empty; or (about a contract) not legally valid.",
+          "example": "The contract is void without both signatures."
+        },
+        {
+          "id": "c11",
+          "front": "Bind",
+          "back": "A difficult situation; or to tie something tightly.",
+          "example": "We're in a real bind — we need a decision by tomorrow."
+        },
+        {
+          "id": "c12",
+          "front": "Torture",
+          "back": "Extreme physical or mental pain; figuratively, something very unpleasant.",
+          "example": "Sitting through that three-hour status meeting was torture."
+        },
+        {
+          "id": "c13",
+          "front": "Dawdling",
+          "back": "Moving very slowly or wasting time.",
+          "example": "Stop dawdling — we're going to be late for the call."
+        },
+        {
+          "id": "c14",
+          "front": "To fidget",
+          "back": "To make small restless movements when nervous or bored.",
+          "example": "He fidgets with his pen during meetings."
+        },
+        {
+          "id": "c15",
+          "front": "Peer",
+          "back": "Someone of equal status; or to look closely.",
+          "example": "She peered at the spreadsheet, looking for the error."
+        },
+        {
+          "id": "c16",
+          "front": "Kin",
+          "back": "Family members, relatives.",
+          "example": "He has no kin in the area."
+        },
+        {
+          "id": "c17",
+          "front": "Dodgy",
+          "back": "Suspicious, unreliable or potentially dishonest (informal).",
+          "example": "That deal sounds a bit dodgy to me."
+        },
+        {
+          "id": "c18",
+          "front": "Teensy",
+          "back": "Very small (informal, often paired with 'tiny' for emphasis).",
+          "example": "Just a teensy bit of sugar in my coffee, please."
+        },
+        {
+          "id": "c19",
+          "front": "Haze",
+          "back": "A thin mist; or a state of mental confusion.",
+          "example": "I was in a haze after the long-haul flight."
+        },
+        {
+          "id": "c20",
+          "front": "Sore",
+          "back": "Painful (about a body part); or upset / resentful.",
+          "example": "My arm is sore after lifting boxes all day."
+        },
+        {
+          "id": "c21",
+          "front": "Faulty",
+          "back": "Not working properly; defective.",
+          "example": "We had to recall the faulty units immediately."
+        },
+        {
+          "id": "c22",
+          "front": "To loom",
+          "back": "To appear large or threaten to happen soon.",
+          "example": "The deadline is looming and we're still finalising the data."
+        },
+        {
+          "id": "c23",
+          "front": "Restrained",
+          "back": "Controlled, not excessive in emotion or action.",
+          "example": "She gave a restrained response to the criticism."
+        },
+        {
+          "id": "c24",
+          "front": "To neglect",
+          "back": "To fail to take proper care of someone or something.",
+          "example": "He neglected to update the report on time."
+        },
+        {
+          "id": "c25",
+          "front": "To grumble",
+          "back": "To complain quietly in a continuous way.",
+          "example": "He always grumbles about the office coffee."
+        },
+        {
+          "id": "c26",
+          "front": "Durative",
+          "back": "Lasting for a continuous period of time (also used in linguistics for verbs of ongoing action).",
+          "example": "Verbs like 'live' and 'study' are durative — they describe ongoing states."
+        },
+        {
+          "id": "c27",
+          "front": "To embrace",
+          "back": "To hug; or to accept something warmly and willingly.",
+          "example": "She embraced the new strategy with enthusiasm."
+        },
+        {
+          "id": "c28",
+          "front": "Embarrassed",
+          "back": "Feeling ashamed or awkward.",
+          "example": "I felt embarrassed when I forgot her name during the meeting."
+        },
+        {
+          "id": "c29",
+          "front": "To disclose",
+          "back": "To reveal information that was previously private.",
+          "example": "We must disclose all material risks to investors."
+        },
+        {
+          "id": "c30",
+          "front": "To indulge",
+          "back": "To allow yourself or others to enjoy something pleasurable.",
+          "example": "I rarely indulge in dessert during the working week."
+        },
+        {
+          "id": "c31",
+          "front": "Strenuous",
+          "back": "Requiring great physical or mental effort.",
+          "example": "The new training program is strenuous but rewarding."
+        },
+        {
+          "id": "c32",
+          "front": "Funds",
+          "back": "Money available for a particular purpose.",
+          "example": "The funds will be released next week, after final approval."
+        },
+        {
+          "id": "c33",
+          "front": "Composure",
+          "back": "The ability to remain calm and maintain self-control.",
+          "example": "It is important to keep your composure during difficult negotiations."
+        },
+        {
+          "id": "c34",
+          "front": "Jeopardized",
+          "back": "Put at risk; endangered.",
+          "example": "His careless comments jeopardized the entire deal."
+        }
+      ]
+    },
+    {
+      "id": "work-compensation",
+      "title": "Work & Compensation",
+      "description": "Vocabulary about pay, benefits and the practical side of employment.",
+      "cards": [
+        {
+          "id": "c1",
+          "front": "Wage",
+          "back": "Fixed regular payment for work, often hourly or daily.",
+          "example": "Factory workers earn a wage based on the number of hours worked."
+        },
+        {
+          "id": "c2",
+          "front": "Salary",
+          "back": "Fixed regular payment, usually monthly or annual.",
+          "example": "She negotiated a higher starting salary at her new company."
+        },
+        {
+          "id": "c3",
+          "front": "Income",
+          "back": "Total money earned from all sources.",
+          "example": "His total income includes salary, bonuses and rental property."
+        },
+        {
+          "id": "c4",
+          "front": "Bonus",
+          "back": "Extra payment, often tied to performance or end of year.",
+          "example": "The annual bonus depends on hitting our forecast accuracy targets."
+        },
+        {
+          "id": "c5",
+          "front": "Employee benefits",
+          "back": "Non-salary perks like health insurance, gym, meal vouchers.",
+          "example": "Her employee benefits include private medical insurance and a flexible schedule."
+        },
+        {
+          "id": "c6",
+          "front": "Overtime",
+          "back": "Hours worked beyond the regular schedule, often paid at a higher rate.",
+          "example": "We had to work overtime all weekend to meet the deadline."
+        },
+        {
+          "id": "c7",
+          "front": "Pay cut",
+          "back": "A reduction in salary.",
+          "example": "He took a pay cut to join a more interesting start-up."
+        },
+        {
+          "id": "c8",
+          "front": "Paid time off (PTO)",
+          "back": "Days you can take off work while still being paid.",
+          "example": "I have ten days of paid time off left this year."
+        },
+        {
+          "id": "c9",
+          "front": "Sick pay",
+          "back": "Money paid to an employee who is too ill to work.",
+          "example": "Most companies offer sick pay for short illnesses."
+        },
+        {
+          "id": "c10",
+          "front": "Severance pay",
+          "back": "A payment given to an employee when they leave the company, often after being laid off.",
+          "example": "After the restructuring, employees received three months of severance pay."
+        },
+        {
+          "id": "c11",
+          "front": "To conduct business",
+          "back": "To run a company or carry out commercial activities.",
+          "example": "We conduct business globally and work with international partners."
+        },
+        {
+          "id": "c12",
+          "front": "Career objectives",
+          "back": "A person's professional goals and desired achievements.",
+          "example": "She set clear career objectives and worked hard to achieve them."
+        },
+        {
+          "id": "c13",
+          "front": "Job hunting / Job-search process",
+          "back": "Actively looking for a new job.",
+          "example": "She is currently job hunting and applying to several tech companies."
+        },
+        {
+          "id": "c14",
+          "front": "Like-minded people",
+          "back": "Individuals who share similar opinions, interests and values.",
+          "example": "Start-ups thrive when they are founded by like-minded people who share the same vision."
+        },
+        {
+          "id": "c15",
+          "front": "Credentials",
+          "back": "Login information (username + password) or formal qualifications.",
+          "example": "Please send your login credentials so I can grant access."
+        },
+        {
+          "id": "c16",
+          "front": "To make / close a deal",
+          "back": "To finalise an agreement, especially in business.",
+          "example": "After three months of negotiation, we finally closed the deal."
+        }
+      ]
+    },
+    {
+      "id": "food-and-eating",
+      "title": "Food & Eating",
+      "description": "Adjectives, verbs and supermarket sections for talking about food.",
+      "cards": [
+        {
+          "id": "c1",
+          "front": "Greasy",
+          "back": "Containing or covered in too much oil or fat.",
+          "example": "I don't want fast food today — it's too greasy."
+        },
+        {
+          "id": "c2",
+          "front": "Mushy",
+          "back": "Soft and wet, often unpleasantly so.",
+          "example": "If you boil pasta too long, it gets mushy."
+        },
+        {
+          "id": "c3",
+          "front": "Rotten",
+          "back": "Decayed; gone bad.",
+          "example": "Throw out those tomatoes — they're rotten."
+        },
+        {
+          "id": "c4",
+          "front": "Moldy",
+          "back": "Covered in mold; not safe to eat.",
+          "example": "The bread was moldy by the time we got back."
+        },
+        {
+          "id": "c5",
+          "front": "Stale",
+          "back": "No longer fresh; dry or old.",
+          "example": "The cookies tasted stale — they'd been open too long."
+        },
+        {
+          "id": "c6",
+          "front": "Bland",
+          "back": "Lacking flavor or character.",
+          "example": "Hospital food has a reputation for being pretty bland."
+        },
+        {
+          "id": "c7",
+          "front": "Rancid",
+          "back": "Smelling or tasting unpleasant — usually about old fats or oils.",
+          "example": "The butter went rancid after sitting out for too long."
+        },
+        {
+          "id": "c8",
+          "front": "Savory",
+          "back": "Salty or non-sweet in flavor (opposite of sweet).",
+          "example": "I prefer savory snacks like nuts over sweet ones."
+        },
+        {
+          "id": "c9",
+          "front": "Famished",
+          "back": "Extremely hungry.",
+          "example": "I skipped lunch and now I'm absolutely famished."
+        },
+        {
+          "id": "c10",
+          "front": "To sip / take a sip",
+          "back": "To drink slowly in small amounts.",
+          "example": "She sipped her coffee while reviewing the report."
+        },
+        {
+          "id": "c11",
+          "front": "To gulp down / chug",
+          "back": "To drink quickly in large amounts.",
+          "example": "He chugged a glass of water before the speech."
+        },
+        {
+          "id": "c12",
+          "front": "To slurp",
+          "back": "To drink or eat something noisily.",
+          "example": "He slurped his coffee loudly during the meeting."
+        },
+        {
+          "id": "c13",
+          "front": "Aisle",
+          "back": "A passage between rows of shelves in a store.",
+          "example": "You'll find the cereals in aisle four."
+        },
+        {
+          "id": "c14",
+          "front": "Dairy section",
+          "back": "Part of the supermarket with milk, eggs, cheese and butter.",
+          "example": "Grab some yogurt from the dairy section, please."
+        },
+        {
+          "id": "c15",
+          "front": "Deli",
+          "back": "Counter or section with sliced cheeses and cold-cut meats.",
+          "example": "I'll get some prosciutto from the deli."
+        },
+        {
+          "id": "c16",
+          "front": "Produce",
+          "back": "Fresh fruits and vegetables; the section that sells them.",
+          "example": "The produce section has fresh strawberries today."
+        },
+        {
+          "id": "c17",
+          "front": "Bakery",
+          "back": "Section or shop selling bread and baked goods.",
+          "example": "The bakery smell at the entrance is irresistible."
+        }
+      ]
+    },
+    {
+      "id": "body-lifestyle",
+      "title": "Body & Lifestyle",
+      "description": "Body parts, fitness and health vocabulary.",
+      "cards": [
+        {
+          "id": "c1",
+          "front": "Waist",
+          "back": "The narrower middle part of the body, between the ribs and hips.",
+          "example": "She wore a belt around her waist."
+        },
+        {
+          "id": "c2",
+          "front": "Elbow",
+          "back": "The joint in the middle of the arm.",
+          "example": "He hit his elbow on the corner of the desk."
+        },
+        {
+          "id": "c3",
+          "front": "Kidneys",
+          "back": "Pair of internal organs that filter the blood.",
+          "example": "Drinking enough water helps your kidneys stay healthy."
+        },
+        {
+          "id": "c4",
+          "front": "Ankle",
+          "back": "Joint connecting the foot and the leg.",
+          "example": "I twisted my ankle running to catch the bus."
+        },
+        {
+          "id": "c5",
+          "front": "Toes",
+          "back": "The five digits at the end of each foot.",
+          "example": "I stubbed my toes against the bedframe."
+        },
+        {
+          "id": "c6",
+          "front": "Abs (abdominals)",
+          "back": "Stomach muscles.",
+          "example": "He spends an hour every morning working on his abs."
+        },
+        {
+          "id": "c7",
+          "front": "Sedentary",
+          "back": "Inactive; involving sitting most of the time.",
+          "example": "Office jobs often lead to a sedentary lifestyle."
+        },
+        {
+          "id": "c8",
+          "front": "Longevity",
+          "back": "Long life or long-lasting existence.",
+          "example": "A balanced diet contributes to longevity."
+        },
+        {
+          "id": "c9",
+          "front": "Obesity",
+          "back": "The condition of being severely overweight.",
+          "example": "Childhood obesity has become a serious public-health issue."
+        },
+        {
+          "id": "c10",
+          "front": "Fatigued",
+          "back": "Very tired; physically or mentally exhausted.",
+          "example": "He's been fatigued from too much overtime lately."
+        },
+        {
+          "id": "c11",
+          "front": "Ripped",
+          "back": "Very muscular; visibly fit (informal).",
+          "example": "After a year at the gym, he got ripped."
+        },
+        {
+          "id": "c12",
+          "front": "To be in good shape",
+          "back": "To be physically fit; or (about a project) to be doing well.",
+          "example": "He is fit and in good shape for his age."
+        },
+        {
+          "id": "c13",
+          "front": "To cut down on (something)",
+          "back": "To reduce the amount of something consumed.",
+          "example": "I'm trying to cut down on sugar."
+        },
+        {
+          "id": "c14",
+          "front": "Processed food",
+          "back": "Food that has been industrially altered from its natural state.",
+          "example": "Doctors recommend reducing processed food in your diet."
+        },
+        {
+          "id": "c15",
+          "front": "Hazard",
+          "back": "A danger or risk.",
+          "example": "Slippery floors are a serious workplace hazard."
+        },
+        {
+          "id": "c16",
+          "front": "Glitch",
+          "back": "A small, sudden problem or malfunction (usually technical).",
+          "example": "There was a glitch in the booking system this morning."
+        },
+        {
+          "id": "c17",
+          "front": "Exhausted",
+          "back": "Extremely tired; completely drained of energy.",
+          "example": "After the 12-hour flight I was completely exhausted."
+        }
+      ]
+    },
+    {
+      "id": "slang-informal",
+      "title": "Slang & Informal Speech",
+      "description": "Informal words and slang for casual conversation.",
+      "cards": [
+        {
+          "id": "c1",
+          "front": "Long-ass (something)",
+          "back": "Extremely long, time-consuming (informal, mildly rude).",
+          "example": "I had to sit through a long-ass meeting today."
+        },
+        {
+          "id": "c2",
+          "front": "Dope",
+          "back": "Very cool or excellent (slang).",
+          "example": "That new track is dope — listen to it."
+        },
+        {
+          "id": "c3",
+          "front": "Is lit",
+          "back": "Exciting, awesome, full of energy (slang).",
+          "example": "The party last night was lit."
+        },
+        {
+          "id": "c4",
+          "front": "Bookworm",
+          "back": "Someone who reads a lot.",
+          "example": "She's a real bookworm — always with a novel in hand."
+        },
+        {
+          "id": "c5",
+          "front": "Nerd",
+          "back": "An intellectual or enthusiast, often deeply into a niche topic.",
+          "example": "He's a total data nerd — loves spreadsheets."
+        },
+        {
+          "id": "c6",
+          "front": "Bribe",
+          "back": "An illegal payment or gift to influence someone's behavior.",
+          "example": "Accepting bribes can end your career and land you in court."
+        },
+        {
+          "id": "c7",
+          "front": "An eternity",
+          "back": "Informally: a very long time.",
+          "example": "It felt like an eternity before the elevator finally arrived."
+        },
+        {
+          "id": "c8",
+          "front": "To shrug",
+          "back": "To raise the shoulders briefly to show indifference or 'I don't know'.",
+          "example": "When I asked why, he just shrugged."
+        },
+        {
+          "id": "c9",
+          "front": "Catchy",
+          "back": "Memorable; easy to remember (often songs, slogans).",
+          "example": "The new ad has a really catchy slogan."
+        },
+        {
+          "id": "c10",
+          "front": "To reckon",
+          "back": "To think, suppose, or believe (informal, common in UK English).",
+          "example": "I reckon we'll finish ahead of schedule."
+        },
+        {
+          "id": "c11",
+          "front": "Bargain",
+          "back": "Something bought at a very low price; a great deal.",
+          "example": "These shoes were a real bargain in the sale."
+        },
+        {
+          "id": "c12",
+          "front": "Rip-off",
+          "back": "Something that is overpriced or a fraud.",
+          "example": "That airport coffee was a total rip-off."
+        },
+        {
+          "id": "c13",
+          "front": "Knock-off",
+          "back": "A cheap copy or fake of an original product.",
+          "example": "He bought a knock-off of a luxury watch in the market."
+        },
+        {
+          "id": "c14",
+          "front": "Knickknack",
+          "back": "A small, decorative, often inexpensive object.",
+          "example": "Her shelves are full of knickknacks from her travels."
+        }
+      ]
+    },
+    {
+      "id": "emotional-personal",
+      "title": "Emotional & Personal Vocabulary",
+      "description": "Words for emotions, character qualities and personal situations.",
+      "cards": [
+        {
+          "id": "c1",
+          "front": "Courage / Bravery",
+          "back": "The ability to face danger, difficulty or pain without fear.",
+          "example": "It takes courage to speak in front of a large audience."
+        },
+        {
+          "id": "c2",
+          "front": "Gratitude",
+          "back": "The feeling of being thankful and wanting to express thanks.",
+          "example": "I want to express my deep gratitude for your support."
+        },
+        {
+          "id": "c3",
+          "front": "Threshold",
+          "back": "A limit or boundary; the point at which something starts.",
+          "example": "He has a high pain threshold."
+        },
+        {
+          "id": "c4",
+          "front": "Self-esteem",
+          "back": "Your overall opinion of yourself; how much you value yourself.",
+          "example": "She has high self-esteem and feels confident in any situation."
+        },
+        {
+          "id": "c5",
+          "front": "Relief",
+          "back": "Emotional or physical easing of stress or pain.",
+          "example": "I felt such relief when I heard the good news."
+        },
+        {
+          "id": "c6",
+          "front": "Outrage",
+          "back": "Strong anger and shock at something offensive or unjust.",
+          "example": "Customers were outraged by the poor service and hidden fees."
+        },
+        {
+          "id": "c7",
+          "front": "Frustrating",
+          "back": "Causing annoyance because something doesn't meet expectations.",
+          "example": "It is frustrating when you work hard on a project and it doesn't turn out as expected."
+        },
+        {
+          "id": "c8",
+          "front": "Contingency",
+          "back": "Something that might happen unexpectedly; a backup plan.",
+          "example": "The company has a contingency plan in case of a financial crisis."
+        },
+        {
+          "id": "c9",
+          "front": "Backbone",
+          "back": "Main support or foundation of something.",
+          "example": "Small businesses are the backbone of the economy."
+        },
+        {
+          "id": "c10",
+          "front": "Snippets",
+          "back": "Small parts or brief pieces of something.",
+          "example": "She shared a few snippets of the CEO's speech during the meeting."
+        },
+        {
+          "id": "c11",
+          "front": "Awe",
+          "back": "A feeling of wonder or admiration mixed with respect.",
+          "example": "We stood in awe of the glaciers."
+        },
+        {
+          "id": "c12",
+          "front": "Resilience",
+          "back": "The ability to recover quickly from difficulties.",
+          "example": "She showed remarkable resilience after losing her job."
+        },
+        {
+          "id": "c13",
+          "front": "Humility",
+          "back": "A modest view of one's own importance; not being arrogant.",
+          "example": "Despite his success, he carries himself with great humility."
+        },
+        {
+          "id": "c14",
+          "front": "Defiance",
+          "back": "Open resistance or bold disobedience.",
+          "example": "Her speech was a clear act of defiance against the new rules."
+        },
+        {
+          "id": "c15",
+          "front": "Endeavor",
+          "back": "An attempt to achieve a goal; serious effort.",
+          "example": "Launching a start-up is a risky endeavor."
+        },
+        {
+          "id": "c16",
+          "front": "Counterargument",
+          "back": "A point made against a statement or position.",
+          "example": "During meetings I often have to come up with a proper counterargument to defend my position."
+        },
+        {
+          "id": "c17",
+          "front": "Contradiction",
+          "back": "A statement or situation that opposes another.",
+          "example": "The most meaningful moment was finding mutual interests while navigating contradictions between departments."
+        },
+        {
+          "id": "c18",
+          "front": "Flaw / Flawless",
+          "back": "Defect / perfect — without any defects.",
+          "example": "There was a flaw in the software that caused it to crash. Her presentation was flawless."
+        },
+        {
+          "id": "c19",
+          "front": "Effort",
+          "back": "An attempt; the use of physical or mental energy to achieve something.",
+          "example": "Despite his effort, the result was no good."
+        },
+        {
+          "id": "c20",
+          "front": "Edge (competitive)",
+          "back": "A competitive advantage over others.",
+          "example": "Our company has a competitive edge in the market thanks to our data infrastructure."
+        }
+      ]
+    }
+  ]
+}

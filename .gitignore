@@ -1,0 +1,24 @@
+node_modules
+.next
+out
+.env
+.env.*
+.DS_Store
+*.log
+.vercel
+
+# Local extraction artefacts (private source documents)
+scripts/_extracted/
+
+# Python bytecode (from extract scripts)
+__pycache__/
+*.pyc
+
+# PWA generated files
+public/sw.js
+public/sw.js.map
+public/workbox-*.js
+public/workbox-*.js.map
+public/worker-*.js
+public/worker-*.js.map
+public/fallback-*.js
