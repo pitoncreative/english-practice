@@ -1,17 +1,51 @@
 "use client";
 
+import { useEffect, useState } from "react";
 import Link from "next/link";
 import { useLiveQuery } from "dexie-react-hooks";
-import { Layers, Sparkles, Zap, CheckCircle2 } from "lucide-react";
+import { Layers, Zap, Shuffle, Clock } from "lucide-react";
 import { getDB } from "@/lib/db";
+import {
+  getShufflePref,
+  setShufflePref,
+  summarizeQueue,
+  STATUS_META,
+  type CardStatus,
+} from "@/lib/srs";
 import { Card, CardDescription, CardTitle } from "@/components/ui/Card";
 import { Button } from "@/components/ui/Button";
-import { ProgressBar } from "@/components/ui/ProgressBar";
 
 interface CardMeta {
   id: string;
   deckId: string;
   deckTitle: string;
+}
+
+const TILE_ORDER: CardStatus[] = [
+  "new",
+  "unknown",
+  "hard",
+  "known",
+  "mastered",
+];
+
+const TILE_STYLE: Record<CardStatus, string> = {
+  new: "bg-muted/10 text-white",
+  unknown: "bg-danger/10 text-danger",
+  hard: "bg-amber-500/10 text-amber-400",
+  known: "bg-success/10 text-success",
+  mastered: "bg-primary/10 text-primary",
+};
+
+function formatNextDue(nextDueAt: number | null, now: number): string | null {
+  if (nextDueAt === null) return null;
+  const ms = nextDueAt - now;
+  if (ms <= 0) return null;
+  const hours = Math.round(ms / (60 * 60 * 1000));
+  if (hours < 1) return "in under an hour";
+  if (hours < 24) return `in ${hours} h`;
+  const days = Math.round(hours / 24);
+  return `in ${days} day${days === 1 ? "" : "s"}`;
 }
 
 export function ReviewLanding({
@@ -27,29 +61,23 @@ export function ReviewLanding({
     []
   );
 
-  const stateMap = new Map((states ?? []).map((s) => [s.cardId, s]));
-  const now = Date.now();
+  const [shuffle, setShuffle] = useState(false);
+  useEffect(() => {
+    setShuffle(getShufflePref());
+  }, []);
 
-  let newCount = 0;
-  let dueCount = 0;
-  let masteredCount = 0;
-  const boxCounts = [0, 0, 0, 0, 0]; // box 1..5
-
-  for (const card of cards) {
-    const st = stateMap.get(card.id);
-    if (!st) {
-      newCount += 1;
-      dueCount += 1; // never seen → due
-      continue;
-    }
-    boxCounts[st.box - 1] += 1;
-    if (st.box >= 5) masteredCount += 1;
-    if (st.nextDueAt <= now) dueCount += 1;
+  function toggleShuffle() {
+    setShuffle((prev) => {
+      const next = !prev;
+      setShufflePref(next);
+      return next;
+    });
   }
 
-  const seenCount = totalCards - newCount;
-  const masteryPct =
-    totalCards > 0 ? Math.round((masteredCount / totalCards) * 100) : 0;
+  const now = Date.now();
+  const stateMap = new Map((states ?? []).map((s) => [s.cardId, s]));
+  const summary = summarizeQueue(cards, stateMap, now);
+  const nextDueLabel = formatNextDue(summary.nextDueAt, now);
 
   return (
     <div className="px-5 space-y-4 animate-fade-in">
@@ -59,121 +87,94 @@ export function ReviewLanding({
             <Layers size={22} />
           </div>
           <div className="flex-1 min-w-0">
-            <CardTitle className="text-lg">All Cards</CardTitle>
+            <CardTitle className="text-lg">Word catalog</CardTitle>
             <CardDescription className="mt-1">
-              One global stack across every category. Cards you don't know come
-              back faster.
+              {totalCards} words · one stream, spaced by how well you know each.
             </CardDescription>
+            <div className="mt-2 text-sm">
+              <span className="font-semibold text-white">
+                {summary.readyCount}
+              </span>
+              <span className="text-muted"> ready now</span>
+              {summary.newCount > 0 && (
+                <span className="text-muted">
+                  {" "}
+                  · {summary.newCount} new
+                </span>
+              )}
+            </div>
           </div>
         </div>
 
-        <div className="mt-5 grid grid-cols-3 gap-3 text-center">
-          <Stat label="Due now" value={dueCount} tone="primary" />
-          <Stat label="New" value={newCount} />
-          <Stat label="Total" value={totalCards} />
-        </div>
-
-        <div className="mt-5">
-          <Link href="/flashcards/review">
-            <Button size="lg" className="w-full" disabled={totalCards === 0}>
+        <div className="mt-5 flex gap-3">
+          <Link href="/flashcards/review" className="flex-1">
+            <Button
+              size="lg"
+              className="w-full"
+              disabled={summary.readyCount === 0}
+            >
               <Zap size={18} />
-              {dueCount > 0
-                ? `Start review · ${dueCount} due`
-                : "Review anyway"}
+              Start review · {summary.readyCount}
             </Button>
           </Link>
+          <Button
+            size="lg"
+            variant="secondary"
+            onClick={toggleShuffle}
+            aria-pressed={shuffle}
+            title={shuffle ? "Shuffle on" : "Shuffle off"}
+            className={shuffle ? "text-primary border-primary/40" : "text-muted"}
+          >
+            <Shuffle size={18} />
+            {shuffle ? "Shuffle on" : "Shuffle"}
+          </Button>
         </div>
+        <p className="mt-2 text-xs text-muted">
+          {summary.readyCount === 0 ? (
+            nextDueLabel ? (
+              <span className="inline-flex items-center gap-1">
+                <Clock size={12} /> All caught up — next cards due {nextDueLabel}
+                .
+              </span>
+            ) : (
+              "All caught up."
+            )
+          ) : shuffle ? (
+            "🔀 Random order within each group (new → due)."
+          ) : (
+            "New words first, then due cards (lowest status first)."
+          )}
+        </p>
       </Card>
 
       <Card>
-        <CardTitle>Mastery</CardTitle>
+        <CardTitle>Cards by status</CardTitle>
         <CardDescription className="mt-0.5">
-          Cards you've moved into the final box (1-month interval).
+          How your words are spread across the knowledge statuses.
         </CardDescription>
-        <div className="mt-4 flex items-center gap-3">
-          <CheckCircle2 size={28} className="text-success shrink-0" />
-          <div className="flex-1">
-            <div className="flex items-baseline justify-between text-sm">
-              <span className="font-semibold">
-                {masteredCount} / {totalCards}
-              </span>
-              <span className="text-muted">{masteryPct}%</span>
-            </div>
-            <div className="mt-1.5">
-              <ProgressBar value={masteryPct} tone="success" />
-            </div>
-          </div>
-        </div>
 
-        <div className="mt-5 grid grid-cols-5 gap-1.5">
-          {boxCounts.map((count, i) => {
-            const max = Math.max(...boxCounts, newCount, 1);
-            const denom = Math.max(max, 1);
-            const heightPct = (count / denom) * 100;
+        <div className="mt-5 grid grid-cols-5 gap-2">
+          {TILE_ORDER.map((status) => {
+            const meta = STATUS_META[status];
             return (
-              <div key={i} className="flex flex-col items-center gap-1">
-                <div className="w-full h-12 flex items-end">
-                  <div
-                    className="w-full rounded-md bg-primary/70"
-                    style={{
-                      height: `${Math.max(heightPct, count ? 8 : 2)}%`,
-                      opacity: count ? 1 : 0.25,
-                    }}
-                    title={`Box ${i + 1}: ${count} cards`}
-                  />
+              <div
+                key={status}
+                className={
+                  "rounded-xl p-2.5 text-center " + TILE_STYLE[status]
+                }
+              >
+                <div className="text-base leading-none">{meta.emoji}</div>
+                <div className="mt-1.5 text-xl font-bold">
+                  {summary.counts[status]}
                 </div>
-                <div className="text-[10px] text-muted">Box {i + 1}</div>
-                <div className="text-xs font-semibold">{count}</div>
+                <div className="text-[10px] text-muted leading-tight mt-0.5">
+                  {meta.label}
+                </div>
               </div>
             );
           })}
         </div>
-        <div className="mt-3 grid grid-cols-5 gap-1.5 text-[10px] text-muted text-center">
-          <span>always</span>
-          <span>2 days</span>
-          <span>1 week</span>
-          <span>2 weeks</span>
-          <span>1 month</span>
-        </div>
       </Card>
-
-      {seenCount > 0 && (
-        <Card>
-          <div className="flex items-center gap-3">
-            <Sparkles size={20} className="text-primary shrink-0" />
-            <div className="text-sm">
-              <span className="font-semibold">{seenCount}</span> seen ·{" "}
-              <span className="text-muted">{newCount} still new</span>
-            </div>
-          </div>
-        </Card>
-      )}
-    </div>
-  );
-}
-
-function Stat({
-  label,
-  value,
-  tone,
-}: {
-  label: string;
-  value: number;
-  tone?: "primary";
-}) {
-  return (
-    <div
-      className={
-        "rounded-xl p-3 " +
-        (tone === "primary"
-          ? "bg-primary/15 text-primary"
-          : "bg-surfaceHover text-white")
-      }
-    >
-      <div className="text-2xl font-bold">{value}</div>
-      <div className="text-[11px] uppercase tracking-wider mt-0.5 text-muted">
-        {label}
-      </div>
     </div>
   );
 }

@@ -1917,6 +1917,111 @@
           "explanation": "'Very few' (countable, negative) = almost no people."
         }
       ]
+    },
+    {
+      "id": "conditionals-would",
+      "title": "Conditionals: WOULD forms",
+      "description": "Active and passive, simple and continuous forms with 'would' — second, third and mixed conditionals in business contexts (audits, reports, payments, supply chain).",
+      "questions": [
+        {
+          "id": "q1",
+          "question": "If the supplier ___ on time last week, we wouldn't be running out of stock right now.",
+          "options": ["had delivered", "delivered", "would deliver", "would have delivered"],
+          "correct": "A",
+          "explanation": "Mixed conditional: past condition (if + past perfect) + present result (would + base). The cause is in the past, the effect is right now."
+        },
+        {
+          "id": "q2",
+          "question": "If we ___ a premium logistics partner, our weekly reports would be ready every Monday morning.",
+          "options": ["paid", "would pay", "had paid", "were paying"],
+          "correct": "A",
+          "explanation": "Second conditional (present/future unreal): if + past simple, would + base form."
+        },
+        {
+          "id": "q3",
+          "question": "If we ___ the new ERP today, the warehouse team would be entering data three times faster.",
+          "options": ["were using", "would use", "had been using", "use"],
+          "correct": "A",
+          "explanation": "Second conditional with continuous result: 'were using' (past continuous in if-clause) emphasises the ongoing imaginary situation right now."
+        },
+        {
+          "id": "q4",
+          "question": "If the audit ___ remotely, we would save two weeks every quarter.",
+          "options": ["was done", "were doing", "had been done", "would be done"],
+          "correct": "A",
+          "explanation": "Passive form of the if-clause in a second conditional: 'if + was/were + past participle'. The audit doesn't do anything itself — it is done."
+        },
+        {
+          "id": "q5",
+          "question": "If you ___ the invoice last Friday, the supplier would have shipped on Monday.",
+          "options": ["had approved", "approved", "would approve", "had been approving"],
+          "correct": "A",
+          "explanation": "Classic third conditional: if + past perfect, would have + past participle — an unreal past."
+        },
+        {
+          "id": "q6",
+          "question": "If the team ___ the dashboard all weekend, they would have spotted the data leak much earlier.",
+          "options": ["had been monitoring", "monitored", "had monitored", "was monitoring"],
+          "correct": "A",
+          "explanation": "Third conditional continuous: 'had been + -ing' emphasises a continuous action over a period of time before the past result."
+        },
+        {
+          "id": "q7",
+          "question": "If the new pricing ___ approved on time, we would have launched the campaign in May.",
+          "options": ["had been", "would have been", "was", "had"],
+          "correct": "A",
+          "explanation": "Third conditional passive in the if-clause: 'if + had been + past participle' for an unreal past action done by someone else."
+        },
+        {
+          "id": "q8",
+          "question": "If we hadn't intervened in time, half of the orders ___ to the wrong warehouse.",
+          "options": ["would have been shipped", "would have shipped", "would be shipped", "were shipped"],
+          "correct": "A",
+          "explanation": "Third conditional passive in the result clause: 'would have been + past participle' — the orders don't ship themselves, they are shipped."
+        },
+        {
+          "id": "q9",
+          "question": "If every employee followed the policy, expenses ___ automatically each month.",
+          "options": ["would be reimbursed", "would have been reimbursed", "were reimbursed", "are reimbursed"],
+          "correct": "A",
+          "explanation": "Second conditional passive in the result clause: 'would be + past participle' — for a present/future imaginary result."
+        },
+        {
+          "id": "q10",
+          "question": "If she weren't on parental leave, she ___ the supply-chain project right now.",
+          "options": ["would be leading", "would lead", "would have led", "is leading"],
+          "correct": "A",
+          "explanation": "Second conditional with continuous result: 'would be + -ing' stresses an action ongoing at this very moment in the imaginary present."
+        },
+        {
+          "id": "q11",
+          "question": "I would have approved your request if you ___ for the previous month already.",
+          "options": ["had been paid", "were paid", "paid", "had paid"],
+          "correct": "A",
+          "explanation": "'Had been paid' = past perfect passive — for a passive action completed before another past moment in the third conditional."
+        },
+        {
+          "id": "q12",
+          "question": "If our biggest client ___ on time these last few months, we wouldn't be chasing payments every single week.",
+          "options": ["was paying", "paid", "had paid", "has paid"],
+          "correct": "A",
+          "explanation": "Past continuous in the if-clause ('was paying') stresses an ongoing imaginary pattern over a period — second conditional with continuous condition."
+        },
+        {
+          "id": "q13",
+          "question": "If you ___ in finance for ten years, you would have noticed this error immediately.",
+          "options": ["had been working", "were working", "worked", "had worked"],
+          "correct": "A",
+          "explanation": "Past perfect continuous in the third conditional emphasises duration ('for ten years') of a continuous action before the unreal past result."
+        },
+        {
+          "id": "q14",
+          "question": "If the system ___ last month, we wouldn't be running manual reports today.",
+          "options": ["had been fixed", "was fixed", "were fixed", "would be fixed"],
+          "correct": "A",
+          "explanation": "Mixed conditional: past perfect passive in the if-clause ('had been fixed') + present continuous result ('wouldn't be running')."
+        }
+      ]
     }
   ]
 }

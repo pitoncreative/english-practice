@@ -1,73 +1,275 @@
-import type { CardState } from "@/lib/db";
+import type { CardState, CardStatus } from "@/lib/db";
+
+export type { CardStatus };
 
 /**
- * Lightweight Leitner-style spaced repetition.
- * Box 1 = always due, Box 5 = stable. Wrong answer drops to Box 1.
+ * Spaced-ranking model.
+ *
+ * Every card sits in one of four knowledge statuses (plus "new" for cards that
+ * have never been seen). The status controls how long until the card is due
+ * again. The user moves a card between statuses with four review buttons.
  */
 
-// Box index 0 unused. Box 1 = always due. Box 2 = 2 days. Box 3 = 1 week.
-// Box 4 = 2 weeks. Box 5 = 1 month.
-const INTERVALS_HOURS = [0, 0, 48, 168, 336, 720];
+/** The four review buttons. */
+export type Grade = "again" | "hard" | "know" | "easy";
 
-export function scheduleAfter(
-  state: CardState | undefined,
-  cardId: string,
-  deckId: string,
-  knew: boolean,
-  now: number = Date.now()
-): CardState {
-  const prev: CardState = state ?? {
-    cardId,
-    deckId,
-    box: 1,
-    lastSeenAt: 0,
-    nextDueAt: 0,
-    consecutiveKnown: 0,
-    consecutiveUnknown: 0,
-  };
+const HOUR = 60 * 60 * 1000;
 
-  const nextBox = knew ? Math.min(5, prev.box + 1) : 1;
-  const intervalMs = INTERVALS_HOURS[nextBox] * 60 * 60 * 1000;
+/** How long (ms) until a card in each status becomes due again. */
+export const STATUS_INTERVAL_MS: Record<Exclude<CardStatus, "new">, number> = {
+  unknown: 0, //            🔴 every session
+  hard: 48 * HOUR, //       🟡 ~2 days
+  known: 168 * HOUR, //     🟢 ~1 week
+  mastered: 720 * HOUR, //  ✅ ~1 month
+};
 
-  return {
-    cardId,
-    deckId,
-    box: nextBox,
-    lastSeenAt: now,
-    nextDueAt: now + intervalMs,
-    consecutiveKnown: knew ? prev.consecutiveKnown + 1 : 0,
-    consecutiveUnknown: knew ? 0 : prev.consecutiveUnknown + 1,
-  };
+/** Display metadata for each status (used by landing / progress tiles). */
+export const STATUS_META: Record<
+  CardStatus,
+  { label: string; emoji: string }
+> = {
+  new: { label: "New", emoji: "🆕" },
+  unknown: { label: "Don't know", emoji: "🔴" },
+  hard: { label: "Hard", emoji: "🟡" },
+  known: { label: "Know", emoji: "🟢" },
+  mastered: { label: "Mastered", emoji: "✅" },
+};
+
+/** Knowledge ladder, lowest first. "new" sits at the same level as "unknown". */
+const LADDER: Exclude<CardStatus, "new">[] = [
+  "unknown",
+  "hard",
+  "known",
+  "mastered",
+];
+
+function levelOf(status: CardStatus): number {
+  if (status === "new") return 0;
+  return LADDER.indexOf(status);
+}
+
+function statusAtLevel(level: number): Exclude<CardStatus, "new"> {
+  const i = Math.max(0, Math.min(LADDER.length - 1, level));
+  return LADDER[i];
 }
 
 /**
- * Order cards within a deck for review.
- * Priority:
- *   1. Cards with no state (never seen) — first.
- *   2. Cards in low boxes (struggling) — next.
- *   3. Cards whose nextDueAt is in the past.
- *   4. Cards not yet due — last (and only included if `includeNotDue`).
- *
- * Within the same priority bucket, weight items by recency.
+ * Map a review-button grade to the next status, relative to the current one.
+ *   again — always reset to the bottom (unknown)
+ *   hard  — demote one level
+ *   know  — promote one level
+ *   easy  — promote two levels
+ * "new" is treated as level 0 (same as unknown) for these moves.
  */
-export function buildReviewQueue<T extends { id: string }>(
+export function nextStatus(
+  current: CardStatus,
+  grade: Grade
+): Exclude<CardStatus, "new"> {
+  const lvl = levelOf(current);
+  switch (grade) {
+    case "again":
+      return "unknown";
+    case "hard":
+      return statusAtLevel(lvl - 1);
+    case "know":
+      return statusAtLevel(lvl + 1);
+    case "easy":
+      return statusAtLevel(lvl + 2);
+  }
+}
+
+/**
+ * Resolve the effective status of a stored state, migrating legacy records:
+ *   - if `status` is set, use it
+ *   - else map the old grade (again→unknown, hard→hard, good→known, easy→mastered)
+ *   - else (nothing stored) the card is new
+ */
+export function resolveStatus(state: CardState | undefined): CardStatus {
+  if (!state) return "new";
+  if (state.status) return state.status;
+  switch (state.grade) {
+    case "again":
+      return "unknown";
+    case "hard":
+      return "hard";
+    case "good":
+      return "known";
+    case "easy":
+      return "mastered";
+    default:
+      return "new";
+  }
+}
+
+/**
+ * When is this stored card next due? For records already on the new system the
+ * stored `nextDueAt` is authoritative; legacy records get a due time derived
+ * from their migrated status so existing progress is never lost.
+ */
+export function resolveDueAt(
+  state: CardState | undefined,
+  now: number = Date.now()
+): number {
+  if (!state) return now; // a brand-new card is always ready
+  const status = resolveStatus(state);
+  if (status === "new") return now;
+  if (state.status && typeof state.nextDueAt === "number") {
+    return state.nextDueAt;
+  }
+  // Legacy record: derive due time from last review + the status interval.
+  const base = state.lastSeenAt || 0;
+  return base + STATUS_INTERVAL_MS[status];
+}
+
+/** Apply a grade and produce the updated card state. */
+export function gradeCard(
+  state: CardState | undefined,
+  cardId: string,
+  deckId: string,
+  grade: Grade,
+  now: number = Date.now()
+): CardState {
+  const status = nextStatus(resolveStatus(state), grade);
+  return {
+    ...(state ?? {}),
+    cardId,
+    deckId,
+    status,
+    lastSeenAt: now,
+    nextDueAt: now + STATUS_INTERVAL_MS[status],
+  };
+}
+
+/* -------- Shuffle preference -------- */
+
+/** localStorage key for the user's shuffle-order preference. */
+export const SHUFFLE_STORAGE_KEY = "flashcards:shuffle";
+
+/** Read the persisted shuffle preference (browser-only; defaults to false). */
+export function getShufflePref(): boolean {
+  if (typeof window === "undefined") return false;
+  return window.localStorage.getItem(SHUFFLE_STORAGE_KEY) === "1";
+}
+
+/** Persist the shuffle preference. */
+export function setShufflePref(enabled: boolean): void {
+  if (typeof window === "undefined") return;
+  window.localStorage.setItem(SHUFFLE_STORAGE_KEY, enabled ? "1" : "0");
+}
+
+/** Fisher-Yates shuffle on a copy of the array. */
+function shuffled<T>(arr: T[]): T[] {
+  const out = [...arr];
+  for (let i = out.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [out[i], out[j]] = [out[j], out[i]];
+  }
+  return out;
+}
+
+/* -------- Queue building -------- */
+
+/**
+ * Build the study queue from the whole catalog.
+ *
+ * Group order is always: NEW first, then DUE (cards whose nextDueAt <= now).
+ *   1. NEW   — never-seen cards, in reverse JSON order (newest lesson first).
+ *   2. DUE   — by status low→high (unknown → hard → known → mastered);
+ *              within a status, the most overdue (earliest due) first.
+ * Cards that are not yet due (nextDueAt > now) are excluded from the queue.
+ *
+ * When `shuffle` is true, cards are randomized *within* each group, but the
+ * group order (new → due, and the status order inside due) is preserved.
+ */
+export function buildQueue<T extends { id: string }>(
   cards: T[],
-  states: Map<string, CardState>,
-  options: { includeNotDue?: boolean; now?: number } = {}
+  stateMap: Map<string, CardState>,
+  options: { now?: number; shuffle?: boolean } = {}
 ): T[] {
   const now = options.now ?? Date.now();
-  const includeNotDue = options.includeNotDue ?? true;
+  const shuffle = options.shuffle ?? false;
 
-  const scored = cards.map((card) => {
-    const st = states.get(card.id);
-    if (!st) return { card, score: 0, due: true };
-    const due = st.nextDueAt <= now;
-    // Lower score = higher priority. Box 1 unknown = 1, box 5 known = 5.
-    const score = st.box - (due ? 0.5 : 0);
-    return { card, score, due };
-  });
+  const fresh: T[] = [];
+  const dueByStatus: Record<
+    Exclude<CardStatus, "new">,
+    { card: T; due: number }[]
+  > = { unknown: [], hard: [], known: [], mastered: [] };
 
-  const filtered = includeNotDue ? scored : scored.filter((s) => s.due);
-  filtered.sort((a, b) => a.score - b.score);
-  return filtered.map((s) => s.card);
+  for (const card of cards) {
+    const state = stateMap.get(card.id);
+    const status = resolveStatus(state);
+    if (status === "new") {
+      fresh.push(card);
+      continue;
+    }
+    const due = resolveDueAt(state, now);
+    if (due <= now) dueByStatus[status].push({ card, due });
+  }
+
+  // NEW group: newest-added JSON entries come first.
+  let newQ = [...fresh].reverse();
+  if (shuffle) newQ = shuffled(newQ);
+
+  // DUE group: status low→high, most overdue first inside each status.
+  const dueQ: T[] = [];
+  for (const status of LADDER) {
+    let group = dueByStatus[status]
+      .sort((a, b) => a.due - b.due)
+      .map((x) => x.card);
+    if (shuffle) group = shuffled(group);
+    dueQ.push(...group);
+  }
+
+  return [...newQ, ...dueQ];
+}
+
+export interface QueueSummary {
+  /** Count of cards in each status (covers all cards). */
+  counts: Record<CardStatus, number>;
+  /** Cards currently due (have a record and nextDueAt <= now; excludes new). */
+  dueCount: number;
+  /** Never-seen cards. */
+  newCount: number;
+  /** What "Start review" launches: due + new. */
+  readyCount: number;
+  /** Soonest future due time among not-yet-due cards, or null if none. */
+  nextDueAt: number | null;
+}
+
+/** Summarize the catalog for the landing / progress screens. */
+export function summarizeQueue<T extends { id: string }>(
+  cards: T[],
+  stateMap: Map<string, CardState>,
+  now: number = Date.now()
+): QueueSummary {
+  const counts: Record<CardStatus, number> = {
+    new: 0,
+    unknown: 0,
+    hard: 0,
+    known: 0,
+    mastered: 0,
+  };
+  let dueCount = 0;
+  let nextDueAt: number | null = null;
+
+  for (const card of cards) {
+    const state = stateMap.get(card.id);
+    const status = resolveStatus(state);
+    counts[status] += 1;
+    if (status === "new") continue;
+    const due = resolveDueAt(state, now);
+    if (due <= now) {
+      dueCount += 1;
+    } else if (nextDueAt === null || due < nextDueAt) {
+      nextDueAt = due;
+    }
+  }
+
+  return {
+    counts,
+    dueCount,
+    newCount: counts.new,
+    readyCount: dueCount + counts.new,
+    nextDueAt,
+  };
 }

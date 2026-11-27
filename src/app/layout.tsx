@@ -1,6 +1,5 @@
 import type { Metadata, Viewport } from "next";
 import "./globals.css";
-import { BottomNav } from "@/components/BottomNav";
 
 export const metadata: Metadata = {
   title: "English Practice",
@@ -38,8 +37,7 @@ export default function RootLayout({
   return (
     <html lang="en" className="dark">
       <body className="bg-background text-white min-h-screen antialiased">
-        <main className="mx-auto max-w-xl pb-nav">{children}</main>
-        <BottomNav />
+        <main className="mx-auto max-w-xl safe-bottom pb-8">{children}</main>
       </body>
     </html>
   );

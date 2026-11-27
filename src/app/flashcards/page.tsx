@@ -20,7 +20,7 @@ export default function FlashcardsPage() {
     <>
       <PageHeader
         title="Flashcards"
-        subtitle={`${totalCards} cards · spaced repetition`}
+        subtitle={`${totalCards} words · spaced review`}
       />
       <ReviewLanding cards={allCards} totalCards={totalCards} />
     </>

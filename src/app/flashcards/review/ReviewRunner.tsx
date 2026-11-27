@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useMemo, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import Link from "next/link";
 import {
   motion,
@@ -8,13 +8,19 @@ import {
   useMotionValue,
   useTransform,
 } from "framer-motion";
-import { Check, X, RotateCcw, Sparkles, CheckCircle2 } from "lucide-react";
+import { Check, X, RotateCcw, Sparkles, CheckCircle2, Star, Clock } from "lucide-react";
 import { Button } from "@/components/ui/Button";
 import { Card } from "@/components/ui/Card";
 import { PageHeader } from "@/components/ui/PageHeader";
 import { ProgressBar } from "@/components/ui/ProgressBar";
-import { getDB } from "@/lib/db";
-import { buildReviewQueue, scheduleAfter } from "@/lib/srs";
+import { getDB, type CardState } from "@/lib/db";
+import {
+  buildQueue,
+  summarizeQueue,
+  gradeCard,
+  getShufflePref,
+  type Grade,
+} from "@/lib/srs";
 import { bumpActivity } from "@/lib/activity";
 import { cn } from "@/lib/utils";
 
@@ -29,42 +35,57 @@ interface ReviewCard {
   example?: string;
 }
 
+type GradeStats = Record<Grade, number>;
+
+function formatNextDue(nextDueAt: number | null, now: number): string | null {
+  if (nextDueAt === null) return null;
+  const ms = nextDueAt - now;
+  if (ms <= 0) return null;
+  const hours = Math.round(ms / (60 * 60 * 1000));
+  if (hours < 1) return "in under an hour";
+  if (hours < 24) return `in ${hours} h`;
+  const days = Math.round(hours / 24);
+  return `in ${days} day${days === 1 ? "" : "s"}`;
+}
+
 export function ReviewRunner({ cards }: { cards: ReviewCard[] }) {
   const [queue, setQueue] = useState<ReviewCard[] | null>(null);
+  const baseQueue = useRef<ReviewCard[]>([]);
+  const [nextDueAt, setNextDueAt] = useState<number | null>(null);
   const [index, setIndex] = useState(0);
   const [flipped, setFlipped] = useState(false);
-  const [stats, setStats] = useState({ known: 0, unknown: 0 });
+  const [stats, setStats] = useState<GradeStats>({
+    again: 0,
+    hard: 0,
+    know: 0,
+    easy: 0,
+  });
 
   const x = useMotionValue(0);
   const rotate = useTransform(x, [-200, 0, 200], [-15, 0, 15]);
   const opacityLeft = useTransform(x, [-150, -30], [1, 0]);
   const opacityRight = useTransform(x, [30, 150], [0, 1]);
 
-  // Build the global review queue once on mount.
+  // Build the queue once on mount from the persisted card states.
   useEffect(() => {
     let cancelled = false;
     (async () => {
-      const db = getDB();
-      const states = await db.cardStates.toArray();
+      let stateMap = new Map<string, CardState>();
+      try {
+        const states = await getDB().cardStates.toArray();
+        stateMap = new Map(states.map((s) => [s.cardId, s]));
+      } catch {
+        /* ignore storage errors — treat everything as new */
+      }
       if (cancelled) return;
-
-      const stateMap = new Map(states.map((s) => [s.cardId, s]));
       const now = Date.now();
-
-      // 1. Cards never seen (highest priority, then due cards, then everything
-      //    else). buildReviewQueue handles ordering via box+due score.
-      // 2. Filter to only cards that are due OR never seen. If none, fall back
-      //    to the full set so the user can still review.
-      const dueOrNew = cards.filter((c) => {
-        const st = stateMap.get(c.id);
-        return !st || st.nextDueAt <= now;
-      });
-
-      const source = dueOrNew.length > 0 ? dueOrNew : cards;
-      const ordered = buildReviewQueue(source, stateMap, {
-        includeNotDue: dueOrNew.length === 0,
+      const ordered = buildQueue(cards, stateMap, {
         now,
+        shuffle: getShufflePref(),
       });
+      const summary = summarizeQueue(cards, stateMap, now);
+      baseQueue.current = ordered;
+      setNextDueAt(summary.nextDueAt);
       setQueue(ordered);
     })();
     return () => {
@@ -76,35 +97,40 @@ export function ReviewRunner({ cards }: { cards: ReviewCard[] }) {
   const finished = queue !== null && index >= total;
   const current = queue && !finished ? queue[index] : null;
 
-  async function handleAnswer(known: boolean) {
+  async function handleAnswer(grade: Grade) {
     if (!current) return;
-    const db = getDB();
-    const existing = await db.cardStates.get(current.id);
-    const next = scheduleAfter(existing, current.id, current.deckId, known);
-    await db.cardStates.put(next);
-    await bumpActivity({ cardsReviewed: 1 });
-    setStats((s) => ({
-      known: s.known + (known ? 1 : 0),
-      unknown: s.unknown + (known ? 0 : 1),
-    }));
+    const card = current;
+    setStats((s) => ({ ...s, [grade]: s[grade] + 1 }));
     setIndex((i) => i + 1);
     setFlipped(false);
     x.set(0);
+
+    // Persist the new status. Failures must never block the next card.
+    try {
+      const db = getDB();
+      const existing = await db.cardStates.get(card.id);
+      const next = gradeCard(existing, card.id, card.deckId, grade);
+      await db.cardStates.put(next);
+      await bumpActivity({ cardsReviewed: 1 });
+    } catch {
+      /* ignore storage errors */
+    }
   }
 
   function handleDragEnd(_: unknown, info: { offset: { x: number } }) {
     if (info.offset.x > SWIPE_THRESHOLD) {
-      handleAnswer(false); // right = practice
+      handleAnswer("again"); // right = don't know
     } else if (info.offset.x < -SWIPE_THRESHOLD) {
-      handleAnswer(true); // left = know
+      handleAnswer("know"); // left = know
     } else {
       x.set(0);
     }
   }
 
   function restart() {
+    setQueue(baseQueue.current);
     setIndex(0);
-    setStats({ known: 0, unknown: 0 });
+    setStats({ again: 0, hard: 0, know: 0, easy: 0 });
     setFlipped(false);
   }
 
@@ -123,6 +149,7 @@ export function ReviewRunner({ cards }: { cards: ReviewCard[] }) {
   }
 
   if (total === 0) {
+    const dueLabel = formatNextDue(nextDueAt, Date.now());
     return (
       <>
         <PageHeader title="Review" back="/flashcards" />
@@ -132,8 +159,14 @@ export function ReviewRunner({ cards }: { cards: ReviewCard[] }) {
               <CheckCircle2 className="mx-auto text-success" size={36} />
               <div className="mt-3 text-2xl font-bold">All caught up!</div>
               <p className="mt-2 text-sm text-muted leading-relaxed">
-                Nothing is due right now. Come back later when more cards are
-                ready for review.
+                {dueLabel ? (
+                  <span className="inline-flex items-center gap-1">
+                    <Clock size={14} /> Come back later — next cards due{" "}
+                    {dueLabel}.
+                  </span>
+                ) : (
+                  "No cards are due right now. Come back later."
+                )}
               </p>
             </div>
           </Card>
@@ -156,21 +189,33 @@ export function ReviewRunner({ cards }: { cards: ReviewCard[] }) {
             <div className="text-center py-3">
               <Sparkles className="mx-auto text-primary" size={28} />
               <div className="mt-3 text-3xl font-bold">
-                {stats.known + stats.unknown}
+                {stats.again + stats.hard + stats.know + stats.easy}
               </div>
               <div className="text-sm text-muted mt-1">cards reviewed</div>
               <div className="mt-4 grid grid-cols-2 gap-3 text-sm">
-                <div className="rounded-xl bg-success/10 p-3">
-                  <div className="text-success font-bold text-xl">
-                    {stats.known}
-                  </div>
-                  <div className="text-muted text-xs">Known</div>
-                </div>
                 <div className="rounded-xl bg-danger/10 p-3">
                   <div className="text-danger font-bold text-xl">
-                    {stats.unknown}
+                    {stats.again}
                   </div>
-                  <div className="text-muted text-xs">Need practice</div>
+                  <div className="text-muted text-xs">Don&apos;t know</div>
+                </div>
+                <div className="rounded-xl bg-amber-500/10 p-3">
+                  <div className="text-amber-400 font-bold text-xl">
+                    {stats.hard}
+                  </div>
+                  <div className="text-muted text-xs">Hard</div>
+                </div>
+                <div className="rounded-xl bg-success/10 p-3">
+                  <div className="text-success font-bold text-xl">
+                    {stats.know}
+                  </div>
+                  <div className="text-muted text-xs">Know</div>
+                </div>
+                <div className="rounded-xl bg-primary/10 p-3">
+                  <div className="text-primary font-bold text-xl">
+                    {stats.easy}
+                  </div>
+                  <div className="text-muted text-xs">Easy</div>
                 </div>
               </div>
             </div>
@@ -259,36 +304,52 @@ export function ReviewRunner({ cards }: { cards: ReviewCard[] }) {
                 style={{ opacity: opacityLeft }}
                 className="absolute top-6 left-6 px-3 py-1.5 rounded-lg bg-success/20 border border-success/40 text-success font-semibold text-sm"
               >
-                I KNOW
+                KNOW
               </motion.div>
               <motion.div
                 style={{ opacity: opacityRight }}
                 className="absolute top-6 right-6 px-3 py-1.5 rounded-lg bg-danger/20 border border-danger/40 text-danger font-semibold text-sm"
               >
-                PRACTICE
+                DON&apos;T KNOW
               </motion.div>
             </motion.div>
           </AnimatePresence>
         </div>
 
-        <div className="mt-6 flex gap-3">
-          <Button
-            variant="success"
-            size="lg"
-            className="flex-1"
-            onClick={() => handleAnswer(true)}
-          >
-            <Check size={20} /> Know it
-          </Button>
+        <div className="mt-6 grid grid-cols-2 gap-3">
           <Button
             variant="danger"
             size="lg"
-            className="flex-1"
-            onClick={() => handleAnswer(false)}
+            onClick={() => handleAnswer("again")}
           >
-            <X size={20} /> Practice
+            <X size={20} /> Don&apos;t know
+          </Button>
+          <Button
+            variant="secondary"
+            size="lg"
+            className="border-0 bg-amber-500/15 text-amber-400 hover:bg-amber-500/25"
+            onClick={() => handleAnswer("hard")}
+          >
+            <RotateCcw size={20} /> Hard
+          </Button>
+          <Button
+            variant="success"
+            size="lg"
+            onClick={() => handleAnswer("know")}
+          >
+            <Check size={20} /> Know
+          </Button>
+          <Button
+            variant="primary"
+            size="lg"
+            onClick={() => handleAnswer("easy")}
+          >
+            <Star size={20} /> Easy
           </Button>
         </div>
+        <p className="mt-3 text-center text-xs text-muted">
+          Swipe left — Know · right — Don&apos;t know
+        </p>
       </div>
     </>
   );

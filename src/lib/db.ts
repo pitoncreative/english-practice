@@ -23,15 +23,32 @@ export interface QuestionStat {
 
 export type CardKnowledge = "known" | "unknown";
 
+/**
+ * Knowledge status of a card in the spaced-ranking system.
+ *   new       — never seen (no cardStates record exists)
+ *   unknown   — "Don't know"  · due every session (interval 0)
+ *   hard      — "Hard"        · due after ~2 days (48h)
+ *   known     — "Know"        · due after ~1 week (168h)
+ *   mastered  — "Mastered"    · due after ~1 month (720h)
+ */
+export type CardStatus = "new" | "unknown" | "hard" | "known" | "mastered";
+
+// Legacy four-grade model (pre-status). Kept only for migrating old records.
+export type CardGrade = "again" | "hard" | "good" | "easy";
+
 export interface CardState {
   cardId: string; // primary key, "{deckId}:{cardId}"
   deckId: string;
-  // Spaced repetition: lower box = shown more often. Range 1..5
-  box: number;
+  // Current knowledge status (spaced-ranking system).
+  status?: CardStatus;
+  // When the card was last reviewed and when it next becomes due.
   lastSeenAt: number;
   nextDueAt: number;
-  consecutiveKnown: number;
-  consecutiveUnknown: number;
+  // Legacy fields (kept for backward compatibility / migration).
+  grade?: CardGrade;
+  box?: number;
+  consecutiveKnown?: number;
+  consecutiveUnknown?: number;
 }
 
 export interface DialogueProgress {
